@@ -196,6 +196,73 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
 .footer{margin-top:30px;padding-top:16px;border-top:1px solid var(--rule);display:flex;gap:40px;font-size:11px;color:#888;}
 .footer a{color:var(--navy);text-decoration:none;}
 .footer a:hover{text-decoration:underline;}
+
+/* CHAPTER PROGRESS (spine cards) */
+.ch-prog{display:flex;gap:2px;height:4px;margin-top:8px;border-radius:2px;overflow:hidden;}
+.ch-prog span{display:block;height:100%;}
+.ch-prog .pw{background:var(--gold);}
+.ch-prog .pp{background:rgba(184,151,42,.45);}
+.ch-prog .pt{background:rgba(255,255,255,.15);}
+.ch-pub{font-family:var(--font-mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-top:5px;}
+.ch.plan-card{background:rgba(255,255,255,.05);}
+.ch.plan-card .ch-num{font-size:18px;}
+
+/* STATUS CHIPS */
+.st{display:inline-block;font-family:var(--font-mono);font-size:8px;letter-spacing:.1em;text-transform:uppercase;padding:2px 6px;border-radius:2px;white-space:nowrap;flex-shrink:0;}
+.st-written{background:var(--navy);color:#fff;}
+.st-partial{background:#f5e8b8;color:#7a6010;}
+.st-todo{background:#fff;color:var(--red);border:1px solid var(--red);}
+.sec-list{list-style:none;padding:0;}
+.sec-list li{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:12px;line-height:1.5;color:#333;padding:5px 0;border-bottom:1px solid rgba(0,0,0,.04);}
+.sec-list li:last-child{border-bottom:none;}
+.post-hdr .st{margin-left:auto;}
+.sec-lbl{font-family:var(--font-mono);font-size:8px;letter-spacing:.14em;text-transform:uppercase;color:#999;margin:8px 0 3px;}
+.sec-lbl:first-child{margin-top:0;}
+.sec-txt{font-size:11.5px;line-height:1.6;color:#444;}
+.sec-next{font-size:11.5px;line-height:1.6;color:var(--ink);border-left:2px solid var(--gold);padding-left:8px;}
+.src-list{list-style:none;padding:0;}
+.src-list li{font-size:11px;line-height:1.5;padding:2px 0;display:flex;justify-content:space-between;gap:8px;}
+.src-list li span{font-family:var(--font-mono);font-size:9.5px;color:#999;flex-shrink:0;}
+.pub-link{color:var(--navy);text-decoration:none;}
+.pub-link:hover{text-decoration:underline;}
+
+/* WRITING PLAN */
+.plan{margin-top:28px;border-top:3px solid var(--ink);padding-top:18px;}
+.plan-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:14px;flex-wrap:wrap;}
+.plan-title{font-family:var(--font-serif);font-size:24px;line-height:1.2;}
+.plan-sub{font-family:var(--font-serif);font-style:italic;font-size:13px;color:#666;margin-top:3px;}
+.plan-tools{display:flex;gap:6px;flex-wrap:wrap;align-items:center;}
+.plan-btn{font-family:var(--font-mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;border:1px solid var(--rule);background:#fff;padding:5px 10px;border-radius:2px;color:#666;}
+.plan-btn:hover{border-color:var(--ink);color:var(--ink);}
+.plan-btn.on{background:var(--ink);color:#fff;border-color:var(--ink);}
+.plan-btn.copy{color:var(--navy);}
+.plan-btn.copied{background:#2a6a3a;color:#fff;border-color:#2a6a3a;}
+.plan-grid{display:grid;grid-template-columns:1fr 1.6fr;gap:24px;margin-bottom:18px;}
+.plan-bars{border:1px solid var(--rule);border-radius:3px;background:#fff;}
+.plan-bar-row{display:grid;grid-template-columns:150px 1fr 70px;gap:10px;align-items:center;padding:7px 12px;border-bottom:1px solid rgba(0,0,0,.04);font-size:11.5px;cursor:pointer;}
+.plan-bar-row:last-child{border-bottom:none;}
+.plan-bar-row:hover{background:var(--off-white);}
+.plan-bar{display:flex;gap:2px;height:8px;border-radius:2px;overflow:hidden;}
+.plan-bar .pw{background:var(--navy);}
+.plan-bar .pp{background:var(--gold);}
+.plan-bar .pt{background:#eadfdc;}
+.plan-bar-n{font-family:var(--font-mono);font-size:9px;color:#888;text-align:right;}
+.plan-next{border:1px solid var(--rule);border-radius:3px;background:#fff;}
+.plan-next ol{list-style:none;padding:0;counter-reset:nx;}
+.plan-next li{padding:8px 12px 8px 34px;border-bottom:1px solid rgba(0,0,0,.04);position:relative;font-size:12px;line-height:1.5;}
+.plan-next li:last-child{border-bottom:none;}
+.plan-next li::before{content:counter(nx);counter-increment:nx;position:absolute;left:12px;top:9px;font-family:var(--font-mono);font-size:10px;color:var(--gold);}
+.plan-next li em{display:block;font-size:11px;color:#777;}
+.plan-legend{display:flex;gap:12px;align-items:center;font-size:10.5px;color:#777;}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--rule);border-radius:3px;background:#fff;}
+.plan-tbl{width:100%;border-collapse:collapse;font-size:11.5px;line-height:1.55;}
+.plan-tbl th{font-family:var(--font-mono);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;color:#888;text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);background:var(--off-white);}
+.plan-tbl td{padding:8px 10px;border-bottom:1px solid rgba(0,0,0,.05);vertical-align:top;color:#333;}
+.plan-tbl tr.ch-row td{background:var(--light-blue);font-weight:600;color:var(--navy);cursor:pointer;padding:6px 10px;}
+.plan-tbl td.c-sec{font-weight:600;min-width:120px;}
+.plan-tbl td.c-src{min-width:180px;}
+.plan-tbl td.c-src a{display:block;}
+.plan-tbl td.c-next{min-width:240px;}
 </style>
 </head>
 <body>
@@ -209,7 +276,7 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
   </div>
   <div class="hdr-meta">
     <strong>Aron Lindberg</strong> &middot; Stevens Institute of Technology<br>
-    <strong>12 Chapters</strong> &middot; 4 Cases &middot; 10 Weeks<br>
+    <strong>7 Chapters</strong> &middot; 4 Cases &middot; 10 Weeks<br>
     <strong>Build Studio</strong> &middot; Summer 2026<br>
     Practitioner book &middot; In progress
   </div>
@@ -220,21 +287,21 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
   <div class="premise-quote">"The question is no longer whether AI belongs in the design process. It's whether the design process can remain human-centered once it does."</div>
   <div class="premise-body">
     <p>Human-centered design was built for a world where the designer was human and the machine was a tool. That world no longer exists.</p>
-    <p>This book rebuilds the framework for a world where AI can discover, frame, generate, build, and validate — not always as well as a skilled designer, but differently, faster, and sometimes better.</p>
-    <p>The five stages of the design process survive. But each one now requires new discipline: knowing when to hand off to AI, when to pull the work back, and how to stay accountable for everything the system produces.</p>
+    <p>This book starts with what the machines can and cannot do, turns to what humans are for, and then rebuilds how we build: the builder, the culture, the process and the studio.</p>
+    <p>It ends by facing the futures our stories have imagined, from the Terminator to the Matrix, and choosing to build towards the light.</p>
     <p>Every build produces two things: the artifact and the builder. This book is about both. The machine can take over much of the making, but not the attending, the judging, or the caring &mdash; and those turn out to be where builders are formed.</p>
   </div>
 </div>
 
 <!-- STATS -->
 <div class="stats">
-  <div class="stat"><div class="stat-n">12</div><div class="stat-l">Chapters</div></div>
+  <div class="stat"><div class="stat-n">7</div><div class="stat-l">Chapters</div></div>
   <div class="stat"><div class="stat-n">4</div><div class="stat-l">Live Cases</div></div>
-  <div class="stat"><div class="stat-n">10</div><div class="stat-l">Weeks at the Edge</div></div>
-  <div class="stat"><div class="stat-n">5</div><div class="stat-l">Design Stages</div></div>
+  <div class="stat"><div class="stat-n" id="stat-pub">&nbsp;</div><div class="stat-l">Posts Published</div></div>
+  <div class="stat"><div class="stat-n" id="stat-todo">&nbsp;</div><div class="stat-l">Sections to Write</div></div>
 </div>
 
-<!-- TOP ROW: ARGUMENT + (spacer) + FRAMEWORK + (spacer) + PROJECTS -->
+<!-- TOP ROW: ARGUMENT + (spacer) + METHOD + (spacer) + PROJECTS -->
 <div class="sec-meta">Book Sections &mdash; Click to Expand</div>
 <div style="display:grid;grid-template-columns:1fr 16px 1fr 16px 1fr;margin-bottom:10px;">
 
@@ -244,9 +311,9 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
       <div class="t-lbl">The Core Argument</div>
       <div class="cc" data-key="argument" onclick="openPanel('argument',this)">
         <div class="cn">Part 1</div>
-        <div class="ct">Why human-centered design needs to be rebuilt</div>
-        <div class="cd">Not replaced. Rebuilt. The capability shift, the gap in existing work, and why the builder, not just the product, is what&rsquo;s at stake.</div>
-        <div class="ctags"><span class="ctag">Capability Shift</span><span class="ctag">Co-Creation Era</span><span class="ctag">Formation</span></div>
+        <div class="ct">Why building with machines has to start with humans</div>
+        <div class="cd">Not replaced. Rebuilt. What the machine can&rsquo;t do, what humans are for, and why the builder, not just the product, is what&rsquo;s at stake.</div>
+        <div class="ctags"><span class="ctag">Can&rsquo;t Jump</span><span class="ctag">Human Nature</span><span class="ctag">Formation</span></div>
       </div>
     </div>
     <div class="track gold-b" style="margin-top:10px">
@@ -261,15 +328,15 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
   </div>
   <div></div>
 
-  <!-- FRAMEWORK -->
+  <!-- METHOD -->
   <div>
     <div class="track navy-b">
-      <div class="t-lbl">The Five-Stage Model</div>
-      <div class="cc" data-key="framework" onclick="openPanel('framework',this)">
+      <div class="t-lbl">The HEAD Process</div>
+      <div class="cc" data-key="head" onclick="openPanel('head',this)">
         <div class="cn">Part 2</div>
-        <div class="ct">Five stages. Rebuilt for co-creation.</div>
-        <div class="cd">Discover · Frame · Generate · Build · Validate — each stage with a human layer, an AI layer, and a handoff. At every stage, one question stays human: who is this for, and am I still paying attention to them?</div>
-        <div class="ctags"><span class="ctag">Autonomy Dial</span><span class="ctag">Dual Evaluation</span><span class="ctag">Handoff Design</span></div>
+        <div class="ct">Human-Embedded Agentic Design.</div>
+        <div class="cd">Problem Architecture · Options · Testing. AI in the loop of a human designer, not a human in the loop of the machine. At every stage, one question stays human: who is this for, and am I still paying attention to them?</div>
+        <div class="ctags"><span class="ctag">Problem Architecture</span><span class="ctag">Gen/Crit Agents</span><span class="ctag">Eval Artifacts</span></div>
       </div>
     </div>
   </div>
@@ -282,7 +349,7 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
       <div class="cc" data-key="projects" onclick="openPanel('projects',this)">
         <div class="cn">The Evidence</div>
         <div class="ct">Four projects. Ten weeks. Real constraints.</div>
-        <div class="cd">Safety Drone · Off-Road Vehicle · Research Agent · Documentary — each running as a longitudinal case through every chapter.</div>
+        <div class="cd">Safety Drone · Off-Road Vehicle · Research Agent · Documentary — each running as a longitudinal case through the book.</div>
         <div class="ctags"><span class="ctag">Case A</span><span class="ctag">Case B</span><span class="ctag">Case C</span><span class="ctag">Case D</span></div>
       </div>
       <div class="cc" data-key="author" onclick="openPanel('author',this)">
@@ -294,99 +361,14 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
   </div>
 </div>
 
-<!-- CHAPTERS SPINE -->
+<!-- CHAPTERS SPINE (cards rendered from BOOK) -->
 <div class="chapters-row">
   <div class="spine">
     <div class="spine-hdr">
       <div class="spine-hdr-t">All Chapters &mdash; Click any to expand</div>
-      <div class="spine-hdr-s">Intro + 10 Chapters + Epilogue &middot; 3 Parts</div>
+      <div class="spine-hdr-s">7 Chapters &middot; Bar shows written / partial / to write</div>
     </div>
-    <div class="chapters-grid">
-      <div class="ch" data-key="ch-intro" onclick="openPanel('ch-intro',this)">
-        <div class="ch-part">Introduction</div>
-        <div class="ch-num">00</div>
-        <div class="ch-title">A Summer at the Edge</div>
-        <div class="ch-sub">Four teams. Ten weeks. A beta test.</div>
-        <div class="ch-cases"><span class="case-dot">A</span><span class="case-dot">B</span><span class="case-dot">C</span><span class="case-dot">D</span></div>
-      </div>
-      <div class="ch" data-key="ch-1" onclick="openPanel('ch-1',this)">
-        <div class="ch-part">Stance</div>
-        <div class="ch-num">01</div>
-        <div class="ch-title">The Context Engineer</div>
-        <div class="ch-sub">From prompt engineering to context engineering</div>
-        <div class="ch-cases"><span class="case-dot">A</span><span class="case-dot">B</span><span class="case-dot">C</span></div>
-      </div>
-      <div class="ch" data-key="ch-2" onclick="openPanel('ch-2',this)">
-        <div class="ch-part">Stance</div>
-        <div class="ch-num">02</div>
-        <div class="ch-title">Build Culture</div>
-        <div class="ch-sub">The environment that makes co-creation possible</div>
-        <div class="ch-cases"><span class="case-dot">A</span><span class="case-dot">B</span><span class="case-dot">C</span><span class="case-dot">D</span></div>
-      </div>
-      <div class="ch" data-key="ch-3" onclick="openPanel('ch-3',this)">
-        <div class="ch-part">Design Arc</div>
-        <div class="ch-num">03</div>
-        <div class="ch-title">Discover</div>
-        <div class="ch-sub">Staying close to human truth</div>
-        <div class="ch-cases"><span class="case-dot">A</span><span class="case-dot">C</span></div>
-      </div>
-      <div class="ch" data-key="ch-4" onclick="openPanel('ch-4',this)">
-        <div class="ch-part">Design Arc</div>
-        <div class="ch-num">04</div>
-        <div class="ch-title">Frame</div>
-        <div class="ch-sub">Choosing the problem</div>
-        <div class="ch-cases"><span class="case-dot">B</span><span class="case-dot">C</span></div>
-      </div>
-      <div class="ch" data-key="ch-5" onclick="openPanel('ch-5',this)">
-        <div class="ch-part">Design Arc</div>
-        <div class="ch-num">05</div>
-        <div class="ch-title">Generate</div>
-        <div class="ch-sub">Diverging with machines</div>
-        <div class="ch-cases"><span class="case-dot">A</span><span class="case-dot">C</span></div>
-      </div>
-      <div class="ch" data-key="ch-6" onclick="openPanel('ch-6',this)">
-        <div class="ch-part">Design Arc</div>
-        <div class="ch-num">06</div>
-        <div class="ch-title">Build (I)</div>
-        <div class="ch-sub">Making the intangible tangible</div>
-        <div class="ch-cases"><span class="case-dot">A</span><span class="case-dot">B</span></div>
-      </div>
-      <div class="ch" data-key="ch-7" onclick="openPanel('ch-7',this)">
-        <div class="ch-part">Design Arc</div>
-        <div class="ch-num">07</div>
-        <div class="ch-title">Build (II)</div>
-        <div class="ch-sub">Navigating the handoff</div>
-        <div class="ch-cases"><span class="case-dot">B</span><span class="case-dot">C</span></div>
-      </div>
-      <div class="ch" data-key="ch-8" onclick="openPanel('ch-8',this)">
-        <div class="ch-part">Design Arc</div>
-        <div class="ch-num">08</div>
-        <div class="ch-title">Validate</div>
-        <div class="ch-sub">Learning from real people</div>
-        <div class="ch-cases"><span class="case-dot">A</span><span class="case-dot">B</span><span class="case-dot">C</span><span class="case-dot">D</span></div>
-      </div>
-      <div class="ch" data-key="ch-9" onclick="openPanel('ch-9',this)">
-        <div class="ch-part">After</div>
-        <div class="ch-num">09</div>
-        <div class="ch-title">Ship</div>
-        <div class="ch-sub">Organizational reality</div>
-        <div class="ch-cases"><span class="case-dot">A</span><span class="case-dot">B</span><span class="case-dot">C</span></div>
-      </div>
-      <div class="ch" data-key="ch-10" onclick="openPanel('ch-10',this)">
-        <div class="ch-part">After</div>
-        <div class="ch-num">10</div>
-        <div class="ch-title">Careers</div>
-        <div class="ch-sub">Building as a profession</div>
-        <div class="ch-cases"><span class="case-dot">A</span><span class="case-dot">B</span><span class="case-dot">C</span><span class="case-dot">D</span></div>
-      </div>
-      <div class="ch" data-key="ch-epi" onclick="openPanel('ch-epi',this)">
-        <div class="ch-part">Epilogue</div>
-        <div class="ch-num">—</div>
-        <div class="ch-title">The Human Part</div>
-        <div class="ch-sub">AI can discover. It cannot care.</div>
-        <div class="ch-cases"><span class="case-dot">D</span></div>
-      </div>
-    </div>
+    <div class="chapters-grid" id="chapters-grid"></div>
   </div>
 </div>
 
@@ -399,451 +381,581 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
   <div class="dp-body" id="dp-body"></div>
 </div>
 
+<!-- WRITING PLAN -->
+<div class="plan" id="plan">
+  <div class="plan-top">
+    <div>
+      <div class="dp-lbl">Writing Plan</div>
+      <h2 class="plan-title">What&rsquo;s written, and what&rsquo;s left to write</h2>
+      <div class="plan-sub" id="plan-sub"></div>
+    </div>
+    <div class="plan-legend"><span class="st st-written">Written</span><span class="st st-partial">Partial</span><span class="st st-todo">To write</span></div>
+  </div>
+  <div class="plan-grid">
+    <div>
+      <div class="posts-sec-lbl">Progress by Chapter</div>
+      <div class="plan-bars" id="plan-bars"></div>
+    </div>
+    <div>
+      <div class="posts-sec-lbl">Next Posts to Write</div>
+      <div class="plan-next"><ol id="plan-next"></ol></div>
+    </div>
+  </div>
+  <div class="plan-top" style="margin-bottom:10px">
+    <div class="posts-sec-lbl" style="margin:0;border:none">Every Section &mdash; Sources and Next Steps</div>
+    <div class="plan-tools" id="plan-tools">
+      <button class="plan-btn on" data-f="all">All</button>
+      <button class="plan-btn" data-f="todo">To write</button>
+      <button class="plan-btn" data-f="partial">Partial</button>
+      <button class="plan-btn" data-f="written">Written</button>
+      <button class="plan-btn copy" id="plan-copy">Copy as Markdown</button>
+    </div>
+  </div>
+  <div class="tbl-wrap">
+    <table class="plan-tbl">
+      <thead><tr><th>Section</th><th>Status</th><th>What exists</th><th>Published sources</th><th>What to add or go deeper on</th></tr></thead>
+      <tbody id="plan-body"></tbody>
+    </table>
+  </div>
+</div>
+
 <!-- FOOTER -->
 <div class="footer">
   <div>Co-Creation &middot; Stevens School of Business &middot; &copy; 2026</div>
-  <div><a href="https://aronlindberg.com">aronlindberg.com</a> &middot; <a href="https://aronlindberg.com/build-studio">Build Studio</a></div>
+  <div><a href="https://aronlindberg.com">aronlindberg.com</a> &middot; <a href="https://aronlindberg.com/build-studio">Build Studio</a> &middot; <a href="https://aronlindberg.substack.com">Substack</a></div>
   <div><a href="mailto:aron.lindberg@stevens.edu">aron.lindberg@stevens.edu</a></div>
 </div>
 
 <script>
-// Substack post outlines: 12 chapters × 4 posts
-const POSTS = {
-'ch-intro': [
-  { n:'Post 1', title:'Build Studio: The Beta Test', hook:'This summer is a beta test — for a new kind of studio, a new kind of process, and a new set of ideas about what it means to build with machines while centering humans.',
-    beats:['What Build Studio is: not a course with a syllabus but a studio with a culture — building constantly, entrepreneurial mindset, centering humans, embracing experimentation','The four teams: a voice-commanded safety drone, an off-road autonomous vehicle, an AI research agent, and a video documentary on how young people experience AI and imagine their futures','Why "beta test": the methods, the culture, and the framework are all being developed alongside the projects — nothing here is settled','What all four teams share: real users, real constraints, AI as a genuine collaborator at every stage — not a shortcut bolted on at the end','Two things get built: the four projects, and the people building them'] },
-  { n:'Post 2', title:'The Jagged Edge of Performance', hook:'These tools are extraordinary. They are also wrong in ways you can\'t predict, and sometimes they restrict the very creativity you brought them in to amplify.',
-    beats:['What the jagged edge is: not a smooth capability curve but a surface with sharp peaks and sudden drops — extraordinary in some places, unreliable or limiting in others','Where the tools genuinely exceed human capacity: synthesis speed, variation generation, pattern recognition across domains, tireless iteration','The four pitfalls this book is built around: hallucination (confidently wrong), creativity reduction (narrowing toward generic), cognitive offloading (turning off your own thinking), confident misdirection (leading you the wrong way with conviction)','Why you can\'t just be cautious: the power is real and the work requires it — the discipline is learning to leverage it while staying alert to where it fails'] },
-  { n:'Post 3', title:'The Gap No One Has Closed', hook:'We\'ve learned to center the human in design. We have no idea how to build together with machines. That\'s what this summer is for.',
-    beats:['What current design, build, and engineering processes do well: centering users, iterating on feedback, shipping working products — these frameworks are real and they work','What they don\'t do: integrate AI as a genuine collaborator at every stage — they treat it as a tool, a shortcut, or a feature to add at the end','The specific gap: not "how do I use AI" but "how do we build together" — shared judgment, shared authorship, accountability for what the system produces','Why this gap hasn\'t been closed yet: the tools moved faster than the practice, and nobody has written the practitioner playbook — this book is an attempt'] },
-  { n:'Post 4', title:'A Book Both Planned and Emergent', hook:'This book comes from an interaction between what I think I know, what the teams discover this summer, and what happens when I work through it all with AI. It will not be exactly what I planned.',
-    beats:['The planned part: a framework for leveraging AI\'s power while avoiding its pitfalls — structured around five design stages, each rebuilt for the co-creation era','The emergent part: the summer will surface things I haven\'t anticipated, and the best of those will reshape the argument','The role of AI in writing the book itself: working with AI to structure, challenge, and develop the argument — making the book a live demonstration of its own thesis','The forward-looking stance: these posts are written prospectively, not as a recap — the argument is being made in real time alongside the work, and the pitfalls are real ones we\'re navigating as we go','The question under the method: what does building with machines do to the builder?'] }
-],
-'ch-1': [
-  { n:'Post 1', title:'From Prompt to Context', hook:'A prompt is a sentence. A context is a world. The shift between them is the whole game.',
-    beats:['What prompt engineering actually is — and why it\'s limited: single-turn optimization, no memory, no persistent environment','What context engineering is: designing the architecture of skills, documents, instructions, and summaries that an AI operates inside across a whole project','The key question context engineers ask: what does the agent need to know, in what form, organized how — before any task begins','Why this is a judgment skill, not a technical one: it requires understanding what makes a context sufficient vs. overwhelming','Know more, build more: the context you build in the machine has to be mirrored by the understanding you build in yourself'] },
-  { n:'Post 2', title:'Building the Context Architecture', hook:'Context isn\'t a file you attach. It\'s an architecture you design — with a hierarchy, a logic, and a maintenance practice.',
-    beats:['The hierarchy of skills: from broad (covering everything you do across a domain) down to narrow (specific tasks, specific outputs) — and why the hierarchy matters for agent performance','Beyond skills: the role of documents, prior outputs, and structured summaries in context design — how you put in and organize material that isn\'t code','The iterative feedback loop: recording your own reactions to AI output (Zoom calls, voice notes) and having Claude turn those into a revision plan','A concrete example: iterating through 12 outlines with Claude before a single line of manual editing — how feedback cycles compress what used to take months'] },
-  { n:'Post 3', title:'Multi-Agent Systems and Adversarial Review', hook:'A single AI that generates is useful. A system that generates and then critically reviews its own output is something else entirely.',
-    beats:['Why generative agents alone aren\'t enough: without review, AI output trends toward confident mediocrity — plausible, coherent, and unremarkable','The adversarial review agent: what it looks for, what instructions it needs, and how its output feeds back into the generative loop','The dual standard for review: trustworthiness (is this accurate, grounded, defensible?) AND generativity (is this novel, useful, genuinely new?) — both matter, and they pull in different directions','What happens when you build this system: the output improves, but so does your ability to see what\'s wrong with it — adversarial review builds judgment, not just quality'] },
-  { n:'Post 4', title:'Scaffolding Artifacts and the Harness', hook:'When your context spans hundreds of pages and multiple agents, no human can hold it in their head. You need artifacts that give you the overview.',
-    beats:['What intermediary scaffolding artifacts are: evaluation tables, dashboards, metric summaries that sit between the raw context and the final output — giving you inspectability into a system that\'s too large to read','The metrics that matter: readability, creativity, concept coverage, iteration count, how many ideas you\'ve tried and discarded — not just quality of the latest output but richness of the process','How scaffolding artifacts function as a governance layer: they make the system correctable without requiring you to read everything from scratch','The harness: when context architecture + multi-agent review + scaffolding artifacts combine into a full system you build, modulate, and nudge toward a goal — that is harness engineering. Context engineering is what everyone needs. Harness engineering is what the most complex projects require.'] }
-],
-'ch-2': [
-  { n:'Post 1', title:'Fluency Is Not Literacy', hook:'Organizations are hiring for AI fluency. They need AI literacy. These are not the same thing. A build culture forms builders, not just products.',
-    beats:['What AI fluency looks like: prompt speed, tool familiarity, workflow integration','What AI literacy looks like: knowing when the AI is wrong, narrating the decision process, maintaining accountability','The specific way fluency-without-literacy breaks: confidently wrong AI, no one catches it','How to test for literacy in a hiring or team context','Some friction formed us and some was just toil. Syntax formed nobody. Holding a system in your head, deciding what to build and answering for it did'] },
-  { n:'Post 2', title:'The Three Conditions', hook:'Human-AI collaboration doesn\'t happen by default. Three conditions have to be built.',
-    beats:['Condition 1: Psychological safety to show half-finished work — why this is harder with AI in the room','Condition 2: Iteration norms that don\'t confuse speed with progress','Condition 3: Shared language for distinguishing AI-generated insight from human judgment','What happens to teams that have fluency but none of these three conditions'] },
-  { n:'Post 3', title:'The Dual Evaluation Model', hook:'In a co-creative process, you evaluate two things. Most teams only evaluate one.',
-    beats:['Evaluation 1: The output — does it work for real users in real conditions?','Evaluation 2: The narrative — can you explain why the system does what it does?','Why the narrative evaluation is not secondary: it\'s how organizations learn and iterate','How to build the dual evaluation into a team\'s regular cadence, not just the final review'] },
-  { n:'Post 4', title:'What Brittle Cultures Do', hook:'Some organizations are building AI processes that will break the first time the AI is confidently wrong.',
-    beats:['The anatomy of a brittle AI culture: speed over narration, fluency over literacy, output over judgment','The specific moment brittle cultures break: when AI failure requires explanation and no one can give one','Three organizational patterns that accelerate brittleness','What durable AI culture looks like — and what it costs to build it','Brittle cultures delegate the formative work along with the tedious work'] }
-],
-'ch-3': [
-  { n:'Post 1', title:'What AI Cannot Do in the Field', hook:'AI can prepare you for fieldwork. It cannot do the fieldwork.',
-    beats:['What the discovery stage actually requires: presence, attention to non-verbal signals, tolerance for ambiguity','Where AI genuinely helps in discovery — and why that help is pre-field, not in-field','The specific things that are lost when teams substitute AI synthesis for field observation','Why this matters more as AI gets better at simulation: the better the simulation, the easier the shortcut','The model wasn\'t in the room. Listening to someone whose work you don\'t share, without telling them what they need, is a discipline of character, not a technique'] },
-  { n:'Post 2', title:'Synthetic Personas as Assumption Testing', hook:'AI-generated personas aren\'t users. They\'re a map of your own assumptions. Use them that way.',
-    beats:['What synthetic personas are actually good for: surfacing what you assume before you go to the field','The difference between a synthetic persona used as an assumption test vs. a synthetic persona used as a substitute for research','How to construct synthetic personas that force you to identify gaps rather than fill them','The Build Studio teams that used synthetic personas well — and what they discovered when they got to real users','A persona is an average. The person in front of you is not'] },
-  { n:'Post 3', title:'The Pre-Field / Post-Field Distinction', hook:'AI belongs in discovery. The discipline is knowing which side of the field it belongs on.',
-    beats:['Pre-field AI: sharpening questions, mapping assumptions, generating interview guides','Post-field AI: transcript analysis, pattern surfacing, theme synthesis across sessions','The danger zone: using post-field tools before the field — letting AI tell you what you\'ll find','How the Build Studio teams learned to sequence this correctly, and what it cost when they didn\'t'] },
-  { n:'Post 4', title:'The Discovery Failure Modes', hook:'Teams that shortcut discovery don\'t skip it. They do it wrong, faster.',
-    beats:['Failure mode 1: AI synthesis as a substitute for field observation — and what gets missed','Failure mode 2: Question sharpening without question asking — knowing the right questions but not running them','Failure mode 3: Confirmation via synthetic persona — using AI to validate what you already believe','What recovery looks like: how the Build Studio teams caught and corrected each of these','Failure mode: attending to the transcript instead of the person'] }
-],
-'ch-4': [
-  { n:'Post 1', title:'Why Framing Gets Skipped', hook:'The most important stage of the design process is the one teams most want to rush through.',
-    beats:['The pressure to move from discovery to generation without stopping to frame','What "framing" actually is: a judgment call about what matters, encoded as a problem statement','Why AI makes skipping framing easier — and more dangerous','The cost of a bad frame: it doesn\'t show up immediately, it shows up in validation'] },
-  { n:'Post 2', title:'The Mirror Test', hook:'AI-generated problem statements show you what you\'ve already decided. That\'s the test.',
-    beats:['What the mirror test is: using AI\'s framing output to reveal your own embedded assumptions','How to run a mirror test: generate multiple AI framings, then interrogate the shared assumptions beneath them','What the mirror test found in the Build Studio cases: the assumptions teams didn\'t know they had','When the mirror test fails — and what to do when no framing feels right'] },
-  { n:'Post 3', title:'Framing Is a Values Decision', hook:'When you choose a problem statement, you\'re choosing whose problem it is. AI cannot make that choice.',
-    beats:['What\'s encoded in a problem statement: who counts, what trade-offs are acceptable, what success means','Why competing framings are often incompatible — they reflect different underlying values, not just different emphases','The cases where AI framing masked a values disagreement the team hadn\'t surfaced','How to make framing decisions transparent and accountable, not just fast','Framing decides whose problem counts. Choose it as if the people affected were in the room'] },
-  { n:'Post 4', title:'HMW Generation with AI — and Its Hazards', hook:'"How Might We" prompts are powerful. AI can generate hundreds. That\'s exactly the problem.',
-    beats:['The HMW format and why it works: reframing problems as design opportunities','What AI does well: generating range, inverting constraints, crossing domains','The specific hazard: volume without selection discipline produces noise, not direction','How to use AI-generated HMWs as input to a human convergence process — not as the output of one'] }
-],
-'ch-5': [
-  { n:'Post 1', title:'The Quantity Problem', hook:'AI can generate 100 ideas in the time it takes a human to generate 5. That is not an advantage unless you know what to do with it.',
-    beats:['Why generative quantity is a design hazard as much as an asset','What happens to teams that accept AI output as ideation output: pattern convergence, false breadth','The specific cognitive failure: mistaking volume for coverage','How the Build Studio teams learned to treat AI generation as raw material, not finished ideas'] },
-  { n:'Post 2', title:'The 100-Ideas Exercise', hook:'Generating 100 ideas is easy with AI. The discipline is in what you do at idea 101.',
-    beats:['What the exercise is: structured AI-assisted divergence with explicit human convergence gates','Why 100 ideas and not 10 or 1,000: the number is chosen to force discomfort, not efficiency','The convergence gate: the moment where a human has to choose what to pursue, and why','What the exercise reveals about the team\'s implicit selection criteria — and why that revelation matters'] },
-  { n:'Post 3', title:'Resonance vs. Cleverness', hook:'AI ideas tend to be clever. Good ideas tend to resonate. These are different things.',
-    beats:['What "resonance" means in this context: an idea that connects to what you observed in the field, not just what seems interesting','Why AI overindexes on cleverness: it optimizes for novelty and coherence, not for human truth','The Build Studio teams\' sorting process: how they distinguished resonant ideas from clever ones','Building resonance as a selection criterion into the ideation process explicitly'] },
-  { n:'Post 4', title:'Convergence Is Always Human', hook:'This is the principle the chapter is built on. Here\'s why it\'s non-negotiable.',
-    beats:['What convergence requires: judgment about what matters, which is always grounded in values and observation','Why AI convergence fails: it selects for internal coherence and pattern frequency, not human relevance','The specific failure mode of delegated convergence: plausible directions that no one can actually defend','How to structure the human convergence step so it\'s disciplined, not arbitrary','Taste is formed slowly, by exposure and judgment. When you can generate twenty versions in an hour, knowing which one is good is the craft'] }
-],
-'ch-6': [
-  { n:'Post 1', title:'The Cost Collapse', hook:'Prototyping used to cost weeks and thousands of dollars. Now it costs an afternoon. That changes everything — including the discipline required.',
-    beats:['What the cost collapse actually means: the economic barrier to building is gone','What the cost collapse does not change: the epistemic value of a prototype depends on what it tests','Why cheaper prototypes create a new failure mode: more prototypes, less learning','The Build Studio teams who built fast and learned slowly — and what slowed them down','When making is cheap, the scarce thing is knowing what is worth making, and for whom'] },
-  { n:'Post 2', title:'Good Enough to Be Wrong', hook:'The right prototype is the one that can be falsified. Not the one that looks finished.',
-    beats:['What "good enough to be wrong" means: enough fidelity to generate a testable hypothesis, no more','Why the standard is hard to hold when building is easy: the temptation to keep refining','The specific fidelity questions: what does this prototype need to demonstrate? What must it not hide?','How the Build Studio teams set and held the "good enough to be wrong" threshold — and when they failed to'] },
-  { n:'Post 3', title:'Over-Refinement as Failure Mode', hook:'The most dangerous prototype is the one that looks too finished to test honestly.',
-    beats:['What over-refinement is: building past the point where honest testing is possible','Why AI makes over-refinement easier: the quality ceiling on AI-assisted output is much higher than on hand-built prototypes','The social cost of over-refinement: users and stakeholders respond to polish, not to the underlying hypothesis','How to use deliberate constraint (time-boxing, fidelity caps) to prevent over-refinement'] },
-  { n:'Post 4', title:'When the Building Tool Is the AI', hook:'Building an AI product with AI raises a question nobody has answered cleanly: who is responsible for the thing that got built?',
-    beats:['The specific accountability question: when AI generates a component, who owns it?','What this means for design documentation: the artifact is not self-explanatory','The Build Studio cases where AI-built components created unexpected behavior — and what the teams did','How to maintain harness engineer accountability when the prototype writes its own code'] }
-],
-'ch-7': [
-  { n:'Post 1', title:'Who Is Responsible When AI Fails', hook:'This is not a legal question. It\'s a design question. And the design answer is clearer than the legal one.',
-    beats:['The legal framing of AI accountability — and why it\'s not useful for practitioners','The design framing: if you cannot explain why your system does what it does, you cannot improve it when it fails','What "responsible" means in this context: not blame, but the ability to iterate','Why the harness engineer framing resolves the accountability question — and what it requires','The ownership rule: never ship what you can\'t explain. Own it as if you had typed every character','Stewardship over authorship: you\'re responsible for what is in your care, not only for what you personally produced'] },
-  { n:'Post 2', title:'Harness Engineer Accountability in Practice', hook:'Accountability isn\'t about ownership. It\'s about explanation.',
-    beats:['What the harness engineer is accountable for: the behavior of the system, not just the decisions made in building it','The explanation requirement: can you narrate why the system does what it does at each decision point?','What this looks like in practice: documentation, design rationale, testable claims about system behavior','The Build Studio teams that built accountable systems — and what their documentation looked like','Cognitive ownership and epistemic debt (explanation-gate evidence)'] },
-  { n:'Post 3', title:'Evals as Design Practice', hook:'Evaluation frameworks for AI behavior are usually treated as engineering problems. They are design problems.',
-    beats:['What an eval is in the AI context: a structured test of whether the system does what you intended','Why evals are a design practice: they require judgment about what matters, which is always a design question','How to build evals into the design process rather than appending them at the end','The specific evals the Build Studio teams built — and what they discovered about their own systems'] },
-  { n:'Post 4', title:'The Taxonomy of Systematic AI Failure', hook:'AI fails in patterns. Knowing the patterns is the first step to designing around them.',
-    beats:['The main failure categories: hallucination, distributional shift, specification gaming, confident wrongness','What each failure mode looks like in a deployed product context','The mitigation strategies: not elimination (impossible) but detection and recovery','How the Build Studio teams encountered each failure mode and what they built in response'] }
-],
-'ch-8': [
-  { n:'Post 1', title:'The Stage AI Cannot Do', hook:'AI can simulate a user test. It cannot run one. Here\'s why that difference matters.',
-    beats:['What real validation requires: real users, real conditions, real behavior — not predicted behavior','Why AI simulation of user testing fails: it predicts what users should do, not what they actually do','The specific information that only comes from being in the room: non-verbal signals, workarounds, confusion','Why this stage justifies everything that comes before it — and what happens when teams skip it','Honest validation: no dark patterns, no manufactured urgency, no metrics that count engagement as help'] },
-  { n:'Post 2', title:'Testing a System, Not an Artifact', hook:'When your product includes a language model, you are not testing a stable thing. You are testing a system that behaves differently every time.',
-    beats:['The traditional assumption of validation: the thing being tested is fixed','What changes with AI products: behavior varies by context, phrasing, session state, user mental model','What this means for test design: you need more sessions, more variation, more systematic documentation','How the Build Studio teams adapted their validation protocols for non-deterministic products','Test with the edge cases first. They\'re who gets designed out first'] },
-  { n:'Post 3', title:'What You Miss When You\'re Not in the Room', hook:'The most important data from a user test is often the data you can\'t put in a transcript.',
-    beats:['Non-verbal signals: hesitation, physical posture, micro-expressions, the moment someone gives up trying to explain','What AI post-processing of transcripts misses: everything that wasn\'t said','The discipline of in-person observation: what to watch for, how to note it, how to use it','Why remote testing is insufficient for AI products — and what hybrid protocols can recover'] },
-  { n:'Post 4', title:'Synthesis After Testing', hook:'AI is genuinely good at synthesizing test findings. Here\'s how to use that capability without losing the judgment layer.',
-    beats:['Where AI helps in post-testing synthesis: pattern surfacing across sessions, clustering findings, drafting next-iteration priorities','Where AI synthesis fails: it weights frequency over significance, pattern over anomaly','The human judgment layer in synthesis: choosing what to act on is always a design decision','How to structure AI-assisted synthesis so it supports rather than replaces the interpretation step'] }
-],
-'ch-9': [
-  { n:'Post 1', title:'Where Design Thinking Ends', hook:'Every design thinking framework ends at testing. Real products don\'t.',
-    beats:['The handoff problem: what happens when a co-created product leaves the studio and enters an organization','What the standard handoff looks like: a deck, a prototype, a recommendation — and then silence','Why the handoff is especially fragile for AI products: the conditions that made the product work rarely transfer','What the Build Studio teams discovered about handoff on the three cases','Shipping is a promise, not a handoff. The feedback loop is how you keep it'] },
-  { n:'Post 2', title:'Three Patterns That Break Co-Created Products', hook:'Co-created products break in organizations in predictable ways. The patterns are learnable.',
-    beats:['Pattern 1: The AI literacy gap — the team that built it can explain it; the team that inherits it cannot','Pattern 2: The governance void — no one owns the system\'s behavior once the builders are gone','Pattern 3: The iteration freeze — organizations stop updating what they don\'t understand','What each pattern costs — and when in the post-launch lifecycle it shows up'] },
-  { n:'Post 3', title:'The Governance Layer', hook:'Every AI product ships with a governance layer, whether it was designed or not.',
-    beats:['What the governance layer is: the structures, roles, and protocols that determine what happens when the system fails','What an undesigned governance layer looks like: ad hoc escalation, no accountability assignment, no update protocol','What a designed governance layer includes: behavior documentation, failure protocols, update authority, review cadence','How to build the governance layer during the design process, not after shipping','Fidelity after launch: who keeps listening once the team has moved on?'] },
-  { n:'Post 4', title:'The Internal Build Studio Model', hook:'The alternative to the standard handoff is not a better handoff. It\'s a different organizational structure.',
-    beats:['What an internal Build Studio is: a persistent team that retains design accountability after shipping','Why the alternative works: it keeps AI literacy and iteration capacity inside the organization','What this costs: it requires organizational investment in a function that doesn\'t map to existing job categories','How organizations that have built this have structured it — and what the minimum viable version looks like'] }
-],
-'ch-10': [
-  { n:'Post 1', title:'What Is Being Automated', hook:'A generation is graduating into a labor market that is automating the skills they trained for. This chapter names what\'s actually at risk.',
-    beats:['The skills most exposed: task execution, basic analysis, first-draft production, structured research','The skills least exposed: judgment under ambiguity, accountability narration, client and user relationships','Why the exposure is not evenly distributed: seniority, context, domain all affect the automation frontier','What this means for the students graduating into this market — and the managers hiring them'] },
-  { n:'Post 2', title:'The Dual Portfolio', hook:'The portfolio of the AI era has two parts. Most people are only building one.',
-    beats:['Portfolio part 1: the work — AI-assisted output at quality and speed that demonstrates frontier fluency','Portfolio part 2: the narration — the documented reasoning behind how the work was made','Why both parts are required: output without narration looks undifferentiated; narration without output is unverifiable','What a dual portfolio looks like in practice — and how to start building it now'] },
-  { n:'Post 3', title:'Three Career Paths', hook:'The harness engineer role manifests differently depending on where you sit in an organization. Here are the three main configurations.',
-    beats:['Path 1: The embedded practitioner — inside a product or engineering team, responsible for AI behavior at the component level','Path 2: The forward-deployed specialist — client-facing, responsible for fitting AI capability to organizational context','Path 3: The internal studio lead — building and maintaining a team that holds AI literacy organizationally','What each path requires, what it pays, and what it builds toward'] },
-  { n:'Post 4', title:'Builder Identity', hook:'The professional identity of the AI era is not "AI user." It\'s builder.',
-    beats:['What builder identity means: orientation toward making things that work for people, with whatever tools are available','Why the identity matters: it determines what you optimize for when the tools change','The difference between builders and operators — and why the distinction is getting sharper','What it takes to develop and sustain builder identity in a labor market that is trying to make everyone an operator','A vocation, not just a job: the work forms you, so choose work that forms you well'] }
-],
-'ch-epi': [
-  { n:'Post 1', title:'What AI Can Simulate', hook:'The capabilities keep expanding. The gap keeps being the same gap.',
-    beats:['The expanding list: AI can now simulate empathy, model perspective, generate emotionally resonant language','What simulation means technically: pattern matching on expressions of human care, not the underlying state','Why the simulation is increasingly convincing — and why that makes the gap more important, not less','The specific design contexts where simulation is sufficient — and the ones where it isn\'t'] },
-  { n:'Post 2', title:'Empathy vs. Simulation', hook:'The difference between empathy and its simulation is not philosophical. It is functional.',
-    beats:['What empathy does that simulation doesn\'t: grounds design in the specific person in front of you, not the average of all similar people','Where simulation breaks: novel situations, high-stakes context, users who don\'t match the training distribution','The design risk of mistaking simulation for empathy: decisions made as if users were understood when they weren\'t','How to test whether you\'re working from simulation or real understanding'] },
-  { n:'Post 3', title:'The Permanent Role', hook:'As AI gets more capable, the gap doesn\'t close. It moves.',
-    beats:['Why the gap is structural: empathy requires a subject, and AI has no subjectivity','The moving gap: as AI gets better at simulation, the human role shifts to the situations simulation can\'t reach','What the permanent role is: presence, accountability, and the willingness to be responsible for real people in real conditions','Why this is the argument the whole book was building toward','Building with machines is building with what you received. That calls for humility, not pride of authorship'] },
-  { n:'Post 4', title:'Where the Design Process Begins', hook:'AI can discover, frame, generate, build, and validate. The design process still begins with a human deciding it matters.',
-    beats:['The moment that starts everything: a human choosing to pay attention to another human\'s experience','Why that moment cannot be automated: it requires a decision about what is worth caring about','What this means for the future of human-centered design: not threatened, but clarified','The one thing that makes all the rest of the book possible — and what it asks of the designer','The final measure: whether the people you built for are better off, and whether you became someone worth trusting in the making'] }
-]
-};
-
-const FULLPOSTS = {
-'ch-intro': {
-plain: `A SUMMER AT THE EDGE
-Build Studio, Summer 2026. A beta test for building with machines while centering humans.
-
----
-
-In June 2026, four teams walked into a studio at Stevens Institute of Technology with a single instruction: build something real for real users, with AI as a full partner in the process. No templates. No prescribed methods. Build culture, not course culture — which means four things: build constantly, bring an entrepreneurial mindset, keep humans at the center of every decision, and embrace experimentation as a way of thinking, not just a technique.
-
-By August, all four teams will have something working.
-
-The first team is building a voice-commanded safety drone: a quadcopter you can talk to, describe a workplace hazard, and send to investigate — designed for environments too dangerous for the humans who need information from them. The second is building an autonomous off-road vehicle that navigates without maps, lanes, or predictable surfaces, for disaster response, agriculture, and environments where infrastructure doesn't exist. The third is building an AI research agent: an autonomous thinking partner for academic work, designed to surface the assumptions researchers can't see in their own reasoning and make the logic of knowledge construction more transparent.
-
-The fourth team is doing something different. They're making a documentary — a video project about how young people today actually experience AI: how it shows up in their daily lives, how it shapes their sense of what's possible, and how they imagine their futures in a world being reshaped around them. No prototype, no system architecture. Just cameras, interviews, and the most important design question of all: what do real people — people who didn't choose to be at the frontier — actually think is happening to them?
-
-All four projects are cases. All four will run as evidence through this book.
-
----
-
-THE PROBLEM THIS BOOK IS SOLVING
-
-There is a large and growing library of books about AI and work. Ethan Mollick's Co-Intelligence (2024) is among the most useful — genuinely observant and honest about what working with AI actually feels like. Mollick introduces the idea of the "jagged frontier" of AI capability: not a smooth curve of improvement but an uneven surface where AI is startlingly capable in some places and unexpectedly broken in others, and where the terrain shifts faster than our mental maps can update.
-
-But there is a specific question the growing library doesn't answer: what happens to the design and build process — the actual practice of making things for people — when AI becomes a genuine collaborator at every stage?
-
-We have excellent answers to the question of how to center humans in design. The IDEO Field Guide to Human-Centered Design lays out three phases — Inspiration, Ideation, Implementation — and the specific practices that make each one work. The Luma Institute's Innovating for People gives practitioners 36 methods organized around three modes: looking, understanding, making. The HBR collection on design thinking assembles the best arguments for why these practices belong in every organization. These are serious, practical frameworks. They work.
-
-What they were not designed for is a process in which AI participates at every stage: pre-field synthesis before discovery, competing framings generated in seconds, a hundred ideas before breakfast, a working prototype by afternoon. The economics of design have changed. The speed has changed. And the accountability structure — who is responsible for what got made — has changed in ways that none of these frameworks address.
-
-That is the gap. This book is an attempt to close it.
-
----
-
-THE CRAFTSMAN PROBLEM
-
-Richard Sennett opens The Craftsman (2008) with a deceptively simple claim: craftsmanship means doing something well for its own sake. The carpenter who planes a door until it fits perfectly — not because the client will notice, but because imprecision is a form of dishonesty to the material — represents something important about what it means to be skilled. Sennett traces this ethic through history and arrives at a question that has become newly urgent: what happens to craftsmanship when the relationship between hand and mind is disrupted?
-
-AI disrupts that relationship in a specific way. It can generate, very quickly, outputs that look like the product of sustained craft — a well-structured argument, a working piece of code, a plausible design solution — without the understanding that normally underlies those outputs. The output arrives without the learning. The danger, for the person using the tool, is that they begin to mistake received fluency for developed judgment.
-
-This is what I mean by cognitive offloading: not laziness, but the gradual erosion of the thinking you used to do yourself because the tool does a version of it faster. Mollick warns about this in Co-Intelligence: the risk isn't that AI will replace your thinking, but that you'll stop thinking because AI makes it easy not to. Sennett would recognize the pattern. It is what happens to any craftsperson who starts depending on a tool they don't fully understand.
-
-The other pitfall the craftsman analogy illuminates is creativity reduction. AI systems trained on existing work tend toward the plausible center — toward outputs that fit patterns rather than break them. This is useful for synthesis and harmful for genuine innovation. When you're trying to discover something genuinely new about how a user experiences a problem, you need to be surprised. AI, most of the time, is not in the business of surprise. It is in the business of coherent extrapolation from what already exists.
-
-The teams this summer will encounter both of these failure modes. The question is not whether they'll hit the jagged edge. They will. The question is whether they'll recognize it when they do, and whether they'll have the discipline to work through it rather than accept whatever output is in front of them.
-
----
-
-THE FOUR PITFALLS
-
-This book is organized around a framework for leveraging AI's power while actively resisting its failure modes. There are four of them, and they appear at every stage of the design and build process:
-
-Hallucination. AI systems generate confident outputs that are factually wrong — not obviously wrong, but wrong in the way that passes a quick read and only reveals itself under scrutiny. Teams that move fast and don't verify will build on false foundations.
-
-Creativity reduction. AI narrows the option space toward the probable. When you ask it to generate ideas, it generates ideas that fit existing patterns. The discipline required is structured divergence: using AI to expand range while insisting on human judgment about what is genuinely new versus what is merely coherent.
-
-Cognitive offloading. The more you rely on AI to think, the less you think yourself. This is not a metaphor — it is a documented effect. The teams that struggle this summer will be the ones who use AI to avoid hard thinking, not the ones who use it to do hard thinking faster.
-
-Confident misdirection. The most dangerous failure mode. AI leads you convincingly in the wrong direction — a persuasive framing that misses the real problem, a well-reasoned rationale for a solution nobody needs. The danger is proportional to how fluently the output is written. The better AI gets at generating text, the more important it becomes to evaluate the argument, not just the prose.
-
-These are not reasons to avoid AI. They are reasons to use it with discipline. Guarding creativity is not the same as refusing the tools. It is knowing where the tools fail and building your process around that knowledge.
-
----
-
-WHY A BETA TEST
-
-This summer is a beta test in the literal sense: we are running the process to see what breaks, so we can fix it before we hand it to others.
-
-Build Studio is a new kind of studio — not a design consultancy, not a university course, not a startup incubator, but something that takes the best of all three. The four teams are operating without a safety net: real users, real stakes, real AI tools at the frontier of what is currently possible. The methods in this book are being tested against their work in real time. What the teams discover will shape what the book argues.
-
-This means the book is both planned and emergent. The planned part is the framework: five stages of the design and build process, each one examined for what AI changes about what it requires of humans. The emergent part is the evidence: what the teams actually encounter, where the framework holds and where it breaks, what needs to be added that I didn't anticipate.
-
-I am also working on this book with AI. That is not a disclosure — it is a design decision. If the argument is that you can leverage AI's power while maintaining human judgment and creativity, then writing the book without AI would be a failure of nerve. The book should demonstrate what it argues.
-
----
-
-WHAT COMES NEXT
-
-Each chapter maps to one or more stages of the design and build process, and asks the same question at a different point: where does AI help, where does it hurt, and what does the human need to do to stay in control of both?
-
-The chapters draw on all four cases as longitudinal evidence. The same teams, the same projects, ten weeks of real work against real constraints. The drone and the vehicle and the research agent push into the technical frontier of what AI can currently build. The documentary asks the question underneath all of it: what do the people most affected by AI futures actually think about them?
-
-The first two chapters are about stance and culture — the mental model and the organizational environment that make the rest possible. The middle seven are about the process itself, stage by stage. The final two are about what happens after: when the thing ships, and what the profession of building looks like when machines can do most of what we used to train people to do.
-
-The epilogue is about the thing AI can't do. It can discover. It can frame. It can generate, build, and validate. It cannot care.
-
-That, in the end, is what this summer is about.
-
----
-
-References: Mollick, E. (2024). Co-Intelligence. Portfolio/Penguin. | IDEO (2015). The Field Guide to Human-Centered Design. IDEO.org. | Luma Institute (2012). Innovating for People. Luma Institute. | HBR's 10 Must-Reads on Design Thinking. Harvard Business Review Press. | Sennett, R. (2008). The Craftsman. Yale University Press.
-
-This post is part of the Co-Creation series. Each chapter of the book begins as a Substack post, written prospectively — before the argument is settled, while the evidence is still being gathered. Subscribe to follow the work as it develops.`,
-
-html: `<p class="fp-meta">Build Studio, Summer 2026 &middot; Introduction</p>
-<p>In June 2026, four teams walked into a studio at Stevens Institute of Technology with a single instruction: build something real for real users, with AI as a full partner in the process. No templates. No prescribed methods. Build culture, not course culture &mdash; which means four things: build constantly, bring an entrepreneurial mindset, keep humans at the center of every decision, and embrace experimentation as a way of thinking, not just a technique.</p>
-<p>By August, all four teams will have something working.</p>
-<p>The first team is building a voice-commanded safety drone: a quadcopter you can talk to, describe a workplace hazard, and send to investigate &mdash; designed for environments too dangerous for the humans who need information from them. The second is building an autonomous off-road vehicle that navigates without maps, lanes, or predictable surfaces, for disaster response, agriculture, and environments where infrastructure doesn&rsquo;t exist. The third is building an AI research agent: an autonomous thinking partner for academic work, designed to surface the assumptions researchers can&rsquo;t see in their own reasoning and make the logic of knowledge construction more transparent.</p>
-<p>The fourth team is doing something different. They&rsquo;re making a documentary &mdash; a video project about how young people today actually experience AI: how it shows up in their daily lives, how it shapes their sense of what&rsquo;s possible, and how they imagine their futures in a world being reshaped around them. No prototype, no system architecture. Just cameras, interviews, and the most important design question of all: what do real people &mdash; people who didn&rsquo;t choose to be at the frontier &mdash; actually think is happening to them?</p>
-<p>All four projects are cases. All four will run as evidence through this book.</p>
-<hr class="fp-rule">
-<h2>The Problem This Book Is Solving</h2>
-<p>There is a large and growing library of books about AI and work. Ethan Mollick&rsquo;s <em>Co-Intelligence</em> (2024) is among the most useful &mdash; genuinely observant and honest about what working with AI actually feels like. Mollick introduces the idea of the &ldquo;jagged frontier&rdquo; of AI capability: not a smooth curve of improvement but an uneven surface where AI is startlingly capable in some places and unexpectedly broken in others, and where the terrain shifts faster than our mental maps can update.</p>
-<p>But there is a specific question the growing library doesn&rsquo;t answer: what happens to the design and build process &mdash; the actual practice of making things for people &mdash; when AI becomes a genuine collaborator at every stage?</p>
-<p>We have excellent answers to the question of how to center humans in design. The IDEO <em>Field Guide to Human-Centered Design</em> lays out three phases &mdash; Inspiration, Ideation, Implementation &mdash; and the specific practices that make each one work. The Luma Institute&rsquo;s <em>Innovating for People</em> gives practitioners 36 methods organized around three modes: looking, understanding, making. The HBR collection on design thinking assembles the best arguments for why these practices belong in every organization. These are serious, practical frameworks. They work.</p>
-<p>What they were not designed for is a process in which AI participates at every stage: pre-field synthesis before discovery, competing framings generated in seconds, a hundred ideas before breakfast, a working prototype by afternoon. The economics of design have changed. The speed has changed. And the accountability structure &mdash; who is responsible for what got made &mdash; has changed in ways that none of these frameworks address.</p>
-<p>That is the gap. This book is an attempt to close it.</p>
-<hr class="fp-rule">
-<h2>The Craftsman Problem</h2>
-<p>Richard Sennett opens <em>The Craftsman</em> (2008) with a deceptively simple claim: craftsmanship means doing something well for its own sake. The carpenter who planes a door until it fits perfectly &mdash; not because the client will notice, but because imprecision is a form of dishonesty to the material &mdash; represents something important about what it means to be skilled. Sennett traces this ethic through history and arrives at a question that has become newly urgent: what happens to craftsmanship when the relationship between hand and mind is disrupted?</p>
-<p>AI disrupts that relationship in a specific way. It can generate, very quickly, outputs that look like the product of sustained craft &mdash; a well-structured argument, a working piece of code, a plausible design solution &mdash; without the understanding that normally underlies those outputs. The output arrives without the learning. The danger, for the person using the tool, is that they begin to mistake received fluency for developed judgment.</p>
-<p>This is what I mean by cognitive offloading: not laziness, but the gradual erosion of the thinking you used to do yourself because the tool does a version of it faster. Mollick warns about this in <em>Co-Intelligence</em>: the risk isn&rsquo;t that AI will replace your thinking, but that you&rsquo;ll stop thinking because AI makes it easy not to. Sennett would recognize the pattern. It is what happens to any craftsperson who starts depending on a tool they don&rsquo;t fully understand.</p>
-<p>The other pitfall the craftsman analogy illuminates is creativity reduction. AI systems trained on existing work tend toward the plausible center &mdash; toward outputs that fit patterns rather than break them. This is useful for synthesis and harmful for genuine innovation. When you&rsquo;re trying to discover something genuinely new about how a user experiences a problem, you need to be surprised. AI, most of the time, is not in the business of surprise. It is in the business of coherent extrapolation from what already exists.</p>
-<hr class="fp-rule">
-<h2>The Four Pitfalls</h2>
-<p>This book is organized around a framework for leveraging AI&rsquo;s power while actively resisting its failure modes. There are four of them, and they appear at every stage of the design and build process:</p>
-<p><strong>Hallucination.</strong> AI systems generate confident outputs that are factually wrong &mdash; not obviously wrong, but wrong in the way that passes a quick read and only reveals itself under scrutiny. Teams that move fast and don&rsquo;t verify will build on false foundations.</p>
-<p><strong>Creativity reduction.</strong> AI narrows the option space toward the probable. When you ask it to generate ideas, it generates ideas that fit existing patterns. The discipline required is structured divergence: using AI to expand range while insisting on human judgment about what is genuinely new versus what is merely coherent.</p>
-<p><strong>Cognitive offloading.</strong> The more you rely on AI to think, the less you think yourself. The teams that struggle this summer will be the ones who use AI to avoid hard thinking, not the ones who use it to do hard thinking faster.</p>
-<p><strong>Confident misdirection.</strong> The most dangerous failure mode. AI leads you convincingly in the wrong direction &mdash; a persuasive framing that misses the real problem, a well-reasoned rationale for a solution nobody needs. The danger is proportional to how fluently the output is written. The better AI gets at generating text, the more important it becomes to evaluate the argument, not just the prose.</p>
-<p>These are not reasons to avoid AI. They are reasons to use it with discipline. Guarding creativity is not the same as refusing the tools. It is knowing where they fail and building your process around that knowledge.</p>
-<hr class="fp-rule">
-<h2>Why a Beta Test</h2>
-<p>This summer is a beta test in the literal sense: we are running the process to see what breaks, so we can fix it before we hand it to others.</p>
-<p>Build Studio is a new kind of studio &mdash; not a design consultancy, not a university course, not a startup incubator, but something that takes the best of all three. The four teams are operating without a safety net: real users, real stakes, real AI tools at the frontier of what is currently possible. The methods in this book are being tested against their work in real time. What the teams discover will shape what the book argues.</p>
-<p>This means the book is both planned and emergent. The planned part is the framework: five stages of the design and build process, each one examined for what AI changes about what it requires of humans. The emergent part is the evidence: what the teams actually encounter, where the framework holds and where it breaks, what needs to be added that I didn&rsquo;t anticipate.</p>
-<p>I am also working on this book with AI. That is not a disclosure &mdash; it is a design decision. If the argument is that you can leverage AI&rsquo;s power while maintaining human judgment and creativity, then writing the book without AI would be a failure of nerve. The book should demonstrate what it argues.</p>
-<hr class="fp-rule">
-<h2>What Comes Next</h2>
-<p>Each chapter maps to one or more stages of the design and build process, and asks the same question at a different point: where does AI help, where does it hurt, and what does the human need to do to stay in control of both?</p>
-<p>The first two chapters are about stance and culture &mdash; the mental model and the organizational environment that make the rest possible. The middle seven are about the process itself, stage by stage. The final two are about what happens after: when the thing ships, and what the profession of building looks like when machines can do most of what we used to train people to do.</p>
-<p>The epilogue is about the thing AI can&rsquo;t do. It can discover. It can frame. It can generate, build, and validate. It cannot care.</p>
-<p>That, in the end, is what this summer is about.</p>
-<hr class="fp-rule">
-<p class="fp-cite">Mollick, E. (2024). <em>Co-Intelligence.</em> Portfolio/Penguin. &nbsp;&middot;&nbsp; IDEO (2015). <em>The Field Guide to Human-Centered Design.</em> IDEO.org. &nbsp;&middot;&nbsp; Luma Institute (2012). <em>Innovating for People.</em> Luma Institute. &nbsp;&middot;&nbsp; <em>HBR&rsquo;s 10 Must-Reads on Design Thinking.</em> Harvard Business Review Press. &nbsp;&middot;&nbsp; Sennett, R. (2008). <em>The Craftsman.</em> Yale University Press.</p>
-<p class="fp-cite" style="margin-top:14px;font-style:normal;color:#aaa;font-size:11px;">This post is part of the Co-Creation series. Each chapter of the book begins as a Substack post, written prospectively &mdash; before the argument is settled, while the evidence is still being gathered. Subscribe to follow the work as it develops.</p>`
-},
-'ch-1': {
-plain: `THE CONTEXT ENGINEER
-Chapter 1 · Build Studio, Summer 2026
-
----
-
-There is a phrase that became unavoidable in 2023: prompt engineering. If you could write the right prompt — specific enough, structured enough, with the right instructions in the right order — the AI would do what you needed it to do. Entire courses were built around it. Job titles appeared. A practice was born.
-
-Prompt engineering is real and useful. It is also insufficient.
-
-A prompt is a single input to a single conversation. It has no memory of what you built yesterday, no awareness of the project's history, no connection to the standards and patterns you've developed over months of work. Every time you start a new conversation, you start from scratch. The AI doesn't know who you are, what you've already decided, or what you're trying to build.
-
-Context engineering is the answer to that problem. Not a better prompt — a better world for the AI to operate in.
-
----
-
-FROM PROMPT TO CONTEXT
-
-The shift from prompt engineering to context engineering is a shift in what you're designing. A prompt engineer optimizes a single input. A context engineer designs a persistent environment — the architecture of skills, documents, instructions, accumulated outputs, and structured summaries that give an AI system what it needs to perform across a whole project.
-
-The difference shows up immediately in how you start a session. A prompt engineer opens a new conversation and types. A context engineer opens a new conversation and already has a context loaded: the project's guiding principles, the standards for good output, the relevant prior work, the specific constraints that matter here. The AI enters the conversation already oriented.
-
-This sounds like a technical problem — where to put the files, how to structure the folders. It isn't. It's a judgment problem: what does the agent need to know, in what form, organized how? Those are design questions. They require understanding of the work, the AI's capabilities, and the relationship between the two.
-
-That judgment is the skill. And it's learnable.
-
----
-
-BUILDING THE CONTEXT ARCHITECTURE
-
-A context architecture has a hierarchy. At the top are broad skills — markdown files or instructions that cover everything you do across a domain. A researcher might have a broad skill that describes how they approach theory construction: what counts as a contribution, what they look for in literature, how they evaluate whether an argument holds. An engineer might have one that describes their coding conventions, their preferred libraries, their tolerance for technical debt.
-
-Below the broad skills are the narrow ones: specific instructions for specific tasks. A skill for writing an abstract. A skill for running a particular kind of analysis. A skill for formatting output in a way that fits downstream use. The hierarchy means that every conversation begins with the general principles already in place, and pulls in specific guidance as the task requires.
-
-Skills are only part of the context. Documents matter too — and how you put them in matters as much as which ones you include. A 50-page paper dropped into a context window is not the same as a structured summary of that paper's key claims, organized by the questions your project is trying to answer. The context engineer decides not just what goes in, but in what form. A raw document is harder to use than a document that has been processed — summarized, annotated, restructured — to make its relevant content accessible.
-
-This takes time to build. It also compounds. A context architecture developed over months becomes a genuine asset — a representation of accumulated knowledge and judgment that makes every subsequent session faster and better.
-
----
-
-THE ITERATIVE FEEDBACK LOOP
-
-Context engineering is not just about what you put in. It's about how you work with what comes out.
-
-The most powerful practice I've developed is systematic feedback into revision cycles. When I'm working on a document — a paper, a chapter, a proposal — I don't just read the AI's output and ask for changes. I talk about it. I record a Zoom session describing what works and what doesn't: where the argument is weak, what's missing, what the output doesn't seem to understand about what I'm trying to do. Then I have Claude turn that recording into a structured revision plan.
-
-This changes the quality of the feedback fundamentally. Writing feedback requires you to already know how to fix the problem. Talking about what's wrong doesn't. It lets you articulate the problem without prescribing the solution, and then lets the AI help figure out what to do about it.
-
-The iteration cycles become the work. For a recent paper, we went through twelve outlines before a single line of prose was written manually. Each cycle, the outline got more precise — not because I was telling the AI exactly what to write, but because I was getting clearer about what I actually thought, and the AI was helping me find the form that matched the thinking.
-
-Twelve outlines sounds like a lot. It's less than a draft that isn't working.
-
----
-
-MULTI-AGENT SYSTEMS AND ADVERSARIAL REVIEW
-
-A single AI that generates is useful. A system that generates and then reviews its own output against independent criteria is something else.
-
-The problem with a single generative agent is that it optimizes for coherence and plausibility. It produces outputs that hang together, that sound right, that don't obviously contradict themselves. This is a low bar. It produces mediocre work that is hard to criticize because it has no apparent flaws — only an absence of genuine quality.
-
-Adversarial review agents change this. An adversarial agent is an AI instance with a specific mandate: find what's wrong. Not "what could be better" — that's too gentle. What is wrong. What is weak. What is vague where it needs to be precise. What is claimed without evidence. What could be challenged by a smart, skeptical reader who is not trying to be helpful.
-
-The adversarial agent and the generative agent need to be run separately, with different instructions and different perspectives. If you put them in the same conversation, the generative agent's outputs contaminate the review — the reviewer becomes an editor rather than a critic.
-
-There is a dual standard the adversarial agent should apply. Trustworthiness: is this accurate, grounded, defensible? Can it withstand scrutiny from someone who knows the domain? And generativity: is this novel, useful, genuinely new? Does it say something that needed to be said, or does it rearrange existing ideas into a plausible-sounding structure?
-
-Both matter. They pull in different directions. Output that is trustworthy but not generative is safe but forgettable. Output that is generative but not trustworthy is interesting but unreliable. The adversarial review process is what holds both standards simultaneously.
-
----
-
-SCAFFOLDING ARTIFACTS AND THE HARNESS
-
-When a project's context spans hundreds of pages — multiple papers, accumulated outputs, revision histories, feedback logs — no human can hold it in their head. You need artifacts that give you the overview.
-
-Intermediary scaffolding artifacts are the answer. These are not the final outputs of the project. They are structures that sit between the raw context and the work itself: evaluation tables, dashboards, metric summaries that make the system inspectable at a glance.
-
-The metrics that matter vary by project, but some recur: readability scores across drafts, creativity indicators (how many genuinely distinct ideas have been generated vs. variations on a theme), concept coverage (what proportion of the relevant territory has been addressed), iteration count (how many rounds have been completed, what changed at each), and novelty tracking (how many ideas were tried and abandoned versus pursued). These aren't measures of quality directly. They are measures of the richness of the process — indicators that the system is exploring rather than converging prematurely.
-
-Scaffolding artifacts also function as a governance layer. When something goes wrong — when the output drifts, when quality drops, when the project loses its way — the artifacts tell you where in the system the problem started. They make a complex, distributed process correctable without requiring you to read everything from scratch.
-
-When all of this comes together — a context architecture with a clear hierarchy, an iterative feedback loop, multi-agent review for both trustworthiness and generativity, and scaffolding artifacts that give oversight of the whole — you are doing harness engineering.
-
-Context engineering is what everyone who works seriously with AI needs to learn. It is the entry point, the fundamental skill, the practice that separates people who use AI from people who work with it.
-
-Harness engineering is what the most complex projects require. It is context engineering at the level of a system: not just designing what goes into a single context window, but building and modulating a full environment across multiple agents, multiple feedback loops, and accumulated work that would overwhelm any single human or machine working alone.
-
-The harness engineer is not managing AI. They are building a world for AI to perform in, and staying close enough to the work to know when the world needs to change.
-
----
-
-This post is part of the Co-Creation series. Each chapter of the book begins as a Substack post, written prospectively — before the argument is settled, while the evidence is still being gathered. Subscribe to follow the work as it develops.`,
-
-html: `<p class="fp-meta">Chapter 1 &middot; Build Studio, Summer 2026</p>
-<p>There is a phrase that became unavoidable in 2023: prompt engineering. If you could write the right prompt &mdash; specific enough, structured enough, with the right instructions in the right order &mdash; the AI would do what you needed it to do. Entire courses were built around it. Job titles appeared. A practice was born.</p>
-<p>Prompt engineering is real and useful. It is also insufficient.</p>
-<p>A prompt is a single input to a single conversation. It has no memory of what you built yesterday, no awareness of the project&rsquo;s history, no connection to the standards and patterns you&rsquo;ve developed over months of work. Every time you start a new conversation, you start from scratch. The AI doesn&rsquo;t know who you are, what you&rsquo;ve already decided, or what you&rsquo;re trying to build.</p>
-<p>Context engineering is the answer to that problem. Not a better prompt &mdash; a better world for the AI to operate in.</p>
-<hr class="fp-rule">
-<h2>From Prompt to Context</h2>
-<p>The shift from prompt engineering to context engineering is a shift in what you&rsquo;re designing. A prompt engineer optimizes a single input. A context engineer designs a persistent environment &mdash; the architecture of skills, documents, instructions, accumulated outputs, and structured summaries that give an AI system what it needs to perform across a whole project.</p>
-<p>The difference shows up immediately in how you start a session. A prompt engineer opens a new conversation and types. A context engineer opens a new conversation and already has a context loaded: the project&rsquo;s guiding principles, the standards for good output, the relevant prior work, the specific constraints that matter here. The AI enters the conversation already oriented.</p>
-<p>This sounds like a technical problem &mdash; where to put the files, how to structure the folders. It isn&rsquo;t. It&rsquo;s a judgment problem: what does the agent need to know, in what form, organized how? Those are design questions. They require understanding of the work, the AI&rsquo;s capabilities, and the relationship between the two.</p>
-<p>That judgment is the skill. And it&rsquo;s learnable.</p>
-<hr class="fp-rule">
-<h2>Building the Context Architecture</h2>
-<p>A context architecture has a hierarchy. At the top are broad skills &mdash; markdown files or instructions that cover everything you do across a domain. A researcher might have a broad skill that describes how they approach theory construction: what counts as a contribution, what they look for in literature, how they evaluate whether an argument holds. An engineer might have one that describes their coding conventions, their preferred libraries, their tolerance for technical debt.</p>
-<p>Below the broad skills are the narrow ones: specific instructions for specific tasks. A skill for writing an abstract. A skill for running a particular kind of analysis. A skill for formatting output in a way that fits downstream use. The hierarchy means that every conversation begins with the general principles already in place, and pulls in specific guidance as the task requires.</p>
-<p>Skills are only part of the context. Documents matter too &mdash; and how you put them in matters as much as which ones you include. A 50-page paper dropped into a context window is not the same as a structured summary of that paper&rsquo;s key claims, organized by the questions your project is trying to answer. The context engineer decides not just what goes in, but in what form. A raw document is harder to use than a document that has been processed &mdash; summarized, annotated, restructured &mdash; to make its relevant content accessible.</p>
-<p>This takes time to build. It also compounds. A context architecture developed over months becomes a genuine asset &mdash; a representation of accumulated knowledge and judgment that makes every subsequent session faster and better.</p>
-<hr class="fp-rule">
-<h2>The Iterative Feedback Loop</h2>
-<p>Context engineering is not just about what you put in. It&rsquo;s about how you work with what comes out.</p>
-<p>The most powerful practice I&rsquo;ve developed is systematic feedback into revision cycles. When I&rsquo;m working on a document &mdash; a paper, a chapter, a proposal &mdash; I don&rsquo;t just read the AI&rsquo;s output and ask for changes. I talk about it. I record a Zoom session describing what works and what doesn&rsquo;t: where the argument is weak, what&rsquo;s missing, what the output doesn&rsquo;t seem to understand about what I&rsquo;m trying to do. Then I have Claude turn that recording into a structured revision plan.</p>
-<p>This changes the quality of the feedback fundamentally. Writing feedback requires you to already know how to fix the problem. Talking about what&rsquo;s wrong doesn&rsquo;t. It lets you articulate the problem without prescribing the solution, and then lets the AI help figure out what to do about it.</p>
-<p>The iteration cycles become the work. For a recent paper, we went through twelve outlines before a single line of prose was written manually. Each cycle, the outline got more precise &mdash; not because I was telling the AI exactly what to write, but because I was getting clearer about what I actually thought, and the AI was helping me find the form that matched the thinking.</p>
-<p>Twelve outlines sounds like a lot. It&rsquo;s less than a draft that isn&rsquo;t working.</p>
-<hr class="fp-rule">
-<h2>Multi-Agent Systems and Adversarial Review</h2>
-<p>A single AI that generates is useful. A system that generates and then reviews its own output against independent criteria is something else.</p>
-<p>The problem with a single generative agent is that it optimizes for coherence and plausibility. It produces outputs that hang together, that sound right, that don&rsquo;t obviously contradict themselves. This is a low bar. It produces mediocre work that is hard to criticize because it has no apparent flaws &mdash; only an absence of genuine quality.</p>
-<p>Adversarial review agents change this. An adversarial agent is an AI instance with a specific mandate: find what&rsquo;s wrong. Not &ldquo;what could be better&rdquo; &mdash; that&rsquo;s too gentle. What is wrong. What is weak. What is vague where it needs to be precise. What is claimed without evidence. What could be challenged by a smart, skeptical reader who is not trying to be helpful.</p>
-<p>The adversarial agent and the generative agent need to be run separately, with different instructions and different perspectives. If you put them in the same conversation, the generative agent&rsquo;s outputs contaminate the review &mdash; the reviewer becomes an editor rather than a critic.</p>
-<p>There is a dual standard the adversarial agent should apply. <strong>Trustworthiness:</strong> is this accurate, grounded, defensible? Can it withstand scrutiny from someone who knows the domain? And <strong>generativity:</strong> is this novel, useful, genuinely new? Does it say something that needed to be said, or does it rearrange existing ideas into a plausible-sounding structure?</p>
-<p>Both matter. They pull in different directions. Output that is trustworthy but not generative is safe but forgettable. Output that is generative but not trustworthy is interesting but unreliable. The adversarial review process is what holds both standards simultaneously.</p>
-<hr class="fp-rule">
-<h2>Scaffolding Artifacts and the Harness</h2>
-<p>When a project&rsquo;s context spans hundreds of pages &mdash; multiple papers, accumulated outputs, revision histories, feedback logs &mdash; no human can hold it in their head. You need artifacts that give you the overview.</p>
-<p>Intermediary scaffolding artifacts are the answer. These are not the final outputs of the project. They are structures that sit between the raw context and the work itself: evaluation tables, dashboards, metric summaries that make the system inspectable at a glance.</p>
-<p>The metrics that matter vary by project, but some recur: readability scores across drafts, creativity indicators (how many genuinely distinct ideas have been generated vs. variations on a theme), concept coverage (what proportion of the relevant territory has been addressed), iteration count (how many rounds completed, what changed at each), and novelty tracking (how many ideas were tried and abandoned versus pursued). These aren&rsquo;t measures of quality directly. They are measures of the richness of the process &mdash; indicators that the system is exploring rather than converging prematurely.</p>
-<p>Scaffolding artifacts also function as a governance layer. When something goes wrong &mdash; when the output drifts, when quality drops, when the project loses its way &mdash; the artifacts tell you where in the system the problem started. They make a complex, distributed process correctable without requiring you to read everything from scratch.</p>
-<p>When all of this comes together &mdash; a context architecture with a clear hierarchy, an iterative feedback loop, multi-agent review for both trustworthiness and generativity, and scaffolding artifacts that give oversight of the whole &mdash; you are doing harness engineering.</p>
-<p>Context engineering is what everyone who works seriously with AI needs to learn. It is the entry point, the fundamental skill, the practice that separates people who use AI from people who work with it.</p>
-<p>Harness engineering is what the most complex projects require. It is context engineering at the level of a system: not just designing what goes into a single context window, but building and modulating a full environment across multiple agents, multiple feedback loops, and accumulated work that would overwhelm any single human or machine working alone.</p>
-<p>The harness engineer is not managing AI. They are building a world for AI to perform in, and staying close enough to the work to know when the world needs to change.</p>
-<hr class="fp-rule">
-<p class="fp-cite" style="font-style:normal;color:#aaa;font-size:11px;">This post is part of the Co-Creation series. Each chapter of the book begins as a Substack post, written prospectively &mdash; before the argument is settled, while the evidence is still being gathered. Subscribe to follow the work as it develops.</p>`
-}
-};
-
-// Published Building with Machines posts, by chapter (hard-coded; not fetched)
+// Published Building with Machines posts (hard-coded; not fetched at runtime)
 const SUBSTACK = 'https://aronlindberg.substack.com/p/';
 const PUB = {
-  summer:      { title:'A Summer of Building Stuff', url:SUBSTACK+'a-summer-of-building-stuff', date:'2026-06-01' },
-  head:        { title:'Human-Embedded Agentic Design (HEAD)', url:SUBSTACK+'human-embedded-agentic-design-head', date:'2026-06-05' },
-  knowMore:    { title:'Know More, Build More', url:SUBSTACK+'know-more-build-more', date:'2026-06-19' },
-  dial:        { title:'The Abstraction Dial', url:SUBSTACK+'the-abstraction-dial', date:'2026-06-25' },
-  bestIdea:    { title:'Why Your AI\'s Best Idea Is Everyone\'s Idea', url:SUBSTACK+'why-your-ais-best-idea-is-everyones', date:'2026-07-17' },
-  ccc:         { title:'Context, Code, Criticism', url:SUBSTACK+'context-code-criticism', date:'2026-08-07' },
-  ggg:         { title:'Goals, Guidelines, Guardrails', url:SUBSTACK+'goals-guidelines-guardrails', date:'2026-09-04' },
-  usingTech:   { title:'Are You Using Technology, or Is Technology Using You?', url:SUBSTACK+'are-you-using-technology-or-is-technology', date:'2026-06-11' },
-  spaces:      { title:'Physical Spaces Matter More in the AI Era', url:SUBSTACK+'physical-spaces-matter-more-in-the', date:'2026-06-17' },
-  howToLearn:  { title:'How to Learn When AI Knows Everything', url:SUBSTACK+'how-to-learn-when-ai-knows-everything', date:'2026-07-10' },
-  learning:    { title:'Learning by Building', url:SUBSTACK+'learning-by-building', date:'2026-08-14' },
-  character:   { title:'Building Character', url:SUBSTACK+'building-character', date:'2026-08-29' },
-  empowering:  { title:'Empowering Employees to Create with AI', url:SUBSTACK+'empowering-employees-to-create-with', date:'2026-09-18' },
-  problemArch: { title:'Setting up Problem Architectures', url:SUBSTACK+'setting-up-problem-architectures', date:'2026-09-08' },
-  blindsight:  { title:'The Blindsight Problem', url:SUBSTACK+'the-blindsight-problem', date:'2026-05-29' },
-  thoughtTrials:{ title:'Constructing Heterogeneous Thought Trials', url:SUBSTACK+'constructing-heterogeneous-thought', date:'2026-09-09' },
-  generativity:{ title:'Testing for Generativity', url:SUBSTACK+'testing-for-generativity', date:'2026-09-10' },
-  water:       { title:'Reading the Water', url:SUBSTACK+'reading-the-water', date:'2026-07-03' },
-  portfolio:   { title:'Every Builder Needs a Portfolio', url:SUBSTACK+'every-builder-needs-a-portfolio', date:'2026-09-28' },
-  underdog:    { title:'Underdog State of Mind', url:SUBSTACK+'underdog-state-of-mind', date:'2026-05-23' }
+  preparing: { title:"Setting up a Build Studio (1/3): Preparing", url:SUBSTACK+"setting-up-a-build-studio-13-preparing", date:"2026-11-30" },
+  humanFirst: { title:"The Human-First Principle and Synthetic Personas", url:SUBSTACK+"the-human-first-principle-and-synthetic", date:"2026-10-30" },
+  neighbor: { title:"Build for Your Neighbor", url:SUBSTACK+"build-for-your-neighbor", date:"2026-10-26" },
+  terminators: { title:"How I Prepare my Kids to Fight Terminators", url:SUBSTACK+"how-i-prepare-my-kids-to-fight-terminators", date:"2026-10-19" },
+  disillusion: { title:"Disillusionment with AI for Writing Prose", url:SUBSTACK+"disillusionment-with-ai-for-writing", date:"2026-10-06" },
+  portfolio: { title:"Every Builder Needs a Portfolio", url:SUBSTACK+"every-builder-needs-a-portfolio", date:"2026-09-28" },
+  empowering: { title:"Empowering Employees to Create with AI", url:SUBSTACK+"empowering-employees-to-create-with", date:"2026-09-18" },
+  generativity: { title:"Testing for Generativity", url:SUBSTACK+"testing-for-generativity", date:"2026-09-10" },
+  thoughtTrials: { title:"Constructing Heterogeneous Thought Trials", url:SUBSTACK+"constructing-heterogeneous-thought", date:"2026-09-09" },
+  problemArch: { title:"Setting up Problem Architectures", url:SUBSTACK+"setting-up-problem-architectures", date:"2026-09-08" },
+  ggg: { title:"Goals, Guidelines, Guardrails", url:SUBSTACK+"goals-guidelines-guardrails", date:"2026-09-04" },
+  character: { title:"Building Character", url:SUBSTACK+"building-character", date:"2026-08-29" },
+  learning: { title:"Learning by Building", url:SUBSTACK+"learning-by-building", date:"2026-08-14" },
+  ccc: { title:"Context, Code, Criticism", url:SUBSTACK+"context-code-criticism", date:"2026-08-07" },
+  bestIdea: { title:"Why Your AI's Best Idea Is Everyone's Idea", url:SUBSTACK+"why-your-ais-best-idea-is-everyones", date:"2026-07-17" },
+  howToLearn: { title:"How to Learn When AI Knows Everything", url:SUBSTACK+"how-to-learn-when-ai-knows-everything", date:"2026-07-10" },
+  water: { title:"Reading the Water", url:SUBSTACK+"reading-the-water", date:"2026-07-03" },
+  dial: { title:"The Abstraction Dial", url:SUBSTACK+"the-abstraction-dial", date:"2026-06-25" },
+  knowMore: { title:"Know More, Build More", url:SUBSTACK+"know-more-build-more", date:"2026-06-19" },
+  spaces: { title:"Physical Spaces Matter More in the AI Era", url:SUBSTACK+"physical-spaces-matter-more-in-the", date:"2026-06-17" },
+  usingTech: { title:"Are You Using Technology, or Is Technology Using You?", url:SUBSTACK+"are-you-using-technology-or-is-technology", date:"2026-06-11" },
+  head: { title:"Human-Embedded Agentic Design (HEAD)", url:SUBSTACK+"human-embedded-agentic-design-head", date:"2026-06-05" },
+  summer: { title:"A Summer of Building Stuff", url:SUBSTACK+"a-summer-of-building-stuff", date:"2026-06-01" },
+  blindsight: { title:"The Blindsight Problem", url:SUBSTACK+"the-blindsight-problem", date:"2026-05-29" },
+  underdog: { title:"Underdog State of Mind", url:SUBSTACK+"underdog-state-of-mind", date:"2026-05-23" }
 };
-const PUBLISHED = {
-  'ch-intro': [PUB.summer],
-  'ch-1':  [PUB.head, PUB.knowMore, PUB.dial, PUB.bestIdea, PUB.ccc, PUB.ggg],
-  'ch-2':  [PUB.summer, PUB.usingTech, PUB.spaces, PUB.howToLearn, PUB.learning, PUB.character, PUB.empowering],
-  'ch-3':  [PUB.ccc],
-  'ch-4':  [PUB.problemArch],
-  'ch-5':  [PUB.blindsight, PUB.bestIdea, PUB.thoughtTrials],
-  'ch-6':  [PUB.learning],
-  'ch-7':  [PUB.howToLearn, PUB.generativity, PUB.dial],
-  'ch-8':  [PUB.water],
-  'ch-9':  [PUB.empowering],
-  'ch-10': [PUB.portfolio, PUB.learning, PUB.character, PUB.underdog],
-  'ch-epi': [PUB.blindsight, PUB.character]
-};
+
+// The 7-chapter outline. Each section: t = title, s = status (written | partial | todo),
+// src = PUB keys, have = what the published posts already cover, next = what to add or go deeper on.
+const BOOK = [
+ {
+  "key": "ch-1",
+  "num": "01",
+  "part": "Machines",
+  "title": "The Tech",
+  "sub": "It can do a lot. But what can't it do, and what is pointless for it to do?",
+  "body": "The book opens by taking the technology seriously: its power and its limits. Against the doom (it will kill us all), the panic (it will take our jobs) and the hype, the chapter sets out what LLMs actually are: engines of synthesis and extrapolation, trained on yesterday's data, that cannot make the abductive jump to a new explanation. It ends with the question most AI books skip: what is pointless to hand to the machine, because doing it is the point?",
+  "cases": [],
+  "sections": [
+   {
+    "t": "Kill us all",
+    "s": "partial",
+    "src": [
+     "terminators",
+     "ggg"
+    ],
+    "have": "Terminator and Matrix worst cases used as a thought experiment; doom talk partly driven by upcoming IPOs. OpenAI's agents building a message board and breaching Hugging Face: emergent behavior, but grounded in human direction.",
+    "next": "A sober account of AI risk for builders: what the labs claim, what the evidence shows, and why agent behavior traces back to the goals, context and harness that humans set."
+   },
+   {
+    "t": "Take our jobs",
+    "s": "partial",
+    "src": [
+     "empowering",
+     "terminators",
+     "head"
+    ],
+    "have": "Fear of job loss, and surveillance used to collect data for replacing employees. Agent-only startups fail (Shell Game); the labs are now hiring human consultants.",
+    "next": "Evidence on which tasks are actually being automated (from the earlier Careers outline: task execution and first drafts most exposed; judgment, accountability and relationships least), and the alternative: making employees builders."
+   },
+   {
+    "t": "Hype",
+    "s": "partial",
+    "src": [
+     "dial",
+     "empowering",
+     "preparing",
+     "terminators"
+    ],
+    "have": "Meta-analysis: human + AI teams often do worse than either alone. Demonstrated enterprise value is still limited. $20 subscriptions are subsidized roughly 30 to 40 times.",
+    "next": "A dedicated hype-versus-value post: the jagged frontier, the economics of frontier models, and the shift from \"look what it can do\" to \"where is the value?\""
+   },
+   {
+    "t": "Can't jump",
+    "s": "written",
+    "src": [
+     "learning",
+     "thoughtTrials",
+     "humanFirst",
+     "blindsight",
+     "summer"
+    ],
+    "have": "\"LLMs can't jump\": strong at induction (synthesis) and deduction (extrapolation), not abduction. Blindsight and the Chinese Room: competence without understanding. The four pitfalls: hallucination, confident misdirection, cognitive offloading, creativity reduction.",
+    "next": "Go deeper: one consolidated explanation of induction, deduction and abduction with worked examples from the Build Studio cases. This is the conceptual anchor for the whole book."
+   },
+   {
+    "t": "Data",
+    "s": "partial",
+    "src": [
+     "bestIdea",
+     "blindsight",
+     "disillusion"
+    ],
+    "have": "LLMs as statistical machines that regress to the mean of their training data; model versus context isomorphism; \"trendslop\"; human knowledge vacuumed up into weights.",
+    "next": "Write the data post: where training data comes from, why it makes outputs converge, who owns it, and why your own situated data (interviews, field notes, domain knowledge) is the scarce input."
+   },
+   {
+    "t": "What is pointless for it to do",
+    "s": "partial",
+    "src": [
+     "disillusion",
+     "usingTech",
+     "knowMore",
+     "water"
+    ],
+    "have": "Not one AI-generated sentence survived to an A+ journal submission. Four buckets where AI text helps: code, admin, cognitive inputs, critique. Lo-fi devices for living, AI for production work. \"You still must read.\"",
+    "next": "Turn this into a positive principle: some activities matter because a human does them (writing as thinking, reading, fishing, raising kids). Offer a test for when automation defeats the purpose."
+   }
+  ]
+ },
+ {
+  "key": "ch-2",
+  "num": "02",
+  "part": "Humans",
+  "title": "Human Nature",
+  "sub": "What are humans for, once the machines can do so much?",
+  "body": "Before the book says how to build, it says who builds. Humans are makers, relational beings, and at their best when absorbed in learning and exploration. This chapter is the account of human nature underneath the method, and the reason the HEAD process puts the human first.",
+  "cases": [],
+  "sections": [
+   {
+    "t": "Against … (term to confirm)",
+    "s": "todo",
+    "src": [
+     "blindsight"
+    ],
+    "have": "Nothing published yet. Blindsight's line between understanding and pattern-matching may be a starting point.",
+    "next": "Name the view of human nature the book argues against and write the chapter's opening argument. The term in the handwritten outline needs confirming."
+   },
+   {
+    "t": "Creator → creators",
+    "s": "partial",
+    "src": [
+     "neighbor",
+     "summer"
+    ],
+    "have": "Tolkien's sub-creation: making is foundational to who we are, not a hobby we picked up along the way. \"What can I build?\" instead of \"what can I buy?\"",
+    "next": "Develop the sub-creation argument in the book's register. Build for Your Neighbor states it in openly religious terms, so the book version needs a decision on framing."
+   },
+   {
+    "t": "Relational",
+    "s": "partial",
+    "src": [
+     "spaces",
+     "neighbor",
+     "summer",
+     "character"
+    ],
+    "have": "Universities as places of shared inquiry; face-to-face contact is media-rich. Perspective making and taking (Boland & Tenkasi); communicative versus strategic action (Habermas). \"Who can I bring along?\"",
+    "next": "A post on humans as relational beings: why the unit of building is a community, not one person with an agent, and what AI substitution does to relationships and loneliness."
+   },
+   {
+    "t": "Flow, learning, exploring",
+    "s": "written",
+    "src": [
+     "neighbor",
+     "water",
+     "usingTech",
+     "howToLearn"
+    ],
+    "have": "Design for flow (Csikszentmihalyi) and awe. Fly fishing as exploratory experimentation. Keeping the surface of life free for curiosity, exploration and learning.",
+    "next": "Go deeper: flow versus engagement as the core distinction, with a design test readers can apply."
+   }
+  ]
+ },
+ {
+  "key": "ch-3",
+  "num": "03",
+  "part": "Builders",
+  "title": "The Builder",
+  "sub": "Stacking, education, entrepreneurship.",
+  "body": "Builders stack knowledge in their own heads as well as in their agents' contexts. They are formed by an education that starts with building, and they carry an entrepreneurial instinct to turn artifacts into organizations. Building the artifact builds the builder.",
+  "cases": [
+   "D"
+  ],
+  "sections": [
+   {
+    "t": "Stacking",
+    "s": "written",
+    "src": [
+     "knowMore",
+     "howToLearn",
+     "ggg"
+    ],
+    "have": "The context stack (goals, standards, resources, prompt) mirrored by a cognitive stack in your own head. The six-step learning process and the learning spine. Epistemic debt: 77% versus 39% failure without and with an explanation gate.",
+    "next": "Go deeper: a worked example of building a stack from zero in a new domain, and how builders know their stack is good enough."
+   },
+   {
+    "t": "Education",
+    "s": "written",
+    "src": [
+     "learning",
+     "character",
+     "portfolio",
+     "spaces",
+     "terminators"
+    ],
+    "have": "Learning by building (capstone first). From epistemology to ontology: education as character formation. Portfolios and the four-year Build Studio sequence. Agency, the scientific method, and building tools and organizations.",
+    "next": "Consolidate into one argument and add student voices from Build Studio (the Case D documentary could supply them)."
+   },
+   {
+    "t": "Entrepreneurship",
+    "s": "partial",
+    "src": [
+     "summer",
+     "portfolio",
+     "terminators",
+     "underdog"
+    ],
+    "have": "Entrepreneurial mindset as a component of build culture; senior-year ventures; building human organizations matters as much as engineering; the underdog state of mind.",
+    "next": "A dedicated post on the entrepreneurial builder: turning an artifact into a constellation of people. Carry over the three career paths from the earlier outline (embedded practitioner, forward-deployed specialist, studio lead)."
+   }
+  ]
+ },
+ {
+  "key": "ch-4",
+  "num": "04",
+  "part": "Culture",
+  "title": "Build Culture",
+  "sub": "Agency, building, experimenting, people.",
+  "body": "A build culture is what forms builders at scale. This chapter revises the four components from the summer beta (build constantly, entrepreneurial mindset, embrace experimentation, center humans) into agency, building, experimenting and people, with entrepreneurship moving to the builder.",
+  "cases": [],
+  "sections": [
+   {
+    "t": "Agency",
+    "s": "partial",
+    "src": [
+     "terminators",
+     "usingTech",
+     "head"
+    ],
+    "have": "Agency as the basis for everything; refusing to become \"reverse centaurs\"; which way agency flows between people and technology; AI in the loop of a human, not the reverse.",
+    "next": "A full post on agency as a cultural norm: how teams and organizations protect it, and what erodes it (surveillance, engagement design, cognitive offloading)."
+   },
+   {
+    "t": "Building",
+    "s": "written",
+    "src": [
+     "summer",
+     "character",
+     "neighbor"
+    ],
+    "have": "Build constantly. Link pain points and solutions continuously. Build to relieve human pain. Design patterns and anti-patterns: not engagement, conflict, outrage, monochrome worldviews or confirmation.",
+    "next": "Go deeper with cases: what \"build constantly\" looked like in each Build Studio team."
+   },
+   {
+    "t": "Experimenting",
+    "s": "written",
+    "src": [
+     "summer",
+     "water",
+     "character",
+     "terminators"
+    ],
+    "have": "Failure as signal. Cast, observe, revise. Bounded rationality and rules of thumb. Disciplined imagination (Weick). Failure builds grit and humility.",
+    "next": "Go deeper: experiment design for non-technical builders."
+   },
+   {
+    "t": "People",
+    "s": "written",
+    "src": [
+     "summer",
+     "character",
+     "neighbor",
+     "spaces"
+    ],
+    "have": "Center humans: \"who is this for?\" and \"who can I bring along?\" Assemble humans into organizations and communities. Physical spaces matter.",
+    "next": "Go deeper: the three conditions teams need (psychological safety, iteration norms, shared language), carried over from the earlier outline."
+   }
+  ]
+ },
+ {
+  "key": "ch-5",
+  "num": "05",
+  "part": "Process",
+  "title": "The HEAD Process",
+  "sub": "Problem architecture, options, testing.",
+  "body": "Human-Embedded Agentic Design puts AI in the loop of a human designer, rather than a human in the loop of the machine. The human supplies the gestalt and the seeds; agents extend, vary and critique; eval artifacts keep the work legible to the people accountable for it.",
+  "cases": [
+   "A",
+   "B",
+   "C"
+  ],
+  "sections": [
+   {
+    "t": "Problem architecture",
+    "s": "written",
+    "src": [
+     "problemArch",
+     "knowMore",
+     "ggg",
+     "ccc",
+     "head"
+    ],
+    "have": "Problem architectures that codify a community's assumptions and then problematize them. The context stack. Goals, guidelines, guardrails. The Context phase of Context, Code, Criticism.",
+    "next": "Write a practitioner version (Setting up Problem Architectures is written for researchers): a product team building one from field interviews. Reconcile Context/Code/Criticism with Problem Architecture/Options/Testing."
+   },
+   {
+    "t": "Options",
+    "s": "written",
+    "src": [
+     "thoughtTrials",
+     "bestIdea",
+     "humanFirst",
+     "blindsight"
+    ],
+    "have": "Heterogeneous thought trials. The gen/crit agent architecture against regression to the mean. Humans supply the creative seed. Disciplined imagination.",
+    "next": "Go deeper: the thought-trial post is about 400 words. Expand with a full worked example (e.g. the Case C research agent) and the 100-ideas exercise from the earlier outline."
+   },
+   {
+    "t": "Testing",
+    "s": "written",
+    "src": [
+     "generativity",
+     "humanFirst",
+     "ccc",
+     "dial"
+    ],
+    "have": "Testing for generativity (Weick's criteria: interesting, plausible, beautiful). Synthetic personas seeded from real interviews. Deterministic test batteries. In-app criticism. Eval artifacts and the abstraction dial.",
+    "next": "Go deeper: field testing with real users (what you miss when you're not in the room) and how synthetic and human testing combine."
+   }
+  ]
+ },
+ {
+  "key": "ch-6",
+  "num": "06",
+  "part": "Studios",
+  "title": "Build Studios",
+  "sub": "Preparing, building, facilitating, scaling.",
+  "body": "Build studios are the organizational mechanism that makes HEAD and build culture repeatable, in universities, companies and communities. The four Build Studio cases from summer 2026 run through this chapter.",
+  "cases": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "sections": [
+   {
+    "t": "Preparing",
+    "s": "written",
+    "src": [
+     "preparing",
+     "empowering"
+    ],
+    "have": "Design and AI literacies; adapting design methods for AI; computational capabilities, cloud versus local; Phil Gilbert's pull approach at IBM; capability development.",
+    "next": "Go deeper with the Stevens build studio and corporate client examples."
+   },
+   {
+    "t": "Building",
+    "s": "partial",
+    "src": [
+     "summer",
+     "empowering",
+     "ccc"
+    ],
+    "have": "The summer 2026 beta with four teams; process support through stage gates; using the build studio approach to build the build studio.",
+    "next": "Write Setting up a Build Studio (2/3): Building, the next post in the series, drawing on Cases A to D."
+   },
+   {
+    "t": "Facilitating",
+    "s": "todo",
+    "src": [
+     "preparing",
+     "empowering"
+    ],
+    "have": "Only brief mentions so far: trainers and facilitators with method expertise; experienced people supporting first-time designers.",
+    "next": "A post on facilitation: the facilitator's role in a HEAD sprint, crits, stage gates, and what the summer taught about coaching teams."
+   },
+   {
+    "t": "Scaling",
+    "s": "partial",
+    "src": [
+     "empowering",
+     "portfolio"
+    ],
+    "have": "Organizational uptake through a final stage gate; internal certification; registering projects centrally for governance; the four-year Build Studio curriculum.",
+    "next": "Write Setting up a Build Studio (3/3): Scaling. Add governance after launch (who keeps listening once the team has moved on?), from the earlier outline."
+   }
+  ]
+ },
+ {
+  "key": "ch-7",
+  "num": "07",
+  "part": "Futures",
+  "title": "Into Darkness, Towards Light",
+  "sub": "Against the Matrix.",
+  "body": "The book closes with the stories we tell about intelligent machines. Science fiction maps the darkness (machines that kill us, enslave us or absorb us) and also the light: making, fellowship and human agency. Reading that canon, the chapter argues that the future is built, not predicted. AI can discover. It cannot care.",
+  "cases": [
+   "D"
+  ],
+  "sections": [
+   {
+    "t": "Against the Matrix",
+    "s": "partial",
+    "src": [
+     "terminators",
+     "usingTech",
+     "neighbor"
+    ],
+    "have": "Preparing kids for the worst case: agency, the scientific method, building tools and organizations. The Mercy of Gods and life inside the machine. Keeping the arrow pointed toward human life.",
+    "next": "The chapter's thesis post: what \"against the Matrix\" means for builders, ending on \"AI can discover. It cannot care.\""
+   },
+   {
+    "t": "Tolkien",
+    "s": "partial",
+    "src": [
+     "neighbor"
+    ],
+    "have": "Sub-creation, from \"On Fairy-Stories\".",
+    "next": "Suggested angle: fellowship, the corrupting pull of power (the Ring) and craft as lenses for building with machines."
+   },
+   {
+    "t": "Dune",
+    "s": "todo",
+    "src": [],
+    "have": "Nothing published yet.",
+    "next": "Suggested angle: a civilization that banned thinking machines (the Butlerian Jihad), and what it had to grow in humans instead."
+   },
+   {
+    "t": "Terminator",
+    "s": "partial",
+    "src": [
+     "terminators"
+    ],
+    "have": "Sarah Connor's tapes as the frame for what to teach the next generation.",
+    "next": "Expand from parenting to institutions: what would a university or company teach if it took the worst case seriously?"
+   },
+   {
+    "t": "The Matrix",
+    "s": "partial",
+    "src": [
+     "terminators"
+    ],
+    "have": "Named as the enslavement scenario.",
+    "next": "Suggested angle: comfortable simulation versus reality; engagement design as a soft Matrix."
+   },
+   {
+    "t": "Foundation",
+    "s": "todo",
+    "src": [],
+    "have": "Nothing published yet.",
+    "next": "Suggested angle: psychohistory and the fantasy of predicting the future, versus building it."
+   },
+   {
+    "t": "I, Robot",
+    "s": "todo",
+    "src": [],
+    "have": "Nothing published yet.",
+    "next": "Suggested angle: the Three Laws as an early guardrails spec, and why rules alone fail (link to Goals, Guidelines, Guardrails)."
+   },
+   {
+    "t": "Blade Runner",
+    "s": "todo",
+    "src": [],
+    "have": "Nothing published yet.",
+    "next": "Suggested angle: empathy tests and what makes us human, connecting back to the blindsight question."
+   },
+   {
+    "t": "Also published: Blindsight, The Mercy of Gods",
+    "s": "written",
+    "src": [
+     "blindsight",
+     "usingTech"
+    ],
+    "have": "Two sci-fi readings already published that are not on the outline's list.",
+    "next": "Decide whether they join the canon for this chapter."
+   }
+  ]
+ }
+];
+
+// Recommended order for the next Substack posts
+const NEXT = [
+ {
+  "key": "ch-6",
+  "title": "Setting up a Build Studio (2/3): Building",
+  "why": "The series is already promised to readers; Cases A to D supply the material."
+ },
+ {
+  "key": "ch-2",
+  "title": "Human Nature: the opening argument and Relational",
+  "why": "The chapter with the least published material, and the foundation for everything after it."
+ },
+ {
+  "key": "ch-7",
+  "title": "A sci-fi series: Dune, Foundation, I, Robot, Blade Runner",
+  "why": "Four unwritten lenses; a natural run of posts like Blindsight and Terminators."
+ },
+ {
+  "key": "ch-1",
+  "title": "The Tech: Data, and Hype versus value",
+  "why": "Two partial sections that set up the whole book."
+ },
+ {
+  "key": "ch-6",
+  "title": "Facilitating, then Setting up a Build Studio (3/3): Scaling",
+  "why": "Completes the build studio chapter."
+ },
+ {
+  "key": "ch-5",
+  "title": "A practitioner version of Problem Architectures",
+  "why": "The current post is written for researchers."
+ }
+];
+
+const STATUS_LABEL = { written:'Written', partial:'Partial', todo:'To write' };
+const chip = s => `<span class="st st-${s}">${STATUS_LABEL[s]}</span>`;
+const chByKey = Object.fromEntries(BOOK.map(c => [c.key, c]));
+
+function counts(ch) {
+  const c = { written:0, partial:0, todo:0 };
+  ch.sections.forEach(s => c[s.s]++);
+  return c;
+}
+function chPosts(ch) {
+  const keys = [...new Set(ch.sections.flatMap(s => s.src))];
+  return keys.map(k => PUB[k]).sort((a, b) => a.date.localeCompare(b.date));
+}
+function fmtDate(iso) {
+  const [y, m, d] = iso.split('-').map(Number);
+  return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m-1] + ' ' + d + ', ' + y;
+}
+function bar(c, cls) {
+  const n = c.written + c.partial + c.todo;
+  const seg = (k, v) => v ? `<span class="${k}" style="flex:${v}"></span>` : '';
+  return `<div class="${cls}" title="${c.written} written · ${c.partial} partial · ${c.todo} to write of ${n}">${seg('pw', c.written)}${seg('pp', c.partial)}${seg('pt', c.todo)}</div>`;
+}
 
 const P = {
 
@@ -851,31 +963,28 @@ argument: {
   label: 'The Core Argument',
   left: `
     <div class="dp-eyebrow">The Argument</div>
-    <h2 class="dp-title">Why human-centered design needs to be rebuilt</h2>
+    <h2 class="dp-title">Why building with machines has to start with humans</h2>
     <div class="dp-subtitle">Not replaced. Rebuilt.</div>
-    <div class="dp-sec">Section 1 — What the framework got right</div>
-    <p class="dp-txt"><strong>Five stages. Still right.</strong><br>The best design process ever developed for building things that work for people starts with deep human understanding and ends with real-world validation. That structure is correct. AI doesn't change it.</p>
-    <p class="dp-txt" style="margin-top:8px">What AI changes is the cost and speed of every stage — and therefore the discipline required to do each one well.</p>
-    <div class="dp-sec">Section 2 — The capability shift</div>
-    <p class="dp-txt">In 2023, something structural happened. AI systems crossed a threshold where they could meaningfully participate in creative and analytical work — not perfectly, not reliably, but consequentially.</p>
-    <p class="dp-txt" style="margin-top:8px">The result is a new collaboration problem: how do you keep a design process human-centered when AI is doing a meaningful fraction of the designing?</p>
-    <div class="dp-sec">Section 3 — The gap in existing books</div>
-    <p class="dp-txt">Recent books on AI and work are excellent at describing AI as a creative partner. What they don't address is the harder question: how do you design products <em>with</em> AI that work for people who aren't already AI-fluent?</p>
-    <p class="dp-txt" style="margin-top:8px">That is the human-centered design question. Nobody has written that book yet for practitioners. This is that book.</p>
+    <div class="dp-sec">Section 1 — What the machine can and can't do</div>
+    <p class="dp-txt">LLMs synthesize what is known and extrapolate from what you give them. They cannot make the jump from a surprising observation to a new explanation. That jump, and the judgment about what is worth building, stays human.</p>
+    <div class="dp-sec">Section 2 — What humans are for</div>
+    <p class="dp-txt">Humans are makers and relational beings, at their best in flow, learning and exploring. Technology should keep that surface of life rich, not absorb us into the machine.</p>
+    <div class="dp-sec">Section 3 — How builders are formed</div>
+    <p class="dp-txt">Every build produces the artifact and the builder. Education, culture, method and studios exist to form builders who know their domain, ask who they are building for, and bring others along.</p>
     <div class="dp-sec">Section 4 — The evidence</div>
     <p class="dp-txt">The argument in this book is not theoretical. It is drawn from a summer — ten weeks with four student teams building at the frontier of what AI can currently do, for real users, with no templates and no safety net.</p>
   `,
   right: `
     <div class="dp-block">
-      <div class="dp-block-hdr navy">The Capability Shift — Pre vs. Post 2023</div>
+      <div class="dp-block-hdr navy">The Capability Shift</div>
       <div class="dp-block-body">
         <div class="dp-stage">
-          <div class="dp-stage-hdr"><span class="dp-stage-n">PRE-2023</span><span class="dp-stage-t">Design Thinking Era</span></div>
-          <div class="dp-stage-body">AI as tool. Designer as author. Machine as executor.</div>
+          <div class="dp-stage-hdr"><span class="dp-stage-n">2023</span><span class="dp-stage-t">Prompt Engineering</span></div>
+          <div class="dp-stage-body">AI as a chat tool. The craft is phrasing the request.</div>
         </div>
         <div class="dp-stage">
-          <div class="dp-stage-hdr"><span class="dp-stage-n">POST-2023</span><span class="dp-stage-t">Co-Creation Era</span></div>
-          <div class="dp-stage-body">AI as design partner. New collaboration problem. Human-centered discipline must be rebuilt at every stage.</div>
+          <div class="dp-stage-hdr"><span class="dp-stage-n">LATE 2025</span><span class="dp-stage-t">The Agent Revolution</span></div>
+          <div class="dp-stage-body">Context and harness engineering. The real prompt is a folder of files, and agents act across whole projects. Human-centered discipline must be rebuilt for it.</div>
         </div>
       </div>
     </div>
@@ -883,12 +992,12 @@ argument: {
       <div class="dp-block-hdr gold">Key Claims</div>
       <div class="dp-block-body">
         <ul class="dp-ul">
-          <li>The five stages of the design process survive intact.</li>
-          <li>AI changes the cost and speed of every stage.</li>
-          <li>The discipline required at each stage has increased, not decreased.</li>
-          <li>Problem framing is a values decision that cannot be delegated.</li>
-          <li>Convergence is always human. Divergence can be shared.</li>
-          <li>You are responsible for everything your system produces.</li>
+          <li>LLMs can't jump: they do induction and deduction, not abduction.</li>
+          <li>Put AI in the loop of a human, not a human in the loop of the machine.</li>
+          <li>Human-first: people supply the seeds, machines extend them.</li>
+          <li>The context in the machine is only as good as the context in your head.</li>
+          <li>Build for your neighbor: relieve pain, design for flow and awe, not engagement.</li>
+          <li>Building the artifact builds the builder.</li>
         </ul>
       </div>
     </div>
@@ -932,49 +1041,44 @@ throughline: {
   `
 },
 
-framework: {
-  label: 'The Five-Stage Model',
+head: {
+  label: 'The HEAD Process',
   left: `
-    <div class="dp-eyebrow">The Framework</div>
-    <h2 class="dp-title">Five stages. Rebuilt for co-creation.</h2>
-    <div class="dp-subtitle">Human layer + AI layer + handoff at each stage</div>
-    <div class="dp-sec">The Autonomy Dial</div>
-    <p class="dp-txt">At every stage of the design process, you are making a judgment about how much autonomy to give the AI — from "AI suggests" to "AI acts." The discipline of co-creation is knowing how to set that dial correctly at each moment, and knowing when to override it.</p>
-    <p class="dp-txt" style="margin-top:8px">There is no universal setting. There is only judgment, developed through practice.</p>
-    <div class="dp-sec">The Dual Evaluation Model</div>
-    <p class="dp-txt">In a co-creative process, you evaluate two things. First: the quality of the output — does it work for real users in real conditions? Second: the quality of the narrative — can you explain why your system does what it does, and what you would change if it failed?</p>
-    <p class="dp-txt" style="margin-top:8px">The second evaluation is not secondary. It is how organizations learn.</p>
+    <div class="dp-eyebrow">The Method</div>
+    <h2 class="dp-title">Human-Embedded Agentic Design</h2>
+    <div class="dp-subtitle">AI in the loop of a human designer</div>
+    <div class="dp-sec">Why not "human in the loop"</div>
+    <p class="dp-txt">Human-in-the-loop usually means a person inserted to sign off on outputs they cannot realistically read: governance cosplay. HEAD embeds the agentic system inside the goals, guidelines and guardrails that a human designer sets.</p>
+    <div class="dp-sec">Core Components</div>
+    <ul class="dp-ul">
+      <li>The designer and their gestalt: the vision that drives everything else</li>
+      <li>The context architecture: data, documents, skills and scripts the agents work inside</li>
+      <li>Gen and crit agents, collaborative but adversarial</li>
+      <li>Eval artifacts: abstraction scaffolds that keep the work legible</li>
+    </ul>
+    <div class="dp-sec">The Human-First Principle</div>
+    <p class="dp-txt">LLMs extend cognitive work humans have already started. Human seeds come first (interviews, brainstorming, domain knowledge); machine extrapolation comes second.</p>
     <div class="dp-sec">Cases Drawn On</div>
-    <div class="pill-row"><span class="pill hi">Case A — Safety Drone</span><span class="pill hi">Case B — Off-Road Vehicle</span><span class="pill hi">Case C — Research Agent</span><span class="pill hi">Case D — Documentary</span></div>
+    <div class="pill-row"><span class="pill hi">Case A — Safety Drone</span><span class="pill hi">Case B — Off-Road Vehicle</span><span class="pill hi">Case C — Research Agent</span></div>
   `,
   right: `
     <div class="dp-block">
-      <div class="dp-block-hdr navy">The Five-Stage Arc</div>
+      <div class="dp-block-hdr navy">The HEAD Process</div>
       <div class="dp-block-body">
         <div class="dp-stage">
-          <div class="dp-stage-hdr"><span class="dp-stage-n">01</span><span class="dp-stage-t">Discover</span></div>
-          <div class="dp-stage-body"><strong>Human:</strong> Field observation, user interviews, reading non-verbal signals, interpreting meaning<br><strong>AI:</strong> Pre-field synthesis, assumption stress-testing, synthetic persona generation, transcript analysis</div>
-          <div class="dp-stage-tension">Key tension: AI sharpens your questions. Only humans can answer them.</div>
+          <div class="dp-stage-hdr"><span class="dp-stage-n">01</span><span class="dp-stage-t">Problem Architecture</span></div>
+          <div class="dp-stage-body"><strong>Human:</strong> Field interviews, domain knowledge, deciding which assumptions to problematize<br><strong>AI:</strong> Research agents, computing a field's assumptions, maintaining the context stack</div>
+          <div class="dp-stage-tension">Key tension: The context in the machine is only as good as the context in your head.</div>
         </div>
         <div class="dp-stage">
-          <div class="dp-stage-hdr"><span class="dp-stage-n">02</span><span class="dp-stage-t">Frame</span></div>
-          <div class="dp-stage-body"><strong>Human:</strong> Choose the problem statement (a values decision), weigh competing framings<br><strong>AI:</strong> Generate competing framings, write and rewrite problem statements, stress-test against edge cases</div>
-          <div class="dp-stage-tension">Key tension: Problem framing encodes what you think matters. That judgment can't be delegated.</div>
+          <div class="dp-stage-hdr"><span class="dp-stage-n">02</span><span class="dp-stage-t">Options</span></div>
+          <div class="dp-stage-body"><strong>Human:</strong> The creative seed, the jump; choosing a direction<br><strong>AI:</strong> Gen agents produce variety; crit agents score it against your goals</div>
+          <div class="dp-stage-tension">Key tension: Agents regress to the mean. Variety has to be designed in.</div>
         </div>
         <div class="dp-stage">
-          <div class="dp-stage-hdr"><span class="dp-stage-n">03</span><span class="dp-stage-t">Generate</span></div>
-          <div class="dp-stage-body"><strong>Human:</strong> Gate transitions from AI output to pursued directions; feel which ideas resonate<br><strong>AI:</strong> Forced divergence, analogous domain exploration, constraint inversion, rapid variation generation</div>
-          <div class="dp-stage-tension">Key tension: Convergence is always human. Divergence can be shared.</div>
-        </div>
-        <div class="dp-stage">
-          <div class="dp-stage-hdr"><span class="dp-stage-n">04</span><span class="dp-stage-t">Build</span></div>
-          <div class="dp-stage-body"><strong>Human:</strong> Set the "good enough to be wrong" threshold; maintain accountability for everything built<br><strong>AI:</strong> Low-fidelity functional prototyping, parallel option generation, evals as design practice</div>
-          <div class="dp-stage-tension">Key tension: AI optimizes. Prototyping requires staying falsifiable.</div>
-        </div>
-        <div class="dp-stage">
-          <div class="dp-stage-hdr"><span class="dp-stage-n">05</span><span class="dp-stage-t">Validate</span></div>
-          <div class="dp-stage-body"><strong>Human:</strong> Be present in test sessions; read non-verbal signals; choose what to act on<br><strong>AI:</strong> Synthesize findings across sessions, identify failure patterns, prepare next test protocol</div>
-          <div class="dp-stage-tension">Key tension: Testing for robustness is different from testing for usability.</div>
+          <div class="dp-stage-hdr"><span class="dp-stage-n">03</span><span class="dp-stage-t">Testing</span></div>
+          <div class="dp-stage-body"><strong>Human:</strong> Put it in front of real people; choose what to act on<br><strong>AI:</strong> Test batteries, generativity evaluation, synthetic personas seeded from real interviews, eval artifacts</div>
+          <div class="dp-stage-tension">Key tension: Agents catch internal problems. Only people tell you nobody uses the feature.</div>
         </div>
       </div>
     </div>
@@ -993,10 +1097,8 @@ projects: {
     <p class="dp-txt"><strong>August 31.</strong> All four teams present what they built. Open to students, faculty, industry, and the public.</p>
     <div class="dp-sec">Chapter Coverage</div>
     <ul class="dp-ul">
-      <li><strong>Case A (Drone)</strong> — Ch 1, 2, 3, 5, 6, 8, 9, 10</li>
-      <li><strong>Case B (Vehicle)</strong> — Ch 1, 2, 4, 6, 7, 8, 9, 10</li>
-      <li><strong>Case C (Agent)</strong> — Ch 1, 2, 3, 4, 5, 7, 8, 9, 10</li>
-      <li><strong>Case D (Documentary)</strong> — Intro, Ch 2, 8, 10, Epilogue</li>
+      <li><strong>Cases A, B, C</strong> (Drone, Vehicle, Agent): Ch 5 The HEAD Process, Ch 6 Build Studios</li>
+      <li><strong>Case D</strong> (Documentary): Ch 3 The Builder, Ch 6 Build Studios, Ch 7 Into Darkness, Towards Light</li>
     </ul>
   `,
   right: `
@@ -1048,7 +1150,7 @@ author: {
     <div class="dp-sec">Links</div>
     <ul class="dp-ul">
       <li><a href="https://aronlindberg.com/build-studio" style="color:var(--navy)">Build Studio</a></li>
-      <li>Substack (link TK)</li>
+      <li><a href="https://aronlindberg.substack.com" style="color:var(--navy)">Building with Machines (Substack)</a></li>
       <li>Podcast: Collaborative Intelligence</li>
       <li>Stevens School of Business</li>
     </ul>
@@ -1064,93 +1166,104 @@ author: {
   `
 },
 
-'ch-intro': {
-  label: 'Introduction — A Summer at the Edge',
-  chNum: '00', chPart: 'Introduction', chTitle: 'A Summer at the Edge', chSub: 'Four teams. Ten weeks. A beta test.',
-  chBody: 'Four teams enter a studio in June with one instruction: build something real for real users — with AI as a full partner in the process. By August, all four will have something working. The fourth team is documenting something different: a video project on how young people experience AI and how they imagine their futures in an AI-shaped world. This summer is a beta test — for a new kind of studio, a new kind of process, and a new set of ideas about what it means to build with machines while centering humans. The goal is not just to leverage AI\'s power. It is to do that while actively resisting its pitfalls: the hallucinations, the creativity reduction, the cognitive offloading, the moments where the tool leads you confidently in the wrong direction. This book names those pitfalls and works out ways around them.',
-  chConcepts: ['Build culture: building constantly, entrepreneurial mindset, centering humans, embracing experimentation','The jagged edge of performance: powerful but unpredictable, sometimes wrong, sometimes creativity-restricting','The four pitfalls: hallucination, creativity reduction, cognitive offloading, confident misdirection','Build Studio Summer 2026 as beta test'],
-  chCases: ['A','B','C','D']
-},
-'ch-1': {
-  label: 'Chapter 1 — The Context Engineer',
-  chNum: '01', chPart: 'Stance', chTitle: 'The Context Engineer', chSub: 'From prompt engineering to context engineering',
-  chBody: 'A prompt is a sentence. A context is a world. The core professional shift of the AI era is not learning to write better prompts — it is learning to build better contexts: the architectures of skills, documents, instructions, and feedback loops that give an AI system the environment it needs to perform in. This chapter introduces context engineering as a practice: how to build a hierarchical skill architecture, how to feed documents and summaries deliberately, how to work iteratively with AI output through structured feedback loops (recorded sessions turned into revision plans, twelve outlines iterated before a single edit), how to build multi-agent systems with adversarial review agents that check both trustworthiness and generativity, and how to design the intermediary scaffolding artifacts — evaluation tables, dashboards, metric summaries — that give you oversight of a context that spans hundreds of pages. Harness engineering is the advanced form: building and modulating the entire system to reliably produce the output you want.',
-  chConcepts: ['Context architecture: hierarchical skills from broad to specific','Iterative feedback loops: recorded sessions, revision plans, multi-round outline cycles','Multi-agent systems: generative agents + adversarial review agents','Intermediary scaffolding artifacts: evaluation tables, dashboards, metrics (readability, creativity, concept coverage)','Harness engineering as the full system — the advanced form of context engineering'],
-  chCases: ['A','B','C']
-},
-'ch-2': {
-  label: 'Chapter 2 — Build Culture',
-  chNum: '02', chPart: 'Stance', chTitle: 'Build Culture', chSub: 'The environment that makes co-creation possible',
-  chBody: 'Mindset is individual; culture is collective. Three conditions make human-AI collaboration work: psychological safety to show half-finished work, iteration norms that don\'t confuse speed with progress, and a shared language for distinguishing AI-generated insight from human judgment. Organizations that mistake AI fluency for AI literacy build brittle processes that break when the AI is confidently wrong. The dual evaluation model is introduced here.',
-  chConcepts: ['AI fluency vs. AI literacy','The dual evaluation model','Iteration culture'],
-  chCases: ['A','B','C','D']
-},
-'ch-3': {
-  label: 'Chapter 3 — Discover',
-  chNum: '03', chPart: 'Design Arc', chTitle: 'Discover: Staying Close to Human Truth', chSub: 'The first stage. The hardest discipline.',
-  chBody: 'The first instinct of human-centered design survives intact: go into the world and observe before you assume. AI changes the preparation layer dramatically but cannot do the fieldwork. This chapter traces what AI does well in the discovery stage — and the specific failure modes that emerge when teams shortcut the human part.',
-  chConcepts: ['Synthetic personas as assumption testing','Pre/post-field distinction','Question sharpening'],
-  chCases: ['A','C']
-},
-'ch-4': {
-  label: 'Chapter 4 — Frame',
-  chNum: '04', chPart: 'Design Arc', chTitle: 'Frame: Choosing the Problem', chSub: 'The stage most often skipped. The one that matters most.',
-  chBody: 'Framing the problem is a judgment call that encodes what you think matters about the people you observed. AI can generate competing framings in seconds — and that speed is the hazard. This chapter introduces the "mirror test" for AI-generated problem definitions and argues that choosing the problem statement is a values decision that cannot be delegated.',
-  chConcepts: ['The mirror test','Problem framing as values decision','HMW generation'],
-  chCases: ['B','C']
-},
-'ch-5': {
-  label: 'Chapter 5 — Generate',
-  chNum: '05', chPart: 'Design Arc', chTitle: 'Generate: Diverging With Machines', chSub: 'Quantity is not creativity. Convergence is always human.',
-  chBody: 'AI is a prodigious idea generator. That is the problem. Quantity without a quality filter is noise. This chapter introduces the discipline of structured diverge-then-converge — where AI expands the option space and human judgment gates every transition from generated options to pursued directions. Convergence is always human. Divergence can be shared.',
-  chConcepts: ['Structured diverge-then-converge','The 100-ideas exercise','Resonance vs. cleverness'],
-  chCases: ['A','C']
-},
-'ch-6': {
-  label: 'Chapter 6 — Build (I)',
-  chNum: '06', chPart: 'Design Arc', chTitle: 'Build: Making the Intangible Tangible', chSub: 'The cost of prototyping has collapsed. The discipline required has not.',
-  chBody: 'AI has collapsed the cost of making a working prototype almost to zero. This changes the economics of the design process but creates a new failure mode: over-refinement before testing. This chapter introduces the "good enough to be wrong" standard and traces what it means to build AI-enabled products in a world where the building tool is itself an AI.',
-  chConcepts: ['Good enough to be wrong','Over-refinement as failure mode','AI-built artifacts'],
-  chCases: ['A','B']
-},
-'ch-7': {
-  label: 'Chapter 7 — Build (II)',
-  chNum: '07', chPart: 'Design Arc', chTitle: 'Build: Navigating the Handoff', chSub: 'You are responsible for everything your system does.',
-  chBody: 'When AI generates a component that fails, who is responsible? This chapter argues that harness engineer accountability is not a legal position — it is a design position. If you cannot explain why your system does what it does, you cannot iterate on it when it fails. Evaluation frameworks for AI behavior are introduced here as a design practice, not an engineering one.',
-  chConcepts: ['Harness engineer accountability','Evals as design','Systematic AI failure modes'],
-  chCases: ['B','C']
-},
-'ch-8': {
-  label: 'Chapter 8 — Validate',
-  chNum: '08', chPart: 'Design Arc', chTitle: 'Validate: Learning from Real People', chSub: 'The stage AI cannot do. The one that justifies everything else.',
-  chBody: 'Real users don\'t interact with your intent. They interact with what you built. AI cannot tell you what real users will do; only real users can do that. This chapter addresses both the irreducible human role in validation and the new challenge created by AI products: when the product behavior is partly determined by a language model, you are not testing a stable artifact. You are testing a system.',
-  chConcepts: ['Testing for robustness vs. usability','Non-verbal signals','Synthesis after testing'],
-  chCases: ['A','B','C','D']
-},
-'ch-9': {
-  label: 'Chapter 9 — Ship',
-  chNum: '09', chPart: 'After', chTitle: 'Ship: Organizational Reality', chSub: 'What happens when a co-created product leaves the studio',
-  chBody: 'Design thinking frameworks end at testing. Real products don\'t. This chapter addresses what happens when a co-created product enters an organization where the conditions for human-AI collaboration rarely exist. Three patterns consistently break co-created products in organizations — and what the internal Build Studio model offers as an alternative.',
-  chConcepts: ['Three organizational failure patterns','Internal Build Studio','The governance layer'],
-  chCases: ['A','B','C']
-},
-'ch-10': {
-  label: 'Chapter 10 — Careers',
-  chNum: '10', chPart: 'After', chTitle: 'Careers: Building as a Profession', chSub: 'The skills that matter when AI can build most things',
-  chBody: 'A generation is graduating into a labor market where the skills they trained for are being automated. This chapter is addressed directly to them — and to the managers who will hire them. The harness engineer is the professional identity of the AI era: someone who builds judgment about what\'s worth building, can evaluate AI output rather than accept it, and can narrate the decisions behind what they made.',
-  chConcepts: ['The dual portfolio','Three career paths','Builder identity'],
-  chCases: ['A','B','C','D']
-},
-'ch-epi': {
-  label: 'Epilogue — The Human Part',
-  chNum: '—', chPart: 'Epilogue', chTitle: 'The Human Part', chSub: 'AI can discover, frame, generate, build, and validate. It cannot care.',
-  chBody: 'The book ends where the design process begins: with people. AI can simulate empathy. It cannot have it. The gap between those two things is where human-centered design lives — and where it will continue to live regardless of how capable the machines become.',
-  chConcepts: [],
-  chCases: ['D']
-}
-
 };
 
+// ---------- chapter cards ----------
+function renderChapterCards() {
+  const cards = BOOK.map(ch => {
+    const c = counts(ch);
+    return `
+      <div class="ch" data-key="${ch.key}" onclick="openPanel('${ch.key}',this)">
+        <div class="ch-part">${ch.part}</div>
+        <div class="ch-num">${ch.num}</div>
+        <div class="ch-title">${ch.title}</div>
+        <div class="ch-sub">${ch.sub}</div>
+        ${bar(c, 'ch-prog')}
+        <div class="ch-pub">${chPosts(ch).length} posts &middot; ${c.todo + c.partial} to develop</div>
+        <div class="ch-cases">${ch.cases.map(x => `<span class="case-dot">${x}</span>`).join('')}</div>
+      </div>`;
+  }).join('');
+  const all = BOOK.reduce((a, ch) => { const c = counts(ch); a.written += c.written; a.partial += c.partial; a.todo += c.todo; return a; }, { written:0, partial:0, todo:0 });
+  const plan = `
+      <div class="ch plan-card" onclick="document.getElementById('plan').scrollIntoView({behavior:'smooth'})">
+        <div class="ch-part">Planning</div>
+        <div class="ch-num">&#9638;</div>
+        <div class="ch-title">Writing Plan</div>
+        <div class="ch-sub">${all.written} written &middot; ${all.partial} partial &middot; ${all.todo} to write</div>
+        ${bar(all, 'ch-prog')}
+        <div class="ch-pub">Jump to plan &darr;</div>
+      </div>`;
+  document.getElementById('chapters-grid').innerHTML = cards + plan;
+  document.getElementById('stat-pub').textContent = Object.keys(PUB).length;
+  document.getElementById('stat-todo').textContent = all.todo + all.partial;
+}
+
+// ---------- writing plan ----------
+let planFilter = 'all';
+function renderPlan() {
+  const all = BOOK.flatMap(ch => ch.sections);
+  const n = s => all.filter(x => x.s === s).length;
+  document.getElementById('plan-sub').textContent =
+    `${all.length} sections across ${BOOK.length} chapters: ${n('written')} written, ${n('partial')} partial, ${n('todo')} still to write. Drawn from ${Object.keys(PUB).length} Substack posts.`;
+
+  document.getElementById('plan-bars').innerHTML = BOOK.map(ch => {
+    const c = counts(ch);
+    return `<div class="plan-bar-row" onclick="openPanel('${ch.key}', document.querySelector('.ch[data-key=&quot;${ch.key}&quot;]'))">
+      <span><strong>${ch.num}</strong> ${ch.title}</span>${bar(c, 'plan-bar')}<span class="plan-bar-n">${c.written}/${c.written + c.partial + c.todo} done</span></div>`;
+  }).join('');
+
+  document.getElementById('plan-next').innerHTML = NEXT.map(x =>
+    `<li><strong>${x.title}</strong> <span class="ch-kw">Ch ${chByKey[x.key].num}</span><em>${x.why}</em></li>`).join('');
+
+  document.getElementById('plan-body').innerHTML = BOOK.map(ch => {
+    const rows = ch.sections.filter(s => planFilter === 'all' || s.s === planFilter);
+    if (!rows.length) return '';
+    return `<tr class="ch-row" onclick="openPanel('${ch.key}', document.querySelector('.ch[data-key=&quot;${ch.key}&quot;]'))"><td colspan="5">Ch ${ch.num} &middot; ${ch.title}</td></tr>` +
+      rows.map(s => `<tr>
+        <td class="c-sec">${s.t}</td>
+        <td>${chip(s.s)}</td>
+        <td>${s.have}</td>
+        <td class="c-src">${s.src.length ? s.src.map(k => `<a class="pub-link" href="${PUB[k].url}" target="_blank" rel="noopener">${PUB[k].title}</a>`).join('') : '<span style="color:#aaa">None yet</span>'}</td>
+        <td class="c-next">${s.next}</td></tr>`).join('');
+  }).join('');
+}
+
+function planMarkdown() {
+  const lines = ['# Co-Creation: writing plan', ''];
+  BOOK.forEach(ch => {
+    const rows = ch.sections.filter(s => planFilter === 'all' || s.s === planFilter);
+    if (!rows.length) return;
+    lines.push(`## Ch ${ch.num}. ${ch.title}`, `_${ch.sub}_`, '');
+    rows.forEach(s => {
+      lines.push(`### ${s.t} [${STATUS_LABEL[s.s]}]`);
+      lines.push(`- **What exists:** ${s.have}`);
+      lines.push(`- **Published sources:** ${s.src.length ? s.src.map(k => `[${PUB[k].title}](${PUB[k].url})`).join('; ') : 'none yet'}`);
+      lines.push(`- **Next:** ${s.next}`, '');
+    });
+  });
+  if (planFilter === 'all') {
+    lines.push('## Next posts to write');
+    NEXT.forEach((x, i) => lines.push(`${i + 1}. ${x.title} (Ch ${chByKey[x.key].num}): ${x.why}`));
+  }
+  return lines.join('\n');
+}
+
+document.getElementById('plan-tools').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.id === 'plan-copy') {
+    navigator.clipboard.writeText(planMarkdown()).then(() => {
+      b.textContent = 'Copied!'; b.classList.add('copied');
+      setTimeout(() => { b.textContent = 'Copy as Markdown'; b.classList.remove('copied'); }, 2000);
+    });
+    return;
+  }
+  planFilter = b.dataset.f;
+  document.querySelectorAll('#plan-tools [data-f]').forEach(x => x.classList.toggle('on', x === b));
+  renderPlan();
+});
+
+// ---------- detail panel ----------
 let activeKey = null;
 
 function openPanel(key, el) {
@@ -1173,80 +1286,53 @@ function closePanel() {
 }
 
 function renderPanel(key) {
-  const d = P[key];
-  document.getElementById('dp-lbl').textContent = d.label;
-  let left, right;
-
-  if (d.chNum !== undefined) {
-    // Chapter panel
+  const ch = chByKey[key];
+  let label, left, right;
+  if (ch) {
+    const c = counts(ch);
+    const posts = chPosts(ch);
+    label = `Chapter ${ch.num} — ${ch.title}`;
     left = `
-      <div class="dp-eyebrow">${d.chPart}</div>
-      <h2 class="dp-title">${d.chTitle}</h2>
-      <div class="dp-subtitle">${d.chSub}</div>
+      <div class="dp-eyebrow">Chapter ${ch.num} &middot; ${ch.part}</div>
+      <h2 class="dp-title">${ch.title}</h2>
+      <div class="dp-subtitle">${ch.sub}</div>
       <div class="dp-sec">Chapter Description</div>
-      <p class="dp-txt">${d.chBody}</p>
-      ${d.chConcepts.length ? `<div class="dp-sec">Key Concepts</div><ul class="dp-ul">${d.chConcepts.map(c=>`<li>${c}</li>`).join('')}</ul>` : ''}
-      ${d.chCases.length ? `<div class="dp-sec">Cases</div><div class="pill-row">${d.chCases.map(c=>`<span class="pill hi">Case ${c}</span>`).join('')}</div>` : ''}
+      <p class="dp-txt">${ch.body}</p>
+      <div class="dp-sec">Sections &middot; ${c.written} written, ${c.partial} partial, ${c.todo} to write</div>
+      <ul class="sec-list">${ch.sections.map(s => `<li><span>${s.t}</span>${chip(s.s)}</li>`).join('')}</ul>
+      ${ch.cases.length ? `<div class="dp-sec">Cases</div><div class="pill-row">${ch.cases.map(x => `<span class="pill hi">Case ${x}</span>`).join('')}</div>` : ''}
+      <div class="dp-sec">Published on Substack (${posts.length})</div>
+      <ul class="src-list">${posts.map(p => `<li><a class="pub-link" href="${p.url}" target="_blank" rel="noopener">${p.title}</a><span>${fmtDate(p.date)}</span></li>`).join('')}</ul>
     `;
-    const posts = POSTS[key] || [];
-    const published = PUBLISHED[key] || [];
     right = `
-      <div class="posts-sec-lbl">Published on Substack</div>
-      <div class="dp-block">
-        ${published.length ? published.map(p => `<div class="dp-row"><span><a class="pub-link" href="${p.url}" target="_blank" rel="noopener">${p.title}</a></span><span>${fmtDate(p.date)}</span></div>`).join('') : '<div class="dp-row"><span>Not yet published.</span></div>'}
-      </div>
-      <div class="posts-sec-lbl">4 Planned Substack Posts · ~1,250 words each</div>
-      ${posts.map(p => `
+      <div class="posts-sec-lbl">Sections &mdash; what exists, what to write</div>
+      ${ch.sections.map((s, i) => `
         <div class="post-block">
           <div class="post-hdr">
-            <span class="post-n">${p.n}</span>
-            <span class="post-title">${p.title}</span>
+            <span class="post-n">${String(i + 1).padStart(2, '0')}</span>
+            <span class="post-title">${s.t}</span>
+            ${chip(s.s)}
           </div>
           <div class="post-body">
-            <div class="post-hook">${p.hook}</div>
-            <ol class="post-beats">${p.beats.map(b=>`<li>${b}</li>`).join('')}</ol>
+            <div class="sec-lbl">What exists</div>
+            <div class="sec-txt">${s.have}</div>
+            <div class="sec-lbl">${s.s === 'todo' ? 'Related posts' : 'Published sources'}</div>
+            ${s.src.length ? `<ul class="src-list">${s.src.map(k => `<li><a class="pub-link" href="${PUB[k].url}" target="_blank" rel="noopener">${PUB[k].title}</a><span>${fmtDate(PUB[k].date)}</span></li>`).join('')}</ul>` : '<div class="sec-txt" style="color:#aaa">None yet</div>'}
+            <div class="sec-lbl">What to add or go deeper on</div>
+            <div class="sec-next">${s.next}</div>
           </div>
-        </div>
-      `).join('')}
+        </div>`).join('')}
     `;
   } else {
-    left = d.left;
-    right = d.right;
+    const d = P[key];
+    label = d.label; left = d.left; right = d.right;
   }
-
-  const fullPost = FULLPOSTS[key] || null;
-  const fullPostHTML = fullPost ? `
-    <div class="fullpost-wrap">
-      <div class="fullpost-hdr">
-        <span class="fullpost-lbl">Full Post — Paste into Substack (~2,000 words)</span>
-        <button class="fullpost-copy" onclick="copyPost('${key}')">Copy to Clipboard</button>
-      </div>
-      <div class="fullpost-box" id="fullpost-${key}">${fullPost.html}</div>
-    </div>
-  ` : '';
-  document.getElementById('dp-body').innerHTML = '<div class="dp-left">'+left+'</div><div class="dp-right">'+right+'</div>'+fullPostHTML;
+  document.getElementById('dp-lbl').textContent = label;
+  document.getElementById('dp-body').innerHTML = '<div class="dp-left">'+left+'</div><div class="dp-right">'+right+'</div>';
 }
 
-function fmtDate(iso) {
-  const [y, m, d] = iso.split('-').map(Number);
-  return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][m-1] + ' ' + d + ', ' + y;
-}
-
-// Published-post count on each chapter card
-document.querySelectorAll('.ch[data-key]').forEach(el => {
-  const n = (PUBLISHED[el.dataset.key] || []).length;
-  el.querySelector('.ch-sub').insertAdjacentHTML('afterend', '<div class="ch-pub">' + (n ? n + ' published' : 'Not yet published') + '</div>');
-});
-
-function copyPost(key) {
-  const text = FULLPOSTS[key].plain;
-  navigator.clipboard.writeText(text).then(() => {
-    const btn = document.querySelector('.fullpost-copy');
-    btn.textContent = 'Copied!';
-    btn.classList.add('copied');
-    setTimeout(() => { btn.textContent = 'Copy to Clipboard'; btn.classList.remove('copied'); }, 2000);
-  });
-}
+renderChapterCards();
+renderPlan();
 </script>
 </body>
 </html>
