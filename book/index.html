@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Co-Creation — Aron Lindberg</title>
+<title>Building with Machines — Aron Lindberg</title>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -225,6 +225,7 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
 .pub-link:hover{text-decoration:underline;}
 
 .new-tag{display:inline-block;font-family:var(--font-mono);font-size:8px;letter-spacing:.1em;text-transform:uppercase;padding:1px 5px;border-radius:2px;background:var(--gold);color:#fff;vertical-align:middle;}
+.lead-tag{display:inline-block;font-family:var(--font-mono);font-size:8px;letter-spacing:.1em;text-transform:uppercase;padding:1px 5px;border-radius:2px;background:var(--navy);color:#fff;vertical-align:middle;}
 .spine-hdr-s a{color:rgba(255,255,255,.75);text-decoration:none;}
 .spine-hdr-s a:hover{text-decoration:underline;}
 
@@ -320,9 +321,9 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
 <!-- HEADER -->
 <div class="hdr">
   <div>
-    <div class="hdr-eyebrow">Building with Machines</div>
-    <h1>Co-Creation</h1>
-    <div class="hdr-sub">Building with Machines While Remaining Human-Centered</div>
+    <div class="hdr-eyebrow">The Book</div>
+    <h1>Building with Machines</h1>
+    <div class="hdr-sub">What We Make with AI, and What It Makes of Us</div>
   </div>
   <div class="hdr-meta">
     <strong>Aron Lindberg</strong> &middot; Stevens Institute of Technology<br>
@@ -450,6 +451,7 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
     <div>
       <div class="posts-sec-lbl">Stories Threaded Through the Book</div>
       <div class="plan-bars" id="plan-stories"></div>
+      <div class="bar-key"><span><span class="lead-tag">Lead</span> The main story for that chapter. The others are optional.</span></div>
     </div>
   </div>
   <div class="posts-sec-lbl" id="next-posts">Next Posts to Write &mdash; Click for the Outline</div>
@@ -475,7 +477,7 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
 
 <!-- FOOTER -->
 <div class="footer">
-  <div>Co-Creation &middot; Stevens School of Business &middot; &copy; 2026</div>
+  <div>Building with Machines &middot; Stevens School of Business &middot; &copy; 2026</div>
   <div><a href="https://aronlindberg.com">aronlindberg.com</a> &middot; <a href="https://aronlindberg.com/build-studio">Build Studio</a> &middot; <a href="https://aronlindberg.substack.com">Substack</a></div>
   <div><a href="mailto:aron.lindberg@stevens.edu">aron.lindberg@stevens.edu</a></div>
 </div>
@@ -731,6 +733,15 @@ const BOOK = [
 // Stories run through the book as threads; none gets its own chapter.
 // use: [chapter key, what the story does there]
 const STORIES = [
+ { t:"The Three-Body Problem", src:[], use:[["ch-1","The Wallfacers: what no one can read is what you haven't written down"],["ch-2","The dark forest: a universe where nobody can afford to trust"],["ch-7","The sophons: someone else decides how far your science can go"]] },
+ { t:"The Windup Girl", src:[], use:[["ch-2","Emiko: a person engineered to serve, who turns out to want a life of her own"],["ch-7","The calorie companies: whoever owns the seeds decides who eats"]] },
+ { t:"Never Let Me Go", src:[], use:[["ch-4","People who never think to refuse the purpose they were given"],["ch-9","Hailsham: a caring school that hides what its students are for"]] },
+ { t:"Klara and the Sun", src:[], use:[["ch-10","The hardest test of the claim that AI cannot care"]] },
+ { t:"Arrival", src:[], use:[["ch-5","Understanding comes from being in the room, not from a faster translation"]] },
+ { t:"2001: A Space Odyssey", src:[], use:[["ch-6","HAL: conflicting instructions, and an agent nobody can easily stop"]] },
+ { t:"The Machine Stops", src:[], use:[["ch-3","What happens when nobody knows how to repair the thing they live by"],["ch-9","Lives lived through screens, and why places matter"]] },
+ { t:"Severance", src:[], use:[["ch-8","Work cut off from any knowledge of what it is for"]] },
+ { t:"Aniara", src:[], use:[["ch-10","The Mima: a machine that comforts people until their grief destroys it"]] },
  { t:"Blindsight", src:["blindsight"], use:[["ch-1","Competence without understanding"]] },
  { t:"Foundation", src:[], use:[["ch-1","Psychohistory as pure extrapolation; the Mule as what it cannot see"],["ch-10","The future is built, not predicted"]] },
  { t:"Blade Runner", src:["areYouHuman"], use:[["ch-2","The Voight-Kampff test turned on ourselves"]] },
@@ -741,6 +752,12 @@ const STORIES = [
  { t:"I, Robot", src:[], use:[["ch-6","The Three Laws as an early guardrails spec"]] },
  { t:"Terminator", src:["terminators"], use:[["ch-1","Doom as a thought experiment"],["ch-10","Sarah Connor's tapes"]] }
 ];
+
+// The one lead story per chapter; every other story in a chapter is optional.
+const LEADS = {
+  "ch-1":"Blindsight", "ch-2":"Blade Runner", "ch-3":"The Machine Stops", "ch-4":"Never Let Me Go", "ch-5":"Arrival",
+  "ch-6":"I, Robot", "ch-7":"The Three-Body Problem", "ch-8":"Severance", "ch-9":"The Machine Stops", "ch-10":"Klara and the Sun"
+};
 
 // Next Substack posts, in recommended order. Each opens to a full outline.
 // words = target length; beats = [heading, what the section does];
@@ -767,6 +784,7 @@ const NEXT = [
      ["Internal certification","A signal that someone can run the process without help. It turns former builders into the next coaches."],
      ["Fidelity","Staying with users after launch. Shipping is a promise, not a handoff.",1]
    ],
+   story:"Severance: the workers have no idea what their work is for. Use it as a warning about handing a prototype to people who never learn why it was built.",
    src:["preparing","running","empowering","portfolio"],
    needs:"One example from a corporate client (anonymized if needed) of a prototype that made it into use, or one that died, and why." },
 
@@ -814,6 +832,7 @@ const NEXT = [
      ["Subsidized pricing","Today's subscription prices may not reflect real costs. An open alternative limits how much that can hurt you."],
      ["Digital sovereignty","Being able to decide where your data goes and which rules apply to it. It matters to hospitals and governments, and to small teams too.",1]
    ],
+   story:"The Three-Body Problem: the sophons sabotage physics experiments, so humanity's progress stops where someone else decides. Use it for the beat on what can change without you.",
    src:["ccc","preparing","empowering","usingTech"],
    needs:"What the Macbook setup costs and where it falls short. Adoption figures should come from the original Menlo Ventures report." },
 
@@ -955,6 +974,7 @@ const NEXT = [
      ["Openwashing","Calling something open for the goodwill while keeping the parts that matter.",1],
      ["Fine-tuning","Adjusting a finished model with your own examples. The main thing open weights let you do that a closed model may not.",1]
    ],
+   story:"The Windup Girl: the calorie companies sell sterile seed, so farmers can grow a crop but never replant it. Use it beside the cake and the recipe.",
    src:["ccc","ggg","bestIdea"],
    needs:"Your own position on whether training data must be shared. Also the current state of the definition, which may have moved since late 2024." },
 
@@ -1001,7 +1021,7 @@ const NEXT = [
      ["Formative friction and toil","Some difficulty trains you and some only wears you down. The job is to tell them apart.",1],
      ["The surface and the machinery","AI handles production below; curiosity, learning and people stay on top."]
    ],
-   story:"Dune's Mentats can return here for a line: trained minds, not outsourced ones.",
+   story:"Dune's Mentats can return here for a line: trained minds, not outsourced ones. The Machine Stops: E. M. Forster imagined people so well served that nobody could mend the machine. Use it for what you lose the ability to do.",
    src:["disillusion","usingTech","water","howToLearn"],
    needs:"One thing you automated and then took back." },
 
@@ -1025,7 +1045,7 @@ const NEXT = [
      ["Surveillance and trust","People who are watched in order to be replaced stop experimenting, which ends the build culture."],
      ["Job crafting","Workers reshaping their own tasks and relationships. A research-based name for everyday agency.",1]
    ],
-   story:"The Mercy of Gods: being a small working part in a machine with its own purposes.",
+   story:"The Mercy of Gods: being a small working part in a machine with its own purposes. Never Let Me Go: the clones hope for a deferral but hardly think of running away. Use it to show agency lost without any visible force.",
    src:["terminators","usingTech","head","empowering"],
    needs:"An example from a client or class of someone who changed how the work was done without being asked." },
 
@@ -1049,7 +1069,7 @@ const NEXT = [
      ["Gestalt","The whole you can see before the parts exist. It is the human contribution in HEAD."],
      ["The gift","Things made for someone carry attention that a purchase usually doesn't.",1]
    ],
-   story:"Tolkien: sub-creation and \"Leaf by Niggle\".",
+   story:"Tolkien: sub-creation and \"Leaf by Niggle\". The Windup Girl: Emiko was made to obey, and still wants a life of her own. Use it to ask what makers owe to what they make.",
    src:["neighbor","summer","head"],
    needs:"Decide how openly religious the book version should be. Build for Your Neighbor is direct about it." },
 
@@ -1120,6 +1140,7 @@ const NEXT = [
      ["Media richness","Being present carries hesitation, tone and setting that a transcript strips out."],
      ["Generativity","Whether a design opens new ways of acting, not just whether it passes."]
    ],
+   story:"Arrival: Louise Banks takes off her protective suit and builds a shared language face to face, while others want quick answers. Use it for how to be in the room.",
    src:["humanFirst","generativity","ccc","spaces"],
    needs:"One field observation from a Build Studio team that changed the design." },
 
@@ -1166,6 +1187,7 @@ const NEXT = [
      ["Social capital","The trust and favors that build up between people through small exchanges, and that let hard things happen later.",1],
      ["Sociotechnical system","People and tools change together. Swap a tool and you have altered the relationships too."]
    ],
+   story:"The Three-Body Problem: in the dark forest every civilization hides, because trust is too dangerous. Use it as the opposite of a build culture, and ask what makes trust possible here.",
    src:["spaces","neighbor","character","areYouHuman"],
    needs:"A relationship in your own work that began as an inconvenient request for help." },
 
@@ -1189,6 +1211,7 @@ const NEXT = [
      ["Thick description","Clifford Geertz: record what an action means to the people doing it, not just that it happened.",1],
      ["Consent and reciprocity","People who share their pain points are owed something in return, starting with the truth about how it will be used.",1]
    ],
+   story:"The Three-Body Problem: the sophons can read every document and overhear every conversation, but not a human mind. The Wallfacers turn that into humanity's advantage. Use it for the beat on what never got written down.",
    src:["bestIdea","blindsight","humanFirst","portfolio"],
    needs:"An example where one interview or observation beat an hour of prompting." },
 
@@ -1212,6 +1235,7 @@ const NEXT = [
      ["Eval artifact","A summary, figure or dashboard that lets you inspect the work at the level you need."],
      ["Ownership","You are responsible for what is in your care, not only for what you typed.",1]
    ],
+   story:"2001: A Space Odyssey: HAL is trusted with everything, and stopping him costs lives. Use it for the last of the four things you need: being able to stop it.",
    src:["dial","head","empowering","disillusion"],
    needs:"Something you refused to sign off on, or wish you had." },
 
@@ -1258,6 +1282,7 @@ const NEXT = [
      ["Authentic assessment","Judging people on the real thing done for real users, with an explanation of their choices.",1],
      ["Liberal arts for builders","Reading, history and ethics as working equipment for deciding what is worth building."]
    ],
+   story:"Never Let Me Go: Hailsham encourages art and kindness, and never quite tells its students what they are being raised for. Use it for the hidden curriculum.",
    src:["learning","character","portfolio","neighbor","terminators"],
    needs:"What has changed so far in the Stevens curriculum, and what met resistance." },
 
@@ -1281,7 +1306,7 @@ const NEXT = [
      ["Deep work of relieving suffering","The work beneath the work, from Building Character. Christensen's measure of a life."],
      ["The future is built","Prediction puts you in the audience. Building makes you responsible."]
    ],
-   story:"Terminator, The Matrix and Foundation together, with one line for each story used earlier.",
+   story:"Terminator, The Matrix and Foundation together, with one line for each story used earlier. Klara and the Sun: Klara seems to care for Josie, yet concludes that what made Josie special was in the people who loved her. Use it as the strongest objection to the claim that a machine can't care. Aniara: the Mima consoles the passengers and breaks under what it sees. Pair it with Klara, and ask what comfort from a machine can and can't do.",
    src:["terminators","character","neighbor","usingTech","areYouHuman"],
    needs:"Your own list for the tapes. No one else can write that part." }
 ];
@@ -1319,6 +1344,9 @@ function bar(w, cls) {
 }
 const postLink = key => `<a class="pub-link" href="${PUB[key].url}" target="_blank" rel="noopener">${PUB[key].title}</a>`;
 const resLink = key => `<a class="pub-link" href="${RES[key].url}" target="_blank" rel="noopener">${RES[key].title}</a>`;
+const isLead = (s, key) => LEADS[key] === s.t;
+const leadTag = (s, key) => isLead(s, key) ? ' <span class="lead-tag">Lead</span>' : '';
+const leadRank = s => { const i = BOOK.findIndex(c => isLead(s, c.key)); return i < 0 ? BOOK.length : i; };
 const newTag = ch => ch.isNew ? ' <span class="new-tag">New</span>' : '';
 
 const P = {
@@ -1522,7 +1550,7 @@ author: {
     <div class="dp-block">
       <div class="dp-block-hdr navy">Speaking &amp; Consulting</div>
       <div class="dp-block-body">
-        <p>Aron runs Build Sprints for leadership teams — one-day and three-day formats that apply the co-creation framework to real product challenges.</p>
+        <p>Aron runs Build Sprints for leadership teams — one-day and three-day formats that apply the Building with Machines framework to real product challenges.</p>
         <p style="margin-top:10px"><a href="mailto:aron.lindberg@stevens.edu" style="color:var(--navy);font-weight:600">Get in touch &rarr; aron.lindberg@stevens.edu</a></p>
       </div>
     </div>
@@ -1638,8 +1666,8 @@ function renderPlan() {
       <span><strong>${ch.num}</strong> ${ch.title}</span>${bar(w, 'plan-bar')}<span class="plan-bar-n">${k(w.pub)} / ${k(w.target)}</span></div>`;
   }).join('');
 
-  document.getElementById('plan-stories').innerHTML = STORIES.map(s =>
-    `<div class="story-row"><strong>${s.t}</strong><div>${s.use.map(u => `<div><b>Ch ${+chByKey[u[0]].num}</b> ${u[1]}</div>`).join('')}${s.src.length ? `<div>Published: ${s.src.map(postLink).join(', ')}</div>` : ''}</div></div>`).join('');
+  document.getElementById('plan-stories').innerHTML = [...STORIES].sort((a, b) => leadRank(a) - leadRank(b)).map(s =>
+    `<div class="story-row"><strong>${s.t}</strong><div>${s.use.map(u => `<div><b>Ch ${+chByKey[u[0]].num}</b> ${u[1]}${leadTag(s, u[0])}</div>`).join('')}${s.src.length ? `<div>Published: ${s.src.map(postLink).join(', ')}</div>` : ''}</div></div>`).join('');
 
   document.getElementById('plan-body').innerHTML = BOOK.map(ch => {
     const rows = ch.sections.filter(s => planFilter === 'all' || s.s === planFilter);
@@ -1655,7 +1683,7 @@ function renderPlan() {
 }
 
 function planMarkdown() {
-  const lines = ['# Co-Creation: writing plan', ''];
+  const lines = ['# Building with Machines: writing plan', ''];
   BOOK.forEach(ch => {
     const rows = ch.sections.filter(s => planFilter === 'all' || s.s === planFilter);
     if (!rows.length) return;
@@ -1670,7 +1698,7 @@ function planMarkdown() {
   });
   if (planFilter === 'all') {
     lines.push('## Stories threaded through the book', '');
-    STORIES.forEach(s => lines.push(`- **${s.t}:** ${s.use.map(u => `Ch ${+chByKey[u[0]].num}, ${u[1]}`).join('; ')}`));
+    STORIES.forEach(s => lines.push(`- **${s.t}:** ${s.use.map(u => `Ch ${+chByKey[u[0]].num}${isLead(s, u[0]) ? " (lead)" : ""}, ${u[1]}`).join('; ')}`));
     lines.push('', '## Next posts to write', '');
     NEXT.forEach(x => lines.push(postMarkdown(x.id)));
   }
@@ -1726,7 +1754,7 @@ function renderPanel(key) {
       <p class="dp-txt">${ch.body}</p>
       <div class="dp-sec">Sections &middot; ${c.written} written, ${c.partial} partial, ${c.todo} to write</div>
       <ul class="sec-list">${ch.sections.map(s => `<li><span>${s.t}</span>${chip(s.s)}</li>`).join('')}</ul>
-      ${STORIES.some(s => s.use.some(u => u[0] === key)) ? `<div class="dp-sec">Stories in this chapter</div><ul class="dp-ul">${STORIES.flatMap(s => s.use.filter(u => u[0] === key).map(u => `<li><strong>${s.t}.</strong> ${u[1]}</li>`)).join('')}</ul>` : ''}
+      ${STORIES.some(s => s.use.some(u => u[0] === key)) ? `<div class="dp-sec">Stories in this chapter</div><ul class="dp-ul">${[...STORIES].sort((a, b) => isLead(b, key) - isLead(a, key)).flatMap(s => s.use.filter(u => u[0] === key).map(u => `<li><strong>${s.t}.</strong> ${u[1]}${leadTag(s, key)}</li>`)).join('')}</ul>` : ''}
       ${ch.cases.length ? `<div class="dp-sec">Cases</div><div class="pill-row">${ch.cases.map(x => `<span class="pill hi">Case ${x}</span>`).join('')}</div>` : ''}
       <div class="dp-sec">Published on Substack (${posts.length})</div>
       <ul class="src-list">${posts.map(p => `<li><a class="pub-link" href="${p.url}" target="_blank" rel="noopener">${p.title}</a><span>${fmtDate(p.date)}</span></li>`).join('')}</ul>
