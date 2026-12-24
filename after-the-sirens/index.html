@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Spend 2027 in Low Water. Follow the people rebuilding a harbor city fifty years ahead of us. A year-long work by Aron Lindberg.">
+<title>After the Sirens · Aron Lindberg</title>
+<style>
+*{box-sizing:border-box}body{background:#0a161c;color:#ffefd7;font:17px/1.55 system-ui;margin:0 auto;width:min(94%,1050px);padding-bottom:60px}
+nav,footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:22px 0;font-size:14px}
+a{color:#90d8bf;text-underline-offset:.3em}img{display:block;width:100%;border-radius:10px}
+h1{font:clamp(46px,8vw,90px)/1.05 Georgia;margin:.35em 0}p{max-width:62ch;margin:0 0 1.3em}strong{color:#ffbf71;font-weight:500}
+#enter{display:inline-block;text-decoration:none;color:#10212a;background:#99e3ca;border-radius:6px;padding:12px 18px;font-weight:600}#enter[hidden]{display:none}
+</style>
+</head>
+<body data-game="">
+<nav><a href="https://aronlindberg.github.io/">Aron Lindberg</a><a href="https://aronlindberg.substack.com/">Building with Machines ↗</a></nav>
+<h1>After the Sirens</h1>
+<p>On the first night of the year a ferry delivers a sack of keys. The houses they once opened are gone.</p>
+<img src="poster.png" width="1360" height="850" style="height:auto" alt="People at Old Post, among the scaffolds and ruins of Low Water">
+<footer><strong>Low Water · 2077</strong><span>January 1 – December 31, 2027 · New York time</span></footer>
+<p>Follow a resident through a year of rebuilding. Hear what they remember, decide where crews are needed and vote at the monthly town hall. Everyone shares one city. The year happens once.</p>
+<a id="enter" hidden>Visit Low Water ↗</a><p id="soon">The city opens January 1, 2027. <a href="https://aronlindberg.substack.com/">Read the creator’s notes</a>.</p>
+<script>
+const host=document.body.dataset.game
+if(host&&/^https:\/\//.test(host)){
+ const link=document.getElementById('enter')
+ link.href=new URL(host).origin+'/'
+ link.hidden=false
+ document.getElementById('soon').hidden=true
+}
+</script>
+</body></html>

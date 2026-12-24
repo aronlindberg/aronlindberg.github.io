@@ -225,15 +225,15 @@ p  { color: var(--muted); }
 .hero::after {
   content: '';
   position: absolute;
-  right: -4rem;
+  right: max(64px, calc(50% - 500px));
   top: 50%;
   transform: translateY(-50%);
-  width: clamp(280px, 38vw, 520px);
-  aspect-ratio: 1;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23A32638' d='M42 0h16v42h42v16H58v42H42V58H0V42h42z'/%3E%3C/svg%3E") center / contain no-repeat;
-  opacity: 0.14;
+  width: clamp(190px, 20vw, 250px);
+  aspect-ratio: 78 / 98;
+  background: url("../img/build-mark.svg") center / contain no-repeat;
   pointer-events: none;
 }
+@media (max-width: 960px) { .hero::after { display: none; } }
 .hero--inner {
   position: relative;
   z-index: 1;
