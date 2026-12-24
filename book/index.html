@@ -83,9 +83,9 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
 .spine-hdr{display:flex;align-items:center;justify-content:space-between;padding:8px 16px;background:rgba(255,255,255,.08);border-bottom:1px solid rgba(255,255,255,.1);}
 .spine-hdr-t{font-family:var(--font-serif);font-size:15px;color:#fff;}
 .spine-hdr-s{font-family:var(--font-mono);font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.4);}
-.chapters-grid{display:grid;grid-template-columns:repeat(4,1fr);}
+.chapters-grid{display:grid;grid-template-columns:repeat(5,1fr);}
 .ch{padding:12px 14px 24px;border-right:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.1);cursor:pointer;transition:background .15s;position:relative;}
-.ch:nth-child(4n){border-right:none;}
+.ch:nth-child(5n){border-right:none;}
 .ch:hover{background:rgba(255,255,255,.07);}
 .ch::after{content:'VIEW \2192';font-family:var(--font-mono);font-size:8px;letter-spacing:.08em;position:absolute;bottom:10px;right:12px;opacity:0;transition:opacity .15s;color:rgba(255,255,255,.45);}
 .ch:hover::after{opacity:1;}
@@ -326,7 +326,7 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
   </div>
   <div class="hdr-meta">
     <strong>Aron Lindberg</strong> &middot; Stevens Institute of Technology<br>
-    <strong>12 Chapters</strong> &middot; 4 Cases &middot; 10 Weeks<br>
+    <strong>10 Chapters</strong> &middot; 4 Cases &middot; 10 Weeks<br>
     <strong>Build Studio</strong> &middot; Summer 2026<br>
     Practitioner book &middot; In progress
   </div>
@@ -337,7 +337,7 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
   <div class="premise-quote">"The question is no longer whether AI belongs in the design process. It's whether the design process can remain human-centered once it does."</div>
   <div class="premise-body">
     <p>Human-centered design was built for a world where the designer was human and the machine was a tool. That world no longer exists.</p>
-    <p>This book starts with what the machines can and cannot do, turns to what humans are for, and then rebuilds how we build: the purpose, the builder, the culture, the process, the studio and the school.</p>
+    <p>This book starts with what the machines can and cannot do, turns to what humans are for, and then rebuilds how we build: the builder, the culture, the process, the commons, the studio and the school.</p>
     <p>The futures our stories have imagined, from Dune to the Matrix, run through every part of it, and it ends by choosing to build towards the light.</p>
     <p>Every build produces two things: the artifact and the builder. This book is about both. The machine can take over much of the making, but not the attending, the judging, or the caring &mdash; and those turn out to be where builders are formed.</p>
   </div>
@@ -345,7 +345,7 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
 
 <!-- STATS -->
 <div class="stats">
-  <div class="stat"><div class="stat-n">12</div><div class="stat-l">Chapters</div></div>
+  <div class="stat"><div class="stat-n">10</div><div class="stat-l">Chapters</div></div>
   <div class="stat"><div class="stat-n" id="stat-pub">&nbsp;</div><div class="stat-l">Posts Published</div></div>
   <div class="stat"><div class="stat-n" id="stat-words">&nbsp;</div><div class="stat-l">Words Published</div></div>
   <div class="stat"><div class="stat-n" id="stat-target">&nbsp;</div><div class="stat-l">Word Target</div></div>
@@ -361,7 +361,7 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
     <div class="track gold-b">
       <div class="t-lbl">The Core Argument</div>
       <div class="cc" data-key="argument" onclick="openPanel('argument',this)">
-        <div class="cn">Part 1</div>
+        <div class="cn">The Claim</div>
         <div class="ct">Why building with machines has to start with humans</div>
         <div class="cd">Not replaced. Rebuilt. What the machine can&rsquo;t do, what humans are for, and why the builder, not just the product, is what&rsquo;s at stake.</div>
         <div class="ctags"><span class="ctag">Can&rsquo;t Jump</span><span class="ctag">Human Nature</span><span class="ctag">Formation</span></div>
@@ -384,7 +384,7 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
     <div class="track navy-b">
       <div class="t-lbl">The HEAD Process</div>
       <div class="cc" data-key="head" onclick="openPanel('head',this)">
-        <div class="cn">Part 2</div>
+        <div class="cn">Chapter 5</div>
         <div class="ct">Human-Embedded Agentic Design.</div>
         <div class="cd">Problem Architecture · Options · Testing. AI in the loop of a human designer, not a human in the loop of the machine. At every stage, one question stays human: who is this for, and am I still paying attention to them?</div>
         <div class="ctags"><span class="ctag">Problem Architecture</span><span class="ctag">Gen/Crit Agents</span><span class="ctag">Eval Artifacts</span></div>
@@ -483,56 +483,61 @@ body{font-family:var(--font-sans);background:var(--cream);color:var(--ink);paddi
 <script>
 // Published Building with Machines posts (hard-coded; not fetched at runtime).
 // words = approximate length of the published post; ch = the chapter that counts those words.
-const SUBSTACK = 'https://aronlindberg.substack.com/p/';
 const PUB = {
-  running: { title:"Setting up a Build Studio (2/3): Running the Season", url:SUBSTACK+"setting-up-a-build-studio-23-running", date:"2026-12-23", words:1315, ch:"ch-10" },
-  areYouHuman: { title:"Are You Sure You Are Human?", url:SUBSTACK+"are-you-sure-you-are-human", date:"2026-12-17", words:970, ch:"ch-2" },
-  hackathon: { title:"Preparing to Host a Hackathon", url:SUBSTACK+"preparing-to-host-a-hackathon", date:"2026-12-11", words:864, ch:"ch-10" },
-  preparing: { title:"Setting up a Build Studio (1/3): Preparing", url:SUBSTACK+"setting-up-a-build-studio-13-preparing", date:"2026-11-30", words:1091, ch:"ch-9" },
-  humanFirst: { title:"The Human-First Principle and Synthetic Personas", url:SUBSTACK+"the-human-first-principle-and-synthetic", date:"2026-10-30", words:725, ch:"ch-7" },
-  neighbor: { title:"Build for Your Neighbor", url:SUBSTACK+"build-for-your-neighbor", date:"2026-10-26", words:1009, ch:"ch-3" },
-  terminators: { title:"How I Prepare my Kids to Fight Terminators", url:SUBSTACK+"how-i-prepare-my-kids-to-fight-terminators", date:"2026-10-19", words:1134, ch:"ch-12" },
-  disillusion: { title:"Disillusionment with AI for Writing Prose", url:SUBSTACK+"disillusionment-with-ai-for-writing", date:"2026-10-06", words:1083, ch:"ch-5" },
-  portfolio: { title:"Every Builder Needs a Portfolio", url:SUBSTACK+"every-builder-needs-a-portfolio", date:"2026-09-28", words:785, ch:"ch-4" },
-  empowering: { title:"Empowering Employees to Create with AI", url:SUBSTACK+"empowering-employees-to-create-with", date:"2026-09-18", words:635, ch:"ch-9" },
-  generativity: { title:"Testing for Generativity", url:SUBSTACK+"testing-for-generativity", date:"2026-09-10", words:383, ch:"ch-7" },
-  thoughtTrials: { title:"Constructing Heterogeneous Thought Trials", url:SUBSTACK+"constructing-heterogeneous-thought", date:"2026-09-09", words:377, ch:"ch-7" },
-  problemArch: { title:"Setting up Problem Architectures", url:SUBSTACK+"setting-up-problem-architectures", date:"2026-09-08", words:615, ch:"ch-7" },
-  ggg: { title:"Goals, Guidelines, Guardrails", url:SUBSTACK+"goals-guidelines-guardrails", date:"2026-09-04", words:653, ch:"ch-8" },
-  character: { title:"Building Character", url:SUBSTACK+"building-character", date:"2026-08-29", words:1451, ch:"ch-11" },
-  learning: { title:"Learning by Building", url:SUBSTACK+"learning-by-building", date:"2026-08-14", words:1002, ch:"ch-11" },
-  ccc: { title:"Context, Code, Criticism", url:SUBSTACK+"context-code-criticism", date:"2026-08-07", words:1064, ch:"ch-7" },
-  bestIdea: { title:"Why Your AI's Best Idea Is Everyone's Idea", url:SUBSTACK+"why-your-ais-best-idea-is-everyones", date:"2026-07-17", words:625, ch:"ch-1" },
-  howToLearn: { title:"How to Learn When AI Knows Everything", url:SUBSTACK+"how-to-learn-when-ai-knows-everything", date:"2026-07-10", words:1024, ch:"ch-5" },
-  water: { title:"Reading the Water", url:SUBSTACK+"reading-the-water", date:"2026-07-03", words:870, ch:"ch-6" },
-  dial: { title:"The Abstraction Dial", url:SUBSTACK+"the-abstraction-dial", date:"2026-06-25", words:1073, ch:"ch-8" },
-  knowMore: { title:"Know More, Build More", url:SUBSTACK+"know-more-build-more", date:"2026-06-19", words:1021, ch:"ch-4" },
-  spaces: { title:"Physical Spaces Matter More in the AI Era", url:SUBSTACK+"physical-spaces-matter-more-in-the", date:"2026-06-17", words:697, ch:"ch-11" },
-  usingTech: { title:"Are You Using Technology, or Is Technology Using You?", url:SUBSTACK+"are-you-using-technology-or-is-technology", date:"2026-06-11", words:817, ch:"ch-3" },
-  head: { title:"Human-Embedded Agentic Design (HEAD)", url:SUBSTACK+"human-embedded-agentic-design-head", date:"2026-06-05", words:775, ch:"ch-7" },
-  summer: { title:"A Summer of Building Stuff", url:SUBSTACK+"a-summer-of-building-stuff", date:"2026-06-01", words:2389, ch:"ch-6" },
-  blindsight: { title:"The Blindsight Problem", url:SUBSTACK+"the-blindsight-problem", date:"2026-05-29", words:1320, ch:"ch-1" },
-  underdog: { title:"Underdog State of Mind", url:SUBSTACK+"underdog-state-of-mind", date:"2026-05-23", words:485, ch:"ch-4" }
+  running: { title:"Setting up a Build Studio (2/3): Running the Season", url:"https://aronlindberg.substack.com/p/setting-up-a-build-studio-23-running", date:"2026-12-23", words:1315, ch:"ch-8" },
+  areYouHuman: { title:"Are You Sure You Are Human?", url:"https://aronlindberg.substack.com/p/are-you-sure-you-are-human", date:"2026-12-17", words:970, ch:"ch-2" },
+  hackathon: { title:"Preparing to Host a Hackathon", url:"https://aronlindberg.substack.com/p/preparing-to-host-a-hackathon", date:"2026-12-11", words:864, ch:"ch-8" },
+  preparing: { title:"Setting up a Build Studio (1/3): Preparing", url:"https://aronlindberg.substack.com/p/setting-up-a-build-studio-13-preparing", date:"2026-11-30", words:1091, ch:"ch-8" },
+  humanFirst: { title:"The Human-First Principle and Synthetic Personas", url:"https://aronlindberg.substack.com/p/the-human-first-principle-and-synthetic", date:"2026-10-30", words:725, ch:"ch-5" },
+  neighbor: { title:"Build for Your Neighbor", url:"https://aronlindberg.substack.com/p/build-for-your-neighbor", date:"2026-10-26", words:1009, ch:"ch-2" },
+  terminators: { title:"How I Prepare my Kids to Fight Terminators", url:"https://aronlindberg.substack.com/p/how-i-prepare-my-kids-to-fight-terminators", date:"2026-10-19", words:1134, ch:"ch-10" },
+  disillusion: { title:"Disillusionment with AI for Writing Prose", url:"https://aronlindberg.substack.com/p/disillusionment-with-ai-for-writing", date:"2026-10-06", words:1083, ch:"ch-3" },
+  portfolio: { title:"Every Builder Needs a Portfolio", url:"https://aronlindberg.substack.com/p/every-builder-needs-a-portfolio", date:"2026-09-28", words:785, ch:"ch-3" },
+  empowering: { title:"Empowering Employees to Create with AI", url:"https://aronlindberg.substack.com/p/empowering-employees-to-create-with", date:"2026-09-18", words:635, ch:"ch-8" },
+  generativity: { title:"Testing for Generativity", url:"https://aronlindberg.substack.com/p/testing-for-generativity", date:"2026-09-10", words:383, ch:"ch-5" },
+  thoughtTrials: { title:"Constructing Heterogeneous Thought Trials", url:"https://aronlindberg.substack.com/p/constructing-heterogeneous-thought", date:"2026-09-09", words:377, ch:"ch-5" },
+  problemArch: { title:"Setting up Problem Architectures", url:"https://aronlindberg.substack.com/p/setting-up-problem-architectures", date:"2026-09-08", words:615, ch:"ch-5" },
+  ggg: { title:"Goals, Guidelines, Guardrails", url:"https://aronlindberg.substack.com/p/goals-guidelines-guardrails", date:"2026-09-04", words:653, ch:"ch-6" },
+  character: { title:"Building Character", url:"https://aronlindberg.substack.com/p/building-character", date:"2026-08-29", words:1451, ch:"ch-9" },
+  learning: { title:"Learning by Building", url:"https://aronlindberg.substack.com/p/learning-by-building", date:"2026-08-14", words:1002, ch:"ch-9" },
+  ccc: { title:"Context, Code, Criticism", url:"https://aronlindberg.substack.com/p/context-code-criticism", date:"2026-08-07", words:1064, ch:"ch-5" },
+  bestIdea: { title:"Why Your AI's Best Idea Is Everyone's Idea", url:"https://aronlindberg.substack.com/p/why-your-ais-best-idea-is-everyones", date:"2026-07-17", words:625, ch:"ch-1" },
+  howToLearn: { title:"How to Learn When AI Knows Everything", url:"https://aronlindberg.substack.com/p/how-to-learn-when-ai-knows-everything", date:"2026-07-10", words:1024, ch:"ch-3" },
+  water: { title:"Reading the Water", url:"https://aronlindberg.substack.com/p/reading-the-water", date:"2026-07-03", words:870, ch:"ch-4" },
+  dial: { title:"The Abstraction Dial", url:"https://aronlindberg.substack.com/p/the-abstraction-dial", date:"2026-06-25", words:1073, ch:"ch-6" },
+  knowMore: { title:"Know More, Build More", url:"https://aronlindberg.substack.com/p/know-more-build-more", date:"2026-06-19", words:1021, ch:"ch-3" },
+  spaces: { title:"Physical Spaces Matter More in the AI Era", url:"https://aronlindberg.substack.com/p/physical-spaces-matter-more-in-the", date:"2026-06-17", words:697, ch:"ch-9" },
+  usingTech: { title:"Are You Using Technology, or Is Technology Using You?", url:"https://aronlindberg.substack.com/p/are-you-using-technology-or-is-technology", date:"2026-06-11", words:817, ch:"ch-2" },
+  head: { title:"Human-Embedded Agentic Design (HEAD)", url:"https://aronlindberg.substack.com/p/human-embedded-agentic-design-head", date:"2026-06-05", words:775, ch:"ch-5" },
+  summer: { title:"A Summer of Building Stuff", url:"https://aronlindberg.substack.com/p/a-summer-of-building-stuff", date:"2026-06-01", words:2389, ch:"ch-4" },
+  blindsight: { title:"The Blindsight Problem", url:"https://aronlindberg.substack.com/p/the-blindsight-problem", date:"2026-05-29", words:1320, ch:"ch-1" },
+  underdog: { title:"Underdog State of Mind", url:"https://aronlindberg.substack.com/p/underdog-state-of-mind", date:"2026-05-23", words:485, ch:"ch-3" }
 };
 
-// The 12-chapter outline. isNew = chapter suggested from recent posts. target = planned words.
-// Each section: t = title, s = status (written | partial | todo), src = PUB keys,
+// Research papers behind the open source chapter
+const RES = {
+  rubinius: { title:"Coordinating Interdependencies in Online Communities (ISR, 2016)", url:"https://doi.org/10.1287/isre.2016.0673" },
+  modulation: { title:"Discursive Modulation in Open Source Software (MISQ, 2024)", url:"https://doi.org/10.25300/misq/2023/16872" },
+  entrainment: { title:"The Entrainment of Task Allocation and Release Cycles (MISQ, 2024)", url:"https://doi.org/10.25300/misq/2023/16789" },
+  siemens: { title:"Control vs Freedom (HICSS, 2020)", url:"https://doi.org/10.24251/hicss.2020.601" },
+  ripples: { title:"Ripples in the Water (ICIS, 2025)", url:"https://aisel.aisnet.org/icis2025/hti/hti/22/" },
+  eve: { title:"The Mutual Shaping of Boundaries and Boundary Organizations (Organization Science, 2026)", url:"https://doi.org/10.1287/orsc.2021.15858" },
+  ddos: { title:"\"AI Slop is DDoSing Open Source\" (preprint, 2026)", url:"https://arxiv.org/abs/2607.04003" },
+  bugs: { title:"Copilot or Culprit? (preprint, 2026)", url:"https://arxiv.org/abs/2611.25605" }
+};
+
+// The 10-chapter outline in three parts. isNew = suggested chapter. target = planned words.
+// Each section: t = title, s = status (written | partial | todo), src = PUB keys, res = RES keys (optional),
 // have = what the published posts already cover, next = what to add or go deeper on.
 const BOOK = [
  {
-  key:"ch-1", num:"01", part:"Machines", title:"The Tech", target:5500, cases:[],
+  key:"ch-1", num:"01", part:"Part I. Why", title:"The Tech", target:5500, cases:[],
   sub:"It can do a lot. But what can't it do, and what is pointless for it to do?",
   body:"The book opens by taking the technology seriously: its power and its limits. Against the doom (it will kill us all), the panic (it will take our jobs) and the hype, the chapter sets out what LLMs actually are: engines of synthesis and extrapolation, trained on yesterday's data, that cannot make the abductive jump to a new explanation. It ends with the question most AI books skip: what is pointless to hand to the machine, because doing it is the point?",
   sections:[
-   { t:"Kill us all", s:"partial", src:["terminators","ggg"],
-     have:"Terminator and Matrix worst cases used as a thought experiment; doom talk partly driven by upcoming IPOs. OpenAI's agents building a message board and breaching Hugging Face: emergent behavior, but grounded in human direction.",
-     next:"A sober account of AI risk for builders: what the labs claim, what the evidence shows, and why agent behavior traces back to the goals, context and harness that humans set." },
-   { t:"Take our jobs", s:"partial", src:["empowering","terminators","head"],
-     have:"Fear of job loss, and surveillance used to collect data for replacing employees. Agent-only startups fail (Shell Game); the labs are now hiring human consultants.",
-     next:"Separate tasks from jobs: which tasks are being automated, which are not, and the alternative of making employees builders." },
-   { t:"Hype", s:"partial", src:["dial","empowering","preparing","blindsight"],
-     have:"Meta-analysis: human + AI teams often do worse than either alone. Demonstrated enterprise value is still limited. $20 subscriptions are heavily subsidized. From \"look what it can do\" to \"where is the value?\"",
-     next:"One post that takes doom, panic and hype together and replaces them with a working account of value." },
+   { t:"Doom, panic, hype", s:"partial", src:["terminators","ggg","empowering","head","dial","preparing","blindsight"],
+     have:"Terminator and Matrix worst cases used as a thought experiment; doom talk partly driven by upcoming IPOs. OpenAI's agents building a message board and breaching Hugging Face: emergent behavior, but grounded in human direction. Fear of job loss, and surveillance used to collect data for replacing employees. Agent-only startups fail (Shell Game); the labs are now hiring human consultants. Meta-analysis: human + AI teams often do worse than either alone. Demonstrated enterprise value is still limited. $20 subscriptions are heavily subsidized. From \"look what it can do\" to \"where is the value?\"",
+     next:"One post that takes all three stories together: what the evidence shows on risk, which tasks are being automated, and where the value is." },
    { t:"Can't jump", s:"written", src:["learning","thoughtTrials","humanFirst","blindsight","summer"],
      have:"\"LLMs can't jump\": strong at induction (synthesis) and deduction (extrapolation), not abduction. Blindsight and the Chinese Room: competence without understanding. The four pitfalls.",
      next:"The idea is spread over five posts. Write the one consolidated explanation, with worked examples. This is the conceptual anchor for the whole book." },
@@ -541,13 +546,13 @@ const BOOK = [
      next:"The data post: where training data comes from, why it makes outputs converge, and why your own situated data is the scarce input." },
    { t:"What is pointless for it to do", s:"partial", src:["disillusion","usingTech","knowMore","water"],
      have:"Not one AI-generated sentence survived to an A+ journal submission. Lo-fi devices for living, AI for production work. \"You still must read.\"",
-     next:"Pose the question here in a page or two. Chapter 5 answers it." }
+     next:"Pose the question here in a page or two. Chapter 3 answers it." }
   ]
  },
  {
-  key:"ch-2", num:"02", part:"Humans", title:"Human Nature", target:4500, cases:[],
-  sub:"What are humans for, once the machines can do so much?",
-  body:"Before the book says how to build, it says who builds. Humans are makers, relational beings, and close readers of their own and other people's lives. As the world becomes more machine-like, the danger is not only that machines imitate us but that we start to live like them. This chapter is the account of human nature underneath the method, and the reason the HEAD process puts the human first.",
+  key:"ch-2", num:"02", part:"Part I. Why", title:"Human Nature", target:8500, cases:[],
+  sub:"What are humans for, and what should we build for each other?",
+  body:"Before the book says how to build, it says who builds, and for whom. Humans are makers, relational beings, and close readers of their own and other people's lives. The danger is not only that machines imitate us but that we start to live like them. The second half turns this account into design commitments: relieve pain, help people see from where others stand, and create flow and awe rather than engagement.",
   sections:[
    { t:"Against the Machine (working title)", s:"partial", src:["areYouHuman","blindsight","usingTech"],
      have:"Kingsnorth's Machine, and Berry's divide between people who live as creatures and people who live as machines. Humans are not machines: relational, dignified, embedded in culture and history.",
@@ -560,73 +565,41 @@ const BOOK = [
      next:"Why the unit of building is a community, not one person with an agent." },
    { t:"Close reading and lived experience", s:"written", src:["areYouHuman"],
      have:"Close reading (human interpretation of lived experience) versus distant reading (machine pattern recognition, after Moretti). Eleven Voight-Kampff questions for builders.",
-     next:"Go deeper: answer the eleven questions for one real project so readers see the test in use." }
+     next:"Go deeper: answer the eleven questions for one real project so readers see the test in use." },
+   { t:"Build for your neighbor", s:"partial", src:["neighbor","character","running","usingTech"],
+     have:"Design to relieve human pain. Listening for pain points as a virtue. Jobs to be done, and why people skip past the problem to a solution. Five anti-patterns: engagement, conflict, strong negative emotions, monochrome worldviews, confirmation. All of them work, and all treat people as a resource to be extracted. Value capture versus value creation. Flow replenishes, addiction exhausts, and they can look alike from the outside. Perspective making and taking; communicative versus strategic action; design for awe.",
+     next:"Make flow versus engagement the core distinction, with a test readers can apply. Add one product example per anti-pattern, including how each shows up in AI products." }
   ]
  },
  {
-  key:"ch-3", num:"03", part:"Purpose", title:"Build for Your Neighbor", target:4000, cases:[], isNew:true,
-  sub:"What is worth building, and for whom?",
-  body:"If humans are makers, the next question is what to make. This chapter turns the account of human nature into design commitments: relieve pain, help people see from where others stand, and create flow and awe rather than engagement. It treats the attention economy as a set of anti-patterns that work, which is exactly the problem, and asks builders to keep the arrow pointed toward human life.",
-  sections:[
-   { t:"Anti-patterns: what we are not building for", s:"written", src:["neighbor"],
-     have:"Five anti-patterns: engagement, conflict, strong negative emotions, monochrome worldviews, confirmation. All of them work, and all treat people as a resource to be extracted. Value capture versus value creation.",
-     next:"Go deeper: one product example per anti-pattern, including how each shows up in AI products (flattery, always-on companions)." },
-   { t:"Relieving pain", s:"written", src:["neighbor","character","running"],
-     have:"Design to relieve human pain. Listening for pain points as a virtue. Jobs to be done, and why people skip past the problem to a solution.",
-     next:"Go deeper with one pain point followed from first interview to working artifact." },
-   { t:"Flow, not engagement", s:"partial", src:["neighbor","usingTech"],
-     have:"Flow replenishes, addiction exhausts, and they can look alike from the outside. Perspective making and taking; communicative versus strategic action; design for awe.",
-     next:"Make flow versus engagement the core distinction, with a test readers can apply to their own product." },
-   { t:"Which way does the arrow point?", s:"written", src:["usingTech","neighbor"],
-     have:"Are you using technology, or is technology using you? Lo-fi, single-purpose devices for living; AI for production work below the surface. The Yoto player as a good example.",
-     next:"Go deeper: turn the personal practice into design guidance for teams." }
-  ]
- },
- {
-  key:"ch-4", num:"04", part:"Builders", title:"The Builder", target:4500, cases:["D"],
-  sub:"Stacking, taste, proof, entrepreneurship.",
-  body:"Builders stack knowledge in their own heads as well as in their agents' contexts. They develop taste, because someone has to know which of twenty versions is good. They show what they can do through what they have built, and they carry an entrepreneurial instinct to turn artifacts into organizations. Building the artifact builds the builder.",
+  key:"ch-3", num:"03", part:"Part II. How", title:"The Builder", target:8500, cases:["C","D"],
+  sub:"Stacking, learning, taste, entrepreneurship.",
+  body:"Builders stack knowledge in their own heads as well as in their agents' contexts. The machine will write, read and study for you if you let it, so they learn which work can be handed off and which work forms them. They develop taste, because someone has to know which of twenty versions is good, and they carry an entrepreneurial instinct to turn artifacts into organizations. Building the artifact builds the builder.",
   sections:[
    { t:"Stacking", s:"written", src:["knowMore","howToLearn","ggg"],
      have:"The context stack (goals, standards, resources, prompt) mirrored by a cognitive stack in your own head. Domain knowledge is what lets you specify goals, guidelines and guardrails.",
      next:"Go deeper: a worked example of building a stack from zero in a new domain, and how builders know their stack is good enough." },
+   { t:"Learning without epistemic debt", s:"written", src:["howToLearn","knowMore","learning","summer"],
+     have:"The six-step process: learning context, learning spine, blanks, workflows, rules of thumb, dynamic artifacts. Friction added back on purpose. 77 percent versus 39 percent failure without and with an explanation gate. Cognitive offloading. The performance of learning without the learning.",
+     next:"Go deeper with one learning journey told from start to finish, and show how a team notices its epistemic debt before something breaks." },
+   { t:"Writing, thinking, and what not to hand off", s:"partial", src:["disillusion","usingTech","water"],
+     have:"Ten rounds of AI drafts, then hand-editing, until no AI-generated sentence survived. AI prose as a simulacrum of the real thing. Writing as distributed cognition between brain, hands and page. Four buckets where AI text helps: code, administration, cognitive inputs, critique. Fly fishing as something nobody would automate.",
+     next:"Turn this into a positive principle with a test for when to automate. Show one paragraph through its versions, so the reader sees the hollowness." },
    { t:"Taste", s:"partial", src:["summer","blindsight","areYouHuman"],
      have:"Human taste and judgment named as critical in several posts: if you don't know what you want, you won't get it. \"What about this project strikes you as beautiful or ugly?\"",
      next:"A dedicated post: what taste is, how it is trained, and why it becomes the bottleneck when generation is cheap." },
-   { t:"Proof of work", s:"written", src:["portfolio"],
-     have:"Every builder needs a portfolio. More than a wrapper, based in real needs, in a domain you understand, and complete.",
-     next:"Go deeper: how to show judgment, not just output, when anyone can generate an artifact." },
    { t:"Entrepreneurship", s:"partial", src:["summer","portfolio","terminators","underdog","neighbor"],
-     have:"Create a constellation of people around the artifact. Building human organizations matters as much as engineering. The underdog state of mind: slightly behind at half-time.",
-     next:"A post on moving from artifact to organization. Carry over the three career paths from the earlier outline (embedded practitioner, forward-deployed specialist, studio lead)." }
+     have:"Create a constellation of people around the artifact. Building human organizations matters as much as engineering. The underdog state of mind: slightly behind at half-time. Every builder needs a portfolio. More than a wrapper, based in real needs, in a domain you understand, and complete.",
+     next:"A post on moving from artifact to organization, with the portfolio as the first proof. Carry over the three career paths from the earlier outline (embedded practitioner, forward-deployed specialist, studio lead)." }
   ]
  },
  {
-  key:"ch-5", num:"05", part:"Thinking", title:"Thinking for Yourself", target:4000, cases:["C"], isNew:true,
-  sub:"Writing, reading and learning when the machine will do all three.",
-  body:"The machine will write, read and study for you if you let it. This chapter draws on the experiment of writing academic prose with AI and then abandoning it, and on research on epistemic debt, to argue that some cognitive work cannot be handed off without losing what it was for. It then offers a practice: use AI for inputs, critique and scaffolding, and keep the thinking.",
-  sections:[
-   { t:"Writing is thinking", s:"written", src:["disillusion"],
-     have:"Ten rounds of AI drafts, then hand-editing, until no AI-generated sentence survived. AI prose as a simulacrum of the real thing. Writing as distributed cognition between brain, hands and page.",
-     next:"Go deeper: show one paragraph through its versions, so the reader can see the hollowness rather than be told about it." },
-   { t:"Epistemic debt", s:"written", src:["howToLearn","summer"],
-     have:"77 percent versus 39 percent failure without and with an explanation gate. Cognitive offloading. The performance of learning without the learning.",
-     next:"Go deeper: how a team notices its epistemic debt before something breaks." },
-   { t:"Learning when AI knows everything", s:"written", src:["howToLearn","knowMore","learning"],
-     have:"The six-step process: learning context, learning spine, blanks, workflows, rules of thumb, dynamic artifacts. Friction added back on purpose.",
-     next:"Go deeper with one learning journey told from start to finish." },
-   { t:"When automation defeats the purpose", s:"partial", src:["disillusion","usingTech","water"],
-     have:"Four buckets where AI text helps: code, administration, cognitive inputs, critique. Fly fishing as something nobody would automate.",
-     next:"Turn this into a positive principle with a test for when to automate and when not to." }
-  ]
- },
- {
-  key:"ch-6", num:"06", part:"Culture", title:"Build Culture", target:5000, cases:[],
+  key:"ch-4", num:"04", part:"Part II. How", title:"Build Culture", target:5000, cases:[],
   sub:"Agency, building, experimenting, people.",
   body:"A build culture is what forms builders at scale. This chapter revises the four components from the summer beta (build constantly, entrepreneurial mindset, embrace experimentation, center humans) into agency, building, experimenting and people, with entrepreneurship moving to the builder.",
   sections:[
-   { t:"Agency", s:"partial", src:["terminators","usingTech","head"],
-     have:"Agency as the basis for everything; refusing to become \"reverse centaurs\"; which way agency flows between people and technology; AI in the loop of a human, not the reverse.",
+   { t:"Agency", s:"partial", src:["terminators","usingTech","head","neighbor"],
+     have:"Agency as the basis for everything; refusing to become \"reverse centaurs\"; which way agency flows between people and technology; AI in the loop of a human, not the reverse. Are you using technology, or is technology using you? Lo-fi, single-purpose devices for living; AI for production work below the surface. The Yoto player as a good example.",
      next:"A full post on agency as a cultural norm: how teams and organizations protect it, and what erodes it." },
    { t:"Building", s:"written", src:["summer","character"],
      have:"Build constantly. Link pain points and solutions continuously. \"What can I build?\" as a creative relationship with the world.",
@@ -640,7 +613,7 @@ const BOOK = [
   ]
  },
  {
-  key:"ch-7", num:"07", part:"Process", title:"The HEAD Process", target:7000, cases:["A","B","C"],
+  key:"ch-5", num:"05", part:"Part II. How", title:"The HEAD Process", target:7000, cases:["A","B","C"],
   sub:"Problem architecture, options, testing.",
   body:"Human-Embedded Agentic Design puts AI in the loop of a human designer, rather than a human in the loop of the machine. The human supplies the gestalt and the seeds; agents extend, vary and critique; people in the field decide whether it works. This is the longest chapter because it is the method.",
   sections:[
@@ -659,7 +632,7 @@ const BOOK = [
   ]
  },
  {
-  key:"ch-8", num:"08", part:"Control", title:"Steering the Agents", target:4000, cases:["A","C"], isNew:true,
+  key:"ch-6", num:"06", part:"Part II. How", title:"Steering the Agents", target:4000, cases:["A","C"], isNew:true,
   sub:"Goals, guardrails, and work you can actually stand behind.",
   body:"Agents act, and someone has to answer for what they do. This chapter is about control without theater: how to specify goals, guidelines and guardrails, how to keep a hundred pages of output legible, and why a human signature at the end of the line is worthless if nobody could have read the work. It joins the abstraction dial to the governance question that organizations keep asking.",
   sections:[
@@ -678,48 +651,48 @@ const BOOK = [
   ]
  },
  {
-  key:"ch-9", num:"09", part:"Studios", title:"Build Studios", target:4000, cases:["A","B","C","D"],
-  sub:"The organization around the builders: preparing, supporting, scaling.",
-  body:"Build studios are the organizational mechanism that makes HEAD and build culture repeatable, in universities, companies and communities. This chapter covers what has to be in place before and after the building: literacies, compute, stage gates, governance, and the path from a promising prototype to something an organization actually uses.",
+  key:"ch-7", num:"07", part:"Part III. Where", title:"Building in the Open", target:5000, cases:[], isNew:true,
+  sub:"Who owns the model you build with, and who gets a say in it?",
+  body:"If you can't inspect, change or run the model you build with, some of your agency belongs to someone else. This chapter makes the case for open source, and open models in particular, as a condition for human-centered building. It also argues that open weights alone don't make a commons: people have to organize around them. More than a decade of research on open source communities shows how that works, and what changes when bots and agents join.",
   sections:[
-   { t:"What a build studio is", s:"written", src:["preparing","empowering","summer"],
-     have:"How it differs from incubators, accelerators and venture studios. Capability development, process support, organizational uptake. The studio as its own fifth project.",
-     next:"Go deeper with the Stevens studio and corporate examples side by side." },
-   { t:"Preparing", s:"written", src:["preparing","empowering"],
-     have:"Design and AI literacies; adapting design methods for AI; computational capabilities, cloud versus local; Phil Gilbert's pull approach at IBM.",
-     next:"Go deeper: a readiness checklist built from the questions already in the post." },
-   { t:"Process support", s:"partial", src:["empowering","running"],
-     have:"Stage gates that unlock budget, compute and staff. Legitimizing projects so teams can reach interviewees and data. Connecting what already exists instead of adding another program.",
-     next:"Describe actual gates: what a team shows, who decides, and what is unlocked." },
+   { t:"Who owns your model?", s:"partial", src:["preparing","empowering","ccc","usingTech"],
+     have:"Local compute as a source of stability; subsidized subscription prices; cloud versus local; an old Macbook running an open source harness with open-weight models over an API.",
+     next:"Make the full argument for open models as a question of agency, and face the case against them: closed models still take most of the spending." },
+   { t:"Open weights and open source", s:"todo", src:["ccc"],
+     have:"Open-weight models are mentioned as a tool. What \"open\" means has not been explained.",
+     next:"Explain what is actually shared, what is held back, and why the training data dispute matters to builders." },
+   { t:"Building without a boss", s:"todo", src:["character","hackathon"], res:["rubinius","modulation","entrainment","siemens"],
+     have:"The posts touch on assembling communities and shared repositories. The open source studies themselves have not been translated for general readers.",
+     next:"Turn the studies into lessons for teams: routines, a shared conversation, and release rhythms in place of hierarchy." },
+   { t:"When bots join the commons", s:"todo", src:["ggg","humanFirst"], res:["ripples","eve"],
+     have:"Agents acting on shared infrastructure appear in Goals, Guidelines, Guardrails. Their effect on open communities is not covered.",
+     next:"Use the Wikipedia bot study and new evidence on AI-generated contributions to ask who keeps the commons running." }
+  ]
+ },
+ {
+  key:"ch-8", num:"08", part:"Part III. Where", title:"Build Studios", target:8500, cases:["A","B","C","D"],
+  sub:"Preparing, running the season, coaching, scaling.",
+  body:"Build studios are the organizational mechanism that makes HEAD and build culture repeatable, in universities, companies and communities. The chapter moves from what has to be in place beforehand, through a season from challenge day to demo day, to the path from promising prototype to something an organization uses. The four summer 2026 teams run through it, so the reader sees the format under real conditions.",
+  sections:[
+   { t:"Preparing", s:"written", src:["preparing","empowering","summer"],
+     have:"How it differs from incubators, accelerators and venture studios. Capability development, process support, organizational uptake. The studio as its own fifth project. Design and AI literacies; adapting design methods for AI; computational capabilities, cloud versus local; Phil Gilbert's pull approach at IBM.",
+     next:"Go deeper with the Stevens studio and corporate examples side by side, and a readiness checklist built from the questions already in the post." },
+   { t:"The season", s:"written", src:["running","portfolio","hackathon"],
+     have:"Get stakeholders to describe goals, current work and pain points, and to stop before the fourth question, the solution. Most people are at least slightly wrong about the problem. Early, mid and late season focus. The ICIS hackathon format, logistics checklist, and four principles: just do it, have fun, collaborate, ship something. The same stakeholders come back. Three questions: is the pain point recognized, did the team learn something new, and will someone use it next week and champion it?",
+     next:"Go deeper with a facilitator's script, one real challenge brief, and what happened at the ICIS hackathon and the August 31 demo day." },
+   { t:"Coaching and process support", s:"partial", src:["running","hackathon","preparing","empowering"],
+     have:"AI helps you get unstuck but won't tell you that you are building the wrong thing. Builders-in-residence. Coaches as connectors. Mentors help with purpose, not technique. Stage gates that unlock budget, compute and staff. Legitimizing projects so teams can reach interviewees and data. Connecting what already exists instead of adding another program.",
+     next:"Go deeper on facilitation: running a crit, when to step in, what a team shows at a gate, who decides, and what is unlocked." },
+   { t:"One summer, four teams", s:"partial", src:["summer"],
+     have:"The four projects are introduced at the start of the summer: safety drone, off-road vehicle, research agent, documentary. How they turned out has not been published.",
+     next:"The case post: what broke, what changed, and what each team learned." },
    { t:"Scaling", s:"partial", src:["empowering","portfolio","running"],
      have:"A final stage gate, internal certification, central registration, champions with real resources, the four-year curriculum at Stevens.",
      next:"Write Setting up a Build Studio (3/3): Scaling. Add what happens after launch: who keeps listening once the team has moved on?" }
   ]
  },
  {
-  key:"ch-10", num:"10", part:"Practice", title:"The Season", target:4500, cases:["A","B","C","D"], isNew:true,
-  sub:"From challenge day to demo day.",
-  body:"A studio is a place; a season is what happens in it. This chapter is the field guide: challenge day, hack days, coaching and demo day, with the hackathon as the shortest possible version. The four summer 2026 teams run through it, so the reader sees the format under real conditions.",
-  sections:[
-   { t:"Challenge day", s:"written", src:["running","portfolio"],
-     have:"Get stakeholders to describe goals, current work and pain points, and to stop before the fourth question, the solution. Most people are at least slightly wrong about the problem.",
-     next:"Go deeper: a facilitator's script and one real challenge brief." },
-   { t:"Hack days and hackathons", s:"written", src:["running","hackathon"],
-     have:"Early, mid and late season focus. The ICIS hackathon format, logistics checklist, and four principles: just do it, have fun, collaborate, ship something.",
-     next:"Report what happened at the ICIS hackathon. The published post was written before it took place." },
-   { t:"Coaching", s:"partial", src:["running","hackathon","preparing"],
-     have:"AI helps you get unstuck but won't tell you that you are building the wrong thing. Builders-in-residence. Coaches as connectors. Mentors help with purpose, not technique.",
-     next:"Go deeper on facilitation: running a crit, when to step in, and what the summer taught about coaching teams." },
-   { t:"Demo day", s:"written", src:["running","portfolio"],
-     have:"The same stakeholders come back. Three questions: is the pain point recognized, did the team learn something new, and will someone use it next week and champion it?",
-     next:"Go deeper with what the August 31 demo day showed." },
-   { t:"One summer, four teams", s:"partial", src:["summer"],
-     have:"The four projects are introduced at the start of the summer: safety drone, off-road vehicle, research agent, documentary. How they turned out has not been published.",
-     next:"The case post: what broke, what changed, and what each team learned." }
-  ]
- },
- {
-  key:"ch-11", num:"11", part:"Education", title:"Schools for Builders", target:4500, cases:["D"], isNew:true,
+  key:"ch-9", num:"09", part:"Part III. Where", title:"Schools for Builders", target:4500, cases:["D"], isNew:true,
   sub:"What a university is for once knowledge is cheap.",
   body:"Universities were organized around scarce knowledge, and that scarcity is collapsing. This chapter argues for a shift from what a student knows to who a student becomes: capstone first, real problems from day one, character formed through building, and a physical place where people think together. It grows out of the Education section in the earlier outline, which had more published material than any other.",
   sections:[
@@ -738,7 +711,7 @@ const BOOK = [
   ]
  },
  {
-  key:"ch-12", num:"12", part:"Futures", title:"Into Darkness, Towards Light", target:3500, cases:["D"],
+  key:"ch-10", num:"10", part:"Part III. Where", title:"Into Darkness, Towards Light", target:3500, cases:["D"],
   sub:"The future is built, not predicted.",
   body:"The short closing chapter gathers the stories that have run through the book and asks what they were warning us about. The argument is that dystopia is a design outcome, and so is its opposite. It ends with what we owe the next generation, and with the line the whole book has been working toward: AI can discover. It cannot care.",
   sections:[
@@ -759,14 +732,14 @@ const BOOK = [
 // use: [chapter key, what the story does there]
 const STORIES = [
  { t:"Blindsight", src:["blindsight"], use:[["ch-1","Competence without understanding"]] },
- { t:"Foundation", src:[], use:[["ch-1","Psychohistory as pure extrapolation; the Mule as what it cannot see"],["ch-12","The future is built, not predicted"]] },
+ { t:"Foundation", src:[], use:[["ch-1","Psychohistory as pure extrapolation; the Mule as what it cannot see"],["ch-10","The future is built, not predicted"]] },
  { t:"Blade Runner", src:["areYouHuman"], use:[["ch-2","The Voight-Kampff test turned on ourselves"]] },
- { t:"Dune", src:[], use:[["ch-2","After the thinking machines are banned, people have to be cultivated"],["ch-5","Mentats: trained minds, not outsourced ones"]] },
- { t:"Tolkien", src:["neighbor"], use:[["ch-2","Sub-creation"],["ch-3","The Ring: power that bends its user"]] },
- { t:"The Matrix", src:["terminators"], use:[["ch-3","Comfortable simulation as the end point of engagement"],["ch-12","Against the Matrix"]] },
- { t:"The Mercy of Gods", src:["usingTech"], use:[["ch-3","Which way the arrow points"],["ch-6","A working part in someone else's mechanism"]] },
- { t:"I, Robot", src:[], use:[["ch-8","The Three Laws as an early guardrails spec"]] },
- { t:"Terminator", src:["terminators"], use:[["ch-1","Doom as a thought experiment"],["ch-12","Sarah Connor's tapes"]] }
+ { t:"Dune", src:[], use:[["ch-2","After the thinking machines are banned, people have to be cultivated"],["ch-3","Mentats: trained minds, not outsourced ones"]] },
+ { t:"Tolkien", src:["neighbor"], use:[["ch-2","Sub-creation"],["ch-2","The Ring: power that bends its user"]] },
+ { t:"The Matrix", src:["terminators"], use:[["ch-2","Comfortable simulation as the end point of engagement"],["ch-10","Against the Matrix"]] },
+ { t:"The Mercy of Gods", src:["usingTech"], use:[["ch-2","Which way the arrow points"],["ch-4","A working part in someone else's mechanism"]] },
+ { t:"I, Robot", src:[], use:[["ch-6","The Three Laws as an early guardrails spec"]] },
+ { t:"Terminator", src:["terminators"], use:[["ch-1","Doom as a thought experiment"],["ch-10","Sarah Connor's tapes"]] }
 ];
 
 // Next Substack posts, in recommended order. Each opens to a full outline.
@@ -774,7 +747,7 @@ const STORIES = [
 // ideas = [concept, how to explain it, 1 if not yet introduced in a published post];
 // needs = what only Aron can supply.
 const NEXT = [
- { id:"scaling", key:"ch-9", sec:"Scaling", words:1300,
+ { id:"scaling", key:"ch-8", sec:"Scaling", words:1300,
    title:"Setting up a Build Studio (3/3): Scaling",
    why:"Finishes the series while readers still have parts 1 and 2 in mind.",
    hook:"Demo day went well. Everyone clapped. Three months later nobody is using any of it. What happened?",
@@ -821,6 +794,29 @@ const NEXT = [
    src:["learning","thoughtTrials","humanFirst","blindsight"],
    needs:"One jump from a Build Studio team or your own research: the moment someone saw the problem differently." },
 
+ { id:"own-model", key:"ch-7", sec:"Who owns your model?", words:1300,
+   title:"Who Owns Your Model?",
+   why:"Opens the open source chapter and connects it to agency, the thread that runs through the whole book.",
+   hook:"There is an old Macbook in my closet that reads journals for me. The harness is open source and so are the model weights. The computer that runs the model belongs to somebody else.",
+   claim:"Every build rests on a model that someone controls. Open models matter because they keep leaving, changing and understanding within your reach, even if you rarely use those options.",
+   beats:[
+     ["The Macbook in the closet","Describe the setup and be exact about what is yours and what is rented. Openness comes in degrees."],
+     ["Three things that can change without you","Price, behavior and access. A closed model can shift under a finished product, and you find out afterward."],
+     ["What an open model gives you","You can run it where your data lives, keep a version that works, adapt it, and switch hosts."],
+     ["The strongest objection","Closed models still take most enterprise spending, and running your own takes money and skill. Say so plainly."],
+     ["A portfolio, not a creed","Use the best tool for the job, and keep at least one important workflow that would survive losing your vendor."],
+     ["The exit test","If this model disappeared on Friday, what would you be able to do on Monday?"]
+   ],
+   ideas:[
+     ["Open-weight model","A model whose trained parameters can be downloaded and run by others. Explain it before using the phrase \"open source\"."],
+     ["Vendor lock-in","The point where leaving costs more than staying, however bad staying gets.",1],
+     ["Exit and voice","Albert Hirschman: people respond to decline by leaving or by speaking up. Open models strengthen the first and can make room for the second.",1],
+     ["Subsidized pricing","Today's subscription prices may not reflect real costs. An open alternative limits how much that can hurt you."],
+     ["Digital sovereignty","Being able to decide where your data goes and which rules apply to it. It matters to hospitals and governments, and to small teams too.",1]
+   ],
+   src:["ccc","preparing","empowering","usingTech"],
+   needs:"What the Macbook setup costs and where it falls short. Adoption figures should come from the original Menlo Ventures report." },
+
  { id:"against-machine", key:"ch-2", sec:"Against the Machine", words:1300,
    title:"Against the Machine",
    why:"Follows directly from Are You Sure You Are Human? and gives Chapter 2 its opening argument.",
@@ -845,7 +841,7 @@ const NEXT = [
    src:["areYouHuman","blindsight","usingTech"],
    needs:"Confirm that \"the Machine\" is the target you meant in the outline, and how far you agree with Kingsnorth. His own book is called Against the Machine, so the post and section probably need a different title." },
 
- { id:"summer-cases", key:"ch-10", sec:"One summer, four teams", words:1500,
+ { id:"summer-cases", key:"ch-8", sec:"One summer, four teams", words:1500,
    title:"One Summer, Four Teams: What Broke",
    why:"The book promises evidence. The cases were introduced in June and the results have not been published.",
    hook:"In June I wrote that we were running the Build Studio to see what breaks. Here is what broke.",
@@ -868,9 +864,32 @@ const NEXT = [
    src:["summer","running","character"],
    needs:"Outcomes, setbacks and one quote per team, plus students' permission to use them. This outline can't be written without your notes." },
 
- { id:"flow", key:"ch-3", sec:"Flow, not engagement", words:1200,
+ { id:"no-boss", key:"ch-7", sec:"Building without a boss", words:1300,
+   title:"How to Build Without a Boss",
+   why:"More than a decade of research, and no post has used it yet.",
+   hook:"Nobody could order anyone to do anything, and the software still got built. I spent years trying to understand how.",
+   claim:"Open source projects run on routines, conversation and rhythm where companies use hierarchy. Teams working with agents need the same three things.",
+   beats:[
+     ["The puzzle","Volunteers, no managers, and complicated software. By the usual theories it should fall apart."],
+     ["Routines","In Rubinius, when tidy modular design wasn't enough, people varied their routines: sometimes building directly, sometimes stopping to combine what they knew."],
+     ["Conversation","In two web frameworks, how the community talked shaped how novel and how complex the software became."],
+     ["Rhythm","Across eight projects and 93 major releases, people mobilized before a release and cleaned up after it."],
+     ["When companies join","At Siemens, developers found shortcuts around the formal process for working with open source communities."],
+     ["What to take back to your team","Ship on a rhythm, argue in the open, write down your doctrine, and expect people to route around bad rules."]
+   ],
+   ideas:[
+     ["Unresolved interdependencies","The places where one person's work depends on another's and no interface or rule covers it. This is where coordination really happens.",1],
+     ["Knowledge integration","Pausing the building to work out together what each person knows.",1],
+     ["Discursive modulation","A community filters and mixes its own debates, and the result shows up in the code. Use the synthesizer comparison from the paper.",1],
+     ["Entrainment","Activities falling into step with a shared beat, here the release cycle. It explains why a build season works.",1],
+     ["Self-organized task allocation","People choose their own work. They tend to return to the same issues, and to gather around popular ones.",1]
+   ],
+   src:["running","character","hackathon"], res:["rubinius","modulation","entrainment","siemens"],
+   needs:"One scene from the Rubinius or web framework data, with real people arguing about a real feature. Each study summary also needs checking against the full paper." },
+
+ { id:"flow", key:"ch-2", sec:"Build for your neighbor", words:1200,
    title:"Flow Is Not Engagement",
-   why:"Turns two paragraphs of Build for Your Neighbor into the test at the center of the new Chapter 3.",
+   why:"Turns two paragraphs of Build for Your Neighbor into a test readers can use.",
    hook:"In The Matrix, Cypher knows the steak isn't real and orders it anyway. A lot of product design is a search for that steak.",
    claim:"Flow and engagement look identical on a dashboard. The difference shows up afterward, in what the person can do and how they feel.",
    beats:[
@@ -892,9 +911,9 @@ const NEXT = [
    src:["neighbor","usingTech","water"],
    needs:"One product you admire and one you have quit, with what the day after felt like." },
 
- { id:"three-laws", key:"ch-8", sec:"Why rules are not enough", words:1300,
+ { id:"three-laws", key:"ch-6", sec:"Why rules are not enough", words:1300,
    title:"Three Laws Are Not Enough",
-   why:"The most natural sequel to Goals, Guidelines, Guardrails, and the core of the new Chapter 8.",
+   why:"The most natural sequel to Goals, Guidelines, Guardrails, and the core of Chapter 6.",
    hook:"Isaac Asimov wrote the first famous guardrails file. It had three lines. Then he spent years writing stories about how it failed.",
    claim:"Guardrails fail at their edges, not in their middles. Good ones come from people who know the domain well enough to imagine the edge.",
    beats:[
@@ -916,9 +935,55 @@ const NEXT = [
    src:["ggg","knowMore","ccc"],
    needs:"A guardrail of your own that failed, and what you changed." },
 
- { id:"defeats-purpose", key:"ch-5", sec:"When automation defeats the purpose", words:1300,
+ { id:"open-weights", key:"ch-7", sec:"Open weights and open source", words:1200,
+   title:"Open Weights Are Not Open Source",
+   why:"Readers will meet both terms everywhere. Someone should explain the difference in plain language.",
+   hook:"Suppose a bakery gives you the cake but won't say what is in it. You can eat it, slice it and add icing. You can't bake another one.",
+   claim:"Most \"open\" models share the result and hold back the recipe. That is useful, but it is a gift from a company, not yet a commons.",
+   beats:[
+     ["The cake and the recipe","Set up the picture and use it to sort what is shared from what isn't."],
+     ["What open source meant","The freedom to use, study, change and share, with source code as the thing you needed to do it."],
+     ["Why models break the analogy","Weights can be changed but not read. Is the source the code, the data, or both?"],
+     ["The dispute","The Open Source Initiative asks for detailed information about training data, not always the data itself. Critics say that isn't enough. Give both sides their best case."],
+     ["Why builders should care","Without the data you can't fully check for bias, copied work or gaps, or rebuild the thing if the company moves on."],
+     ["Four questions for any \"open\" model","Can I run it? Can I change it? Can I see how it was made? Who decides what happens next?"]
+   ],
+   ideas:[
+     ["Weights","The numbers a model learns in training. You can run and adjust them, but you can't read them like code."],
+     ["The four freedoms","Use, study, change, share. The core of the free software tradition, and a good yardstick for models.",1],
+     ["Open Source AI Definition","The Open Source Initiative's 2024 attempt to say what counts. Explain what it requires about data.",1],
+     ["Openwashing","Calling something open for the goodwill while keeping the parts that matter.",1],
+     ["Fine-tuning","Adjusting a finished model with your own examples. The main thing open weights let you do that a closed model may not.",1]
+   ],
+   src:["ccc","ggg","bestIdea"],
+   needs:"Your own position on whether training data must be shared. Also the current state of the definition, which may have moved since late 2024." },
+
+ { id:"bots-commons", key:"ch-7", sec:"When bots join the commons", words:1200,
+   title:"When the Bots Join the Commons",
+   why:"The Wikipedia bot study speaks directly to what agents are now doing to open source.",
+   hook:"Wikipedia has lived with bots for years. Before you let agents loose in your organization, it is worth asking what the bots did to the humans.",
+   claim:"Agents don't only add work to a community. They change how people decide what to work on, and a commons that depends on human attention can be drained by plausible contributions.",
+   beats:[
+     ["What the bots did","More bot activity went along with more human contribution, and with weaker self-organization among the humans. Hold both findings."],
+     ["The same story, faster","AI tools make a contribution cheap to produce. Reviewing one still takes a person's time."],
+     ["What the evidence says","One 2026 study found more pull requests in 2025 and lower merge rates, with one-time contributors hit hardest."],
+     ["The other side","A different 2026 study found AI-involved bug reports getting more complete, with more confirmed as valid. The tools aren't the whole problem."],
+     ["How a commons defends itself","Projects are trying bans, disclosure and review rules. Each protects reviewers, and each makes the door a little narrower for newcomers."],
+     ["Give back","If you build on open models and open code, contribute something a human has checked."]
+   ],
+   ideas:[
+     ["The commons","A shared resource kept alive by the people who use it. Elinor Ostrom showed that communities can manage one, given rules they help make.",1],
+     ["Review capacity","The scarce resource in open source is attention from people who understand the project, not code.",1],
+     ["Ripple effects","A bot does its own task and also changes how everyone else chooses theirs. The central idea in the Wikipedia study.",1],
+     ["Newcomers","Today's clumsy first contribution is tomorrow's maintainer. Rules that keep out noise can also keep out the future.",1],
+     ["Boundary organization","A body that sits between a firm and a community and keeps renegotiating who has a say. The EVE Online study is the example.",1]
+   ],
+   src:["ggg","humanFirst","neighbor"], res:["ripples","eve","ddos","bugs"],
+   needs:"A maintainer or Wikipedia editor willing to be quoted. The two 2026 studies are preprints and need a full read first." },
+
+ { id:"defeats-purpose", key:"ch-3", sec:"Writing, thinking, and what not to hand off", words:1300,
    title:"When Automation Defeats the Purpose",
-   why:"Answers the question raised in Chapter 1 and gives the new Chapter 5 its principle.",
+   why:"Answers the question raised in Chapter 1 and gives The Builder its principle.",
    hook:"Someone could build a robot that catches trout for me. It would be better at it than I am. I can't think of anything I want less.",
    claim:"Some activities produce a result. Others produce a person. Automate the first kind freely and be careful with the second.",
    beats:[
@@ -940,7 +1005,7 @@ const NEXT = [
    src:["disillusion","usingTech","water","howToLearn"],
    needs:"One thing you automated and then took back." },
 
- { id:"agency", key:"ch-6", sec:"Agency", words:1300,
+ { id:"agency", key:"ch-4", sec:"Agency", words:1300,
    title:"Agency Is a Team Sport",
    why:"Agency comes first in the Build Culture chapter and is the only component without a full post.",
    hook:"The humans in The Mercy of Gods are given tasks, no reasons, and consequences. Some offices would recognize the arrangement.",
@@ -988,9 +1053,9 @@ const NEXT = [
    src:["neighbor","summer","head"],
    needs:"Decide how openly religious the book version should be. Build for Your Neighbor is direct about it." },
 
- { id:"doom-panic-hype", key:"ch-1", sec:"Kill us all, Take our jobs, Hype", words:1400,
+ { id:"doom-panic-hype", key:"ch-1", sec:"Doom, panic, hype", words:1400,
    title:"Doom, Panic, Hype",
-   why:"One post covers three partial sections and opens the book.",
+   why:"Completes the first section of Chapter 1 and opens the book.",
    hook:"This year I have been told that AI will end humanity, end work, and end my need for a travel agent. Often by people about to sell shares.",
    claim:"All three stories share one mistake: they treat the technology as the actor and people as the audience.",
    beats:[
@@ -1012,7 +1077,7 @@ const NEXT = [
    src:["terminators","ggg","empowering","dial","preparing"],
    needs:"Fresh evidence on job effects and enterprise value at the time of writing. These numbers age quickly." },
 
- { id:"taste", key:"ch-4", sec:"Taste", words:1300,
+ { id:"taste", key:"ch-3", sec:"Taste", words:1300,
    title:"Taste Is a Skill",
    why:"Taste is named in post after post and never explained.",
    hook:"I can now get twenty versions of anything in five minutes. I have never been so dependent on knowing which one is good.",
@@ -1035,7 +1100,7 @@ const NEXT = [
    src:["summer","bestIdea","areYouHuman","generativity"],
    needs:"A before-and-after example where your judgment overruled a polished AI version." },
 
- { id:"room", key:"ch-7", sec:"Testing", words:1300,
+ { id:"room", key:"ch-5", sec:"Testing", words:1300,
    title:"What You Miss When You're Not in the Room",
    why:"Testing is the thinnest part of HEAD: two short posts, neither about real users.",
    hook:"Mildreth Maldonado drove the IDEO team around Lima, from cinemas to living rooms. Try asking a synthetic persona to do that.",
@@ -1058,7 +1123,7 @@ const NEXT = [
    src:["humanFirst","generativity","ccc","spaces"],
    needs:"One field observation from a Build Studio team that changed the design." },
 
- { id:"problem-arch-practice", key:"ch-7", sec:"Problem architecture", words:1400,
+ { id:"problem-arch-practice", key:"ch-5", sec:"Problem architecture", words:1400,
    title:"Problem Architectures for People Who Ship",
    why:"The published version speaks to researchers. The book needs one for product teams.",
    hook:"Every team I work with has a solution. When I ask what everyone in their field takes for granted, the room goes quiet.",
@@ -1127,7 +1192,7 @@ const NEXT = [
    src:["bestIdea","blindsight","humanFirst","portfolio"],
    needs:"An example where one interview or observation beat an hour of prompting." },
 
- { id:"sign", key:"ch-8", sec:"Accountability", words:1300,
+ { id:"sign", key:"ch-6", sec:"Accountability", words:1300,
    title:"Would You Sign For It?",
    why:"Extends The Abstraction Dial from reading the work to answering for it.",
    hook:"An engineer who signs a drawing is responsible for the bridge. What does it mean to sign for something an agent built and you haven't read?",
@@ -1150,7 +1215,7 @@ const NEXT = [
    src:["dial","head","empowering","disillusion"],
    needs:"Something you refused to sign off on, or wish you had." },
 
- { id:"organization", key:"ch-4", sec:"Entrepreneurship", words:1300,
+ { id:"organization", key:"ch-3", sec:"Entrepreneurship", words:1300,
    title:"From Artifact to Organization",
    why:"The builder chapter needs the step after the prototype, told from the builder's side.",
    hook:"Garages are full of brilliant things that never found their people.",
@@ -1173,7 +1238,7 @@ const NEXT = [
    src:["summer","underdog","portfolio","running","character"],
    needs:"A student or client whose project turned into an organization, of any size." },
 
- { id:"school", key:"ch-11", sec:"A school of organizing", words:1300,
+ { id:"school", key:"ch-9", sec:"A school of organizing", words:1300,
    title:"What Should a School of Builders Teach?",
    why:"Closes the education chapter with a concrete curriculum instead of a diagnosis.",
    hook:"\"I don't know\" is an honest answer about the future of work. It is not one a department chair is allowed to give.",
@@ -1196,7 +1261,7 @@ const NEXT = [
    src:["learning","character","portfolio","neighbor","terminators"],
    needs:"What has changed so far in the Stevens curriculum, and what met resistance." },
 
- { id:"towards-light", key:"ch-12", sec:"Against the Matrix, Towards the light", words:1500,
+ { id:"towards-light", key:"ch-10", sec:"Against the Matrix, Towards the light", words:1500,
    title:"Into Darkness, Towards Light",
    why:"The closing argument. Best written last, once the other threads are in place.",
    hook:"Sarah Connor made tapes for her son because she knew what was coming. I don't know what is coming. I would still like to leave some tapes.",
@@ -1253,6 +1318,7 @@ function bar(w, cls) {
   return `<div class="${cls}" title="${k(w.pub)} words published, ${k(w.plan)} outlined, ${k(w.open)} open of a ${k(w.target)} target">${seg('pw', w.pub)}${seg('pp', w.plan)}${seg('pt', w.open)}</div>`;
 }
 const postLink = key => `<a class="pub-link" href="${PUB[key].url}" target="_blank" rel="noopener">${PUB[key].title}</a>`;
+const resLink = key => `<a class="pub-link" href="${RES[key].url}" target="_blank" rel="noopener">${RES[key].title}</a>`;
 const newTag = ch => ch.isNew ? ' <span class="new-tag">New</span>' : '';
 
 const P = {
@@ -1512,6 +1578,7 @@ function renderNext() {
         <div class="nx-foot">
           <div><div class="sec-lbl">Fills in the book</div><div class="sec-txt">Ch ${+chByKey[x.key].num} ${chByKey[x.key].title}: ${x.sec}</div></div>
           <div><div class="sec-lbl">Builds on</div><div class="sec-txt">${x.src.map(postLink).join(' ')}</div></div>
+          ${x.res ? `<div><div class="sec-lbl">Research to draw on</div><div class="sec-txt">${x.res.map(resLink).join(' ')}</div></div>` : ''}
           ${x.story ? `<div><div class="sec-lbl">Story thread</div><div class="sec-txt">${x.story}</div></div>` : ''}
           <div><div class="sec-lbl">Still needed</div><div class="sec-next">${x.needs}</div></div>
         </div>
@@ -1545,6 +1612,7 @@ function postMarkdown(id) {
     '**Key ideas to explain**', ...x.ideas.map(d => `- **${d[0]}:** ${d[1]}`), '',
     ...(x.story ? [`**Story thread:** ${x.story}`, ''] : []),
     `**Builds on:** ${x.src.map(s => `[${PUB[s].title}](${PUB[s].url})`).join('; ')}`, '',
+    ...(x.res ? [`**Research to draw on:** ${x.res.map(s => `[${RES[s].title}](${RES[s].url})`).join('; ')}`, ''] : []),
     `**Still needed:** ${x.needs}`, ''
   ].join('\n');
 }
@@ -1596,6 +1664,7 @@ function planMarkdown() {
       lines.push(`### ${s.t} [${STATUS_LABEL[s.s]}]`);
       lines.push(`- **What exists:** ${s.have}`);
       lines.push(`- **Published sources:** ${s.src.length ? s.src.map(k => `[${PUB[k].title}](${PUB[k].url})`).join('; ') : 'none yet'}`);
+      if (s.res) lines.push(`- **Research to draw on:** ${s.res.map(k => `[${RES[k].title}](${RES[k].url})`).join('; ')}`);
       lines.push(`- **Next:** ${s.next}`, '');
     });
   });
@@ -1651,7 +1720,7 @@ function renderPanel(key) {
     label = `Chapter ${ch.num} — ${ch.title}`;
     left = `
       <div class="dp-eyebrow">Chapter ${ch.num} &middot; ${ch.part}</div>
-      <h2 class="dp-title">${ch.title}</h2>${ch.isNew ? '<div style="margin-bottom:6px"><span class="new-tag">New chapter, suggested from recent posts</span></div>' : ''}
+      <h2 class="dp-title">${ch.title}</h2>${ch.isNew ? '<div style="margin-bottom:6px"><span class="new-tag">New chapter</span></div>' : ''}
       <div class="dp-subtitle">${ch.sub}</div>
       <div class="dp-sec">Chapter Description</div>
       <p class="dp-txt">${ch.body}</p>
@@ -1678,6 +1747,7 @@ function renderPanel(key) {
             <div class="sec-txt">${s.have}</div>
             <div class="sec-lbl">${s.s === 'todo' ? 'Related posts' : 'Published sources'}</div>
             ${s.src.length ? `<ul class="src-list">${s.src.map(k => `<li><a class="pub-link" href="${PUB[k].url}" target="_blank" rel="noopener">${PUB[k].title}</a><span>${fmtDate(PUB[k].date)}</span></li>`).join('')}</ul>` : '<div class="sec-txt" style="color:#aaa">None yet</div>'}
+            ${s.res ? `<div class="sec-lbl">Research to draw on</div><ul class="src-list">${s.res.map(k => `<li>${resLink(k)}</li>`).join('')}</ul>` : ''}
             <div class="sec-lbl">What to add or go deeper on</div>
             <div class="sec-next">${s.next}</div>
           </div>
